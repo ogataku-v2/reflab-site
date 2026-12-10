@@ -35,13 +35,15 @@
 </div></main>
 <script src="data/news.js"></script>
 <script src="data/news-auto.js"></script>
+<script src="data/news-ja.js"></script>
 <script>
 (function(){
 "use strict";
 var REV=(window.NEWS&&window.NEWS.items)||[];   /* Claudeが確認し、日本語の見出し・要約を付けたもの */
 var AUTO=(window.NEWS_AUTO&&window.NEWS_AUTO.items)||[]; /* 自動収集（見出しとリンクのみ・未翻訳） */
 var seenU={};REV.forEach(function(n){seenU[n.url]=1});
-var N=REV.concat(AUTO.filter(function(n){return !seenU[n.url]}));
+var JA=window.NEWS_JA||{};
+var N=REV.concat(AUTO.filter(function(n){return !seenU[n.url]}).map(function(n){var j=JA[n.url];if(!j||!j.t)return n;var m={};for(var k in n)m[k]=n[k];m.titleJa=j.t;m.summaryJa=j.s||"";m.orig=n.title;m.tr=1;return m}));
 var $=function(s){return document.querySelector(s)};
 var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
 function store(k,v){try{if(v===undefined){return localStorage.getItem(k)}localStorage.setItem(k,v)}catch(e){return null}}
@@ -50,7 +52,7 @@ function dl(d){var x=new Date(d+"T00:00:00");if(isNaN(x))return d||"";return (x.
 function su(u){return /^https?:\/\//i.test(u||"")?u:"#"}
 var view="new",cat=null;
 function meta(n){return '<div class="nm"><span>'+esc(n.category||"")+'</span><span>'+esc(n.source||"")+'</span></div>'}
-function row(n){return '<a class="nrow" href="'+esc(su(n.url))+'" target="_blank" rel="noopener"><div class="nd">'+esc(dl(n.date))+'</div><div><div class="nt">'+esc(n.titleJa||n.title)+(n.auto?'<span class="autob">自動収集・未翻訳</span>':'')+'</div>'+(n.summaryJa?'<div class="ns">'+esc(n.summaryJa)+'</div>':'')+meta(n)+'</div></a>'}
+function row(n){return '<a class="nrow" href="'+esc(su(n.url))+'" target="_blank" rel="noopener"><div class="nd">'+esc(dl(n.date))+'</div><div><div class="nt">'+esc(n.titleJa||n.title)+(n.auto?'<span class="autob">'+(n.tr?'自動収集・見出しを翻訳':(/[\u3040-\u30ff\u4e00-\u9fff]/.test(n.title||"")?'自動収集':'自動収集・未翻訳'))+'</span>':'')+'</div>'+(n.summaryJa?'<div class="ns">'+esc(n.summaryJa)+'</div>':'')+(n.orig?'<div class="ns" style="opacity:.6">原題：'+esc(n.orig)+'</div>':'')+meta(n)+'</div></a>'}
 var CW={"新製品":3,"業界":2,"ソフト":2,"イベント":1,"噂":0};
 /* 今月のランキング：Claudeが付けた rank（1〜5）があればその順。なければ暫定（注目→新製品→業界、新しい順） */
 function monthRank(){
