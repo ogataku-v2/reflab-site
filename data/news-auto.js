@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-10 16:00",
- "updatedEpoch": 1796886035,
+ "updated": "2026-12-10 19:35",
+ "updatedEpoch": 1796898915,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -78,6 +78,34 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-10",
+   "title": "European Film Awards 2027 – Fatherland Leads With 11 Nominations and Joins the LUX Audience Award Shortlist",
+   "url": "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "title": "ニコン宇宙シンポジウム取材。光学技術が切り開く宇宙の可能性 [Report NOW!]",
+   "url": "https://jp.pronews.com/news/202612101817807871.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "title": "ブラックマジックデザイン、「Blackmagic Video Assist 3.24」をリリース。ソニーFX6からのBlackmagic RAW収録サポートを追加",
+   "url": "https://jp.pronews.com/news/202612101709808252.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "title": "キヤノン、ミラーレスカメラ「EOS R8 Mark II」ファームウエア Version 1.0.1公開",
+   "url": "https://jp.pronews.com/news/202612101636808279.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
    "title": "アドビ、「Adobe Firefly」でGoogle最新画像生成モデル「Gemini Nano Banana 3」の提供開始",
    "url": "https://jp.pronews.com/news/202612101416808232.html",
    "source": "PRONEWS",
@@ -122,20 +150,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-10",
    "title": "第17回高校生デジタルフォトコンテスト、史上初のグランプリ連覇",
    "url": "https://jp.pronews.com/news/202612100912807842.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Canva、新AI「Cora」を発表。プレゼンから動画まで一括制作",
-   "url": "https://jp.pronews.com/news/202612100850807714.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Blackmagic Design導入事例：イケアのクリスマス用CMの場合",
-   "url": "https://jp.pronews.com/news/202612100826807663.html",
    "source": "PRONEWS",
    "auto": true
   },
@@ -210,13 +224,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-09",
-   "title": "ブラックマジックデザイン、DaVinci Resolveのカラー／Fusion講座を12月開催",
-   "url": "https://jp.pronews.com/news/202612091442807804.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
    "date": "2026-12-08",
    "title": "OWC ThunderBay Dual Introduced – Two-Bay Thunderbolt 5 RAID with HDMI 2.1, 2.5GbE and a Built-In Dock",
    "url": "https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock/",
@@ -248,13 +255,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-08",
    "title": "Leica Q3 43 Monochrom Announced – 8K Black-and-White Video, L-Log, 60MP Monochrome Sensor",
    "url": "https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Golden Globes 2027 Nominations – The Cameras Behind the Best Motion Picture Nominees, From IMAX 65mm to ALEXA 35",
-   "url": "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/",
    "source": "CineD（海外）",
    "auto": true
   }
