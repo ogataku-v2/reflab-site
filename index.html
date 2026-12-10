@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121212">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="REFLAB.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<title>参考映像ライブラリ</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="tape"></div>
+<header class="top"><div class="top-in">
+  <div class="logo">REFLAB.</div>
+  <div class="stats" id="stats"></div>
+  <a class="newslink" href="news.html">NEWS</a>
+  <nav class="tabs" id="tabs" data-app>
+    <button data-v="today" data-g="home" class="on">HOME</button>
+    <button data-v="disc" data-g="discover">DISCOVER</button>
+    <button data-v="gacha" data-g="gacha">GACHA</button>
+    <button data-v="tut" data-g="learn">LEARN</button>
+    <button data-v="fav" data-g="collection">COLLECTION</button>
+    <a class="ext" href="news.html">NEWS</a>
+  </nav>
+  <nav class="subtabs" id="subtabs" aria-label="サブメニュー">
+    <button data-v="disc" data-gr="discover">ライブラリ（未見）</button>
+    <button data-v="lib" data-gr="discover">保存済み（プレイリスト）</button>
+    <button data-v="idea" data-gr="discover">企画から探す</button>
+    <button data-v="fav" data-gr="collection">お気に入り</button>
+    <button data-v="board" data-gr="collection">ボード</button>
+    <button data-v="pl" data-gr="collection">プレイリスト</button>
+    <button data-v="cand" data-gr="collection" id="candTab">候補</button>
+    <button data-v="imp" data-gr="collection">取り込み</button>
+  </nav>
+</div></header>
+<main>
+
+<section id="v-today">
+  <div class="hero"><h1>A new way<br>to see.</h1><p>今日、まだ知らない映像に出会う。<br><span class="sub">毎日Claudeが選ぶ3本と、偶然の発見。</span></p></div>
+  <div id="todayBody"></div>
+  <div class="hsec" id="homeDisc"><div class="sh"><h2>Discover.<small>偶然の発見</small></h2><button class="btn" id="hShuf" type="button">⇄ SHUFFLE</button></div><div class="dgrid" id="hGrid"></div><p style="margin-top:16px"><button class="btn sec" data-goto="disc" type="button">ライブラリ（未見）をもっと見る</button></p></div>
+  <div class="hgacha"><div class="sub" style="font-weight:700">FIND YOUR NEXT IDEA</div><h2 style="font-size:clamp(26px,3.4vw,40px);font-weight:700;letter-spacing:-.03em">Reference Gacha.</h2><p>依頼の条件（予算・尺・撮り方・出演など）を選ぶと、現実的・表現を広げる・予想外の参考映像が出ます。</p><button class="btn" data-goto="gacha" type="button">参考映像ガチャへ</button></div>
+  <div class="hsec"><div class="sh"><h2>News.<small>映像業界の最新</small></h2></div><div class="hnews" id="hNews"></div><p style="margin-top:14px"><a class="btn sec" href="news.html">ニュースをすべて見る</a></p></div>
+</section>
+
+<section id="v-disc" class="hide">
+  <div class="ph"><h1>ライブラリ（未見）</h1><p>あなたのプレイリストに入っていない映像だけを、新しいものから古い名作までランダムに出します。リンク先（Promonews・shots・Vimeo・YouTube検索）で見られます。予算は記事に書いてあるものだけを載せ、書いていない場合は「記載なし」、規模感は内容からの推定です。</p></div>
+  <div class="dsearch"><input type="search" id="dq" placeholder="作品・アーティスト・監督で探す" autocomplete="off" enterkeyhint="search" aria-label="作品を検索"></div>
+  <div class="dperchip hide" id="dperchip"></div>
+  <div class="frows" id="dfrows"></div>
+  <div class="bar"><button class="btn blue" id="dshuffle">ランダムに6本出す</button><button class="btn sec" id="dall">条件に合う全部を見る</button><label class="sub"><input type="checkbox" id="dinc"> 見た・興味なしも含める</label><span class="sub" id="dcount"></span></div>
+  <div class="dgrid" id="dgrid"></div>
+  <h2 class="sec">詳しい情報を見られるサイト</h2>
+  <div class="note">1つのサイトで全部は見られないため、目的別に使い分けます。いずれも、このアプリからは自動取得できていません（ログインや画像中心のため）。</div>
+  <div class="srcs">
+   <a class="btn sec" target="_blank" rel="noopener" href="https://shotdeck.com/">ShotDeck：映画の静止画から雰囲気・色を探す</a>
+   <a class="btn sec" target="_blank" rel="noopener" href="https://shotonwhat.com/">ShotOnWhat：使用カメラ・レンズを調べる</a>
+   <a class="btn sec" target="_blank" rel="noopener" href="https://theasc.com/articles">American Cinematographer：撮影の背景・手法</a>
+   <a class="btn sec" target="_blank" rel="noopener" href="https://douga-kanji.com/">動画幹事：制作費用・機材の事例</a>
+   <a class="btn sec" target="_blank" rel="noopener" href="https://www.promonews.tv/">Promonews：新作MV・CM</a>
+   <a class="btn sec" target="_blank" rel="noopener" href="http://shots.net/">shots：新作CM・制作の裏側</a>
+  </div>
+</section>
+
+<section id="v-lib" class="hide">
+  <div class="ph"><h1>保存済み（プレイリスト）</h1><p>あなたのYouTubeプレイリストから取り込んだ映像です。世界と日本のMV・CM・VJ・映像を、演出のアイデア源として集める棚です。サムネをタップで再生します。</p></div>
+  <div class="frows" id="frows"></div>
+  <div class="bar"><input type="search" id="q" placeholder="作品名・監督・キーワードで検索（例：ワンカット、雨、ダンス）">
+    <select class="sortsel" id="sort"><option value="new">追加順（新しい順）</option><option value="old">追加順（古い順）</option><option value="title">タイトル順</option><option value="rand">ランダム</option></select>
+    <button class="btn sec" id="reset">リセット</button></div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="v-idea" class="hide">
+  <div class="ph"><h1>企画から探す</h1><p>やりたい企画の切り口を選ぶか、思いついたことを書くと、近い映像が出ます。</p></div>
+  <div class="panel" style="margin-bottom:18px">
+    <textarea id="brief" rows="2" placeholder="例：雨の夜、1人、スマホで撮れる30秒のMV風"></textarea>
+    <div class="chips" id="ideaChips" style="margin-top:14px"></div>
+    <div id="ideaDesc" class="sub" style="margin-top:10px;min-height:20px"></div>
+  </div>
+  <div class="count" id="icount"></div>
+  <div class="grid" id="igrid"></div>
+</section>
+
+<section id="v-gacha" class="hide">
+  <div class="ph"><h1>参考映像ガチャ</h1><p>依頼された映像の条件（種類・予算・尺・撮り方など）を選ぶと、当てはまりそうな参考映像を3本、ガチャで出します。選ばない項目は何でもOKです。🎲を押すと、その項目だけランダムに決まります。</p></div>
+  <div class="frows" id="grows"></div>
+  <div class="bar"><button class="btn blue" id="groll">この条件でガチャを回す</button><button class="btn sec" id="greset">条件をリセット</button><span class="sub" id="gmsg"></span></div>
+  <div class="note" id="gnote"></div>
+  <div class="dgrid" id="gdgrid"></div>
+  <div class="grid" id="ggrid"></div>
+</section>
+
+<section id="v-tut" class="hide">
+  <div class="ph"><h1>チュートリアル</h1><p>編集方法、撮り方、ビハインドザシーン。</p></div>
+  <div class="chips" id="tutChips" style="margin-bottom:16px"></div>
+  <div class="count" id="tcount"></div>
+  <div class="grid" id="tgrid"></div>
+</section>
+
+<section id="v-pl" class="hide">
+  <div class="ph"><h1>プレイリスト</h1><p>YouTubeに作ってあるプレイリストです。ここで見つけた映像は、YouTube側にも入れておくと一緒に管理できます。</p></div>
+  <div class="plist" id="plist"></div>
+</section>
+
+<section id="v-cand" class="hide">
+  <div class="ph"><h1>候補</h1><p>「取り込み」で追加した映像が、ここに溜まります。種類などを選んで「採用」すると、ライブラリに入ります。</p></div>
+  <div class="bar"><button class="btn sec" id="exportU">採用済みのデータをコピー</button><span class="sub" id="umsg"></span></div>
+  <div id="candList"></div>
+</section>
+
+<section id="v-imp" class="hide">
+  <div class="ph"><h1>取り込み</h1><p>YouTubeの動画URLを貼ると、候補に入ります。複数のURLは改行で区切ってください。</p></div>
+  <div class="panel">
+    <textarea id="impText" rows="6" placeholder="https://www.youtube.com/watch?v=…&#10;https://youtu.be/…"></textarea>
+    <div class="bar" style="margin:12px 0 0"><button class="btn" id="impGo">候補に追加</button><span class="sub" id="impMsg"></span></div>
+  </div>
+  <p class="sub" style="margin-top:14px;max-width:62ch">プレイリストのURLは、ここでは読み取れません。プレイリストごと入れたいときは、Claudeに「このプレイリストを取り込んで」と頼んでください。</p>
+</section>
+
+<section id="v-board" class="hide">
+  <div class="ph"><h1>ボード</h1><p>案件ごとに参考映像とメモをまとめます。この端末のブラウザに保存されます。</p></div>
+  <div id="bbody"></div>
+</section>
+
+<section id="v-fav" class="hide">
+  <div class="ph"><h1>お気に入り</h1><p>★を付けた映像です。この端末のブラウザに保存されます。</p></div>
+  <div class="grid" id="fgrid"></div>
+</section>
+
+</main>
+
+<div class="modal" id="mmodal"><div class="mbox mmbox">
+  <button class="mclose" id="mmclose" aria-label="閉じる">✕</button>
+  <div class="mbody" id="mmbody"></div>
+</div></div>
+
+<div class="modal" id="modal"><div class="mbox">
+  <button class="mclose" id="mclose" aria-label="閉じる">✕</button>
+  <div class="mvid" id="mvid"></div>
+  <div class="mbody" id="mbody"></div>
+</div></div>
+
+<script src="data/library.js"></script>
+<script src="data/ideas.js"></script>
+<script src="data/playlists.js"></script>
+<script src="data/picks.js"></script>
+<script src="data/discover.js"></script>
+<script src="data/news.js"></script>
+<nav class="tabbar" id="tabbar" aria-label="主要機能">
+  <button data-v="today" data-g="home"><span>◐</span>HOME</button>
+  <button data-v="disc" data-g="discover"><span>▦</span>DISCOVER</button>
+  <button data-v="gacha" data-g="gacha"><span>⚄</span>GACHA</button>
+  <button data-v="tut" data-g="learn"><span>▶</span>LEARN</button>
+  <button data-v="fav" data-g="collection"><span>☆</span>SAVED</button>
+</nav>
+<script>
+(function(){
+"use strict";
+try{if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0)navigator.serviceWorker.register("sw.js").catch(function(){})}catch(e){}
+var $=function(s){return document.querySelector(s)};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+function arr(v){return Array.isArray(v)?v:(v?[v]:[])}
+function store(k,v){try{if(v===undefined){var r=localStorage.getItem(k);return r?JSON.parse(r):null}localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+var IDEAS=window.IDEAS||[],GACHA=window.GACHA||{},PLS=window.PLAYLISTS||[];
+var userAdds=store("rl_user")||[],cands=store("rl_cand")||[];
+var LIB=[];
+function vidKey(v){var u=v.url||"",m=u.match(/(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{6,})/);if(m)return 'yt:'+m[1];m=u.match(/vimeo\.com\/(?:[\w\/]*\/)?(\d{5,})/);if(m)return 'vimeo:'+m[1];if(v.vid)return 'yt:'+v.vid;if(!u&&/^[\w-]{11}$/.test(v.id||'')&&!/^d-/.test(v.id))return 'yt:'+v.id;return ''}
+function decadeOf(y){y=+y;if(!y)return "";if(y<1950)return "1940年代以前";return (Math.floor(y/10)*10)+"年代"}
+function decorate(v){v._decade=decadeOf(v.year);v._src=v.src&&v.src!=="playlist"?v.src:"YouTube";return v}
+function buildLib(){
+  var seen={};LIB=[];
+  (window.LIB||[]).concat(visiblePicks(),userAdds).forEach(function(v){var vk=vidKey(v);if(v&&v.id&&!seen[v.id]&&!(vk&&seen[vk])){seen[v.id]=1;if(vk)seen[vk]=1;LIB.push(decorate(v))}});
+}
+function todayStr(){var d=new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function visiblePicks(){var t=todayStr();return (window.PICKS||[]).filter(function(p){return p.date<=t})}
+var watched=store("rl_seen")||{};
+buildLib();
+
+var KINDS=["CM","MV","VJ・ライブ映像","ショートフィルム","ドキュメンタリー","ファッション・ブランド","リール・SNS","アート・実験映像"];
+var KCOL={"CM":"--k-CM","MV":"--k-MV","VJ・ライブ映像":"--k-VJ","ショートフィルム":"--k-short","ドキュメンタリー":"--k-doc","ファッション・ブランド":"--k-fashion","リール・SNS":"--k-reel","アート・実験映像":"--k-art"};
+function kc(k){return "var("+(KCOL[k]||"--k-other")+")"}
+var FACETS=[
+  {f:"kind",n:"種類",pref:KINDS,color:true},
+  {f:"region",n:"地域",pref:["日本","海外"]},
+  {f:"look",n:"表現",pref:["実写","CG","アニメ","ミックス"]},
+  {f:"_decade",n:"年代",pref:["2020年代","2010年代","2000年代","1990年代","1980年代","1970年代","1960年代","1950年代","1940年代以前"]},
+  {f:"_src",n:"出どころ",pref:["YouTube","Vimeo","Instagram"]},
+  {f:"motif",n:"モチーフ"},
+  {f:"tech",n:"手法"},
+  {f:"how",n:"撮り方"},
+  {f:"place",n:"ロケ地"},
+  {f:"idea",n:"企画の切り口"}
+];
+var sel={},expanded={};FACETS.forEach(function(x){sel[x.f]={}});
+var favs=store("rl_favs")||{};
+
+function thumb(v){return "https://i.ytimg.com/vi/"+encodeURIComponent(v.id)+"/hqdefault.jpg"}
+function text(v){return [v.title,v.channel,arr(v.kind).join(" "),v.region,v.look,v.note,arr(v.motif).join(" "),arr(v.how).join(" "),arr(v.place).join(" "),arr(v.idea).join(" "),arr(v.tech).join(" "),v.credit||"",v.year||""].join(" ").toLowerCase()}
+function cardHTML(v){
+  var k=arr(v.kind)[0]||"";var tl=[].concat(arr(v.how),arr(v.motif)).slice(0,4).join("　");
+  return '<div class="card" data-id="'+esc(v.id)+'" tabindex="0" role="button" aria-label="'+esc(v.title)+'">'+
+   '<div class="thumb" style="background-image:url(\''+thumb(v)+'\');--kc:'+kc(k)+'">'+
+   (v.year?'<span class="yr">'+esc(v.year)+'</span>':'')+'<span class="fav'+(favs[v.id]?' on':'')+'" data-fav="'+esc(v.id)+'" role="button" aria-label="お気に入り">'+(favs[v.id]?'★':'☆')+'</span><span class="play">▶</span></div>'+
+   '<div class="cbody"><div class="ctitle">'+esc(v.title)+'</div>'+(v.credit?'<div class="ccredit">'+esc(v.credit)+'</div>':'')+
+   '<div class="cmeta">'+(k?'<span class="dot" style="background:'+kc(k)+'"></span><span>'+esc(k)+'</span>':'')+(v.region?'<span>'+esc(v.region)+'</span>':'')+(v.look?'<span>'+esc(v.look)+'</span>':'')+'</div>'+
+   (tl?'<div class="tagline">'+esc(tl)+'</div>':'')+'</div></div>';
+}
+function emptyHTML(){return '<div class="empty"><b>映像がまだ登録されていません</b>「取り込み」タブでYouTubeのURLを貼ると、ここに並びます。</div>'}
+function renderGrid(el,list,msg){
+  el.innerHTML=list.length?list.map(cardHTML).join(""):(LIB.length?'<div class="empty"><b>'+(msg||"条件に合う映像がありません")+'</b>条件を減らすと見つかります。</div>':emptyHTML());
+}
+function refs(){return LIB.filter(function(v){return v.list!=="tutorial"})}
+
+/* ---- 上部の件数 ---- */
+function drawStats(){
+  var r=refs(),c={};r.forEach(function(v){arr(v.kind).forEach(function(k){c[k]=(c[k]||0)+1})});
+  var h='<span><b>'+LIB.length+'</b> 本</span>';
+  ["MV","CM","VJ・ライブ映像"].forEach(function(k){if(c[k])h+='<span>'+esc(k.replace("・ライブ映像",""))+' <b>'+c[k]+'</b></span>'});
+  $("#stats").innerHTML=h;
+  $("#candTab").textContent="候補"+(cands.length?"（"+cands.length+"）":"");
+}
+
+/* ---- ライブラリ ---- */
+function facetValues(list,f,pref){
+  var c={};list.forEach(function(v){arr(v[f]).forEach(function(x){c[x]=(c[x]||0)+1})});
+  var keys=Object.keys(c);
+  keys.sort(function(a,b){var ia=pref?pref.indexOf(a):-1,ib=pref?pref.indexOf(b):-1;if(ia>-1&&ib>-1)return ia-ib;if(ia>-1)return -1;if(ib>-1)return 1;return c[b]-c[a]||a.localeCompare(b,"ja")});
+  return keys.map(function(k){return {k:k,n:c[k]}});
+}
+function buildFacets(){
+  var base=refs(),h="";
+  FACETS.forEach(function(x){
+    var vals=facetValues(base,x.f,x.pref);if(!vals.length)return;
+    var none=!Object.keys(sel[x.f]).length,LIM=12,show=expanded[x.f]?vals:vals.slice(0,LIM);
+    var chips='<button class="chip'+(none?' on':'')+'" data-all="'+x.f+'">すべて</button>'+show.map(function(o){
+      return '<button class="chip'+(sel[x.f][o.k]?' on':'')+'" data-f="'+x.f+'" data-k="'+esc(o.k)+'">'+(x.color?'<span class="dot" style="display:inline-block;margin-right:6px;background:'+kc(o.k)+'"></span>':'')+esc(o.k)+'<small>'+o.n+'</small></button>'}).join("");
+    if(vals.length>LIM)chips+='<button class="chip more" data-more="'+x.f+'">'+(expanded[x.f]?'たたむ':'ほか'+(vals.length-LIM)+'件')+'</button>';
+    h+='<div class="frow"><div class="fl">'+x.n+'</div><div class="chips">'+chips+'</div></div>';
+  });
+  $("#frows").innerHTML=h;$("#frows").classList.toggle("hide",!h);
+}
+function filtered(list,q){
+  q=(q||"").trim().toLowerCase();
+  return list.filter(function(v){
+    for(var i=0;i<FACETS.length;i++){var f=FACETS[i].f,keys=Object.keys(sel[f]);if(!keys.length)continue;var have=arr(v[f]);if(!keys.some(function(k){return have.indexOf(k)>-1}))return false}
+    if(q){var t=text(v);if(!q.split(/\s+/).every(function(w){return t.indexOf(w)>-1}))return false}
+    return true});
+}
+function sorted(list){
+  var m=$("#sort").value,a=list.slice();
+  if(m==="new")a.reverse();else if(m==="title")a.sort(function(x,y){return String(x.title).localeCompare(String(y.title),"ja")});
+  else if(m==="rand"){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}}
+  return a;
+}
+function renderLib(){
+  var base=refs(),out=sorted(filtered(base,$("#q").value));
+  $("#count").textContent=base.length?out.length+" / "+base.length+" 本":"";
+  renderGrid($("#grid"),out);
+}
+
+/* ---- 企画から探す ---- */
+var ideaSel=null;
+function buildIdeas(){
+  $("#ideaChips").innerHTML=IDEAS.map(function(x){return '<button class="chip'+(ideaSel===x.k?' on':'')+'" data-idea="'+esc(x.k)+'">'+esc(x.k)+'</button>'}).join("");
+  var c=IDEAS.filter(function(x){return x.k===ideaSel})[0];$("#ideaDesc").textContent=c?c.d:"";
+}
+function renderIdea(){
+  var q=($("#brief").value||"").toLowerCase().trim(),active=!!(ideaSel||q);
+  var out=refs().filter(function(v){
+    if(ideaSel&&arr(v.idea).indexOf(ideaSel)<0&&text(v).indexOf(ideaSel.toLowerCase())<0)return false;
+    if(q){var t=text(v);var w=q.split(/[\s、,。・]+/).filter(Boolean);if(!w.some(function(x){return t.indexOf(x)>-1}))return false}
+    return true});
+  $("#icount").textContent=active?out.length+"本が見つかりました":"切り口を選ぶか、やりたいことを書いてください。";
+  if(active)renderGrid($("#igrid"),out,"まだ該当する映像がありません");else $("#igrid").innerHTML="";
+}
+
+/* ---- 参考映像ガチャ（依頼条件 → 当てはまる参考映像） ---- */
+var GAX=[
+ {k:"種類",opts:KINDS.slice(),key:"kind"},
+ {k:"予算感",opts:["〜10万円","〜30万円","〜100万円","〜300万円","300万円〜"],lv:{"〜10万円":1,"〜30万円":2,"〜100万円":3,"〜300万円":4,"300万円〜":5}},
+ {k:"尺",opts:["〜15秒","30秒","1分","2〜3分","MV尺（4〜5分）","5分以上"]},
+ {k:"撮り方",opts:["ワンカット・長回し","手持ち・少人数","CG・VFX","ストップモーション・手作業","セット・スタジオ","ロケ撮影"],kw:{"ワンカット・長回し":["ワンカット","長回し","1カット"],"手持ち・少人数":["手持ち","少人数","自主制作","極小"],"CG・VFX":["CG","VFX","3DCG"],"ストップモーション・手作業":["ストップモーション","コマ撮り","切り絵","手作業"],"セット・スタジオ":["セット","スタジオ","専用会場"],"ロケ撮影":["ロケ","街","屋外"]}},
+ {k:"色・トーン",opts:["モノクロ","ビビッド・原色","暗め・ムーディー","自然光・ナチュラル"],kw:{"モノクロ":["モノクロ","白黒"],"ビビッド・原色":["原色","ビビッド","カラフル","色彩"],"暗め・ムーディー":["暗","夜","影","ムーディー"],"自然光・ナチュラル":["自然光","ナチュラル","ドキュメント"]}},
+ {k:"制作条件",opts:["少人数","撮影1日","自然光","照明1灯","ロケ1か所"],kw:{"少人数":["少人数","極小","1人"],"撮影1日":["数時間","1日","短時間"],"自然光":["自然光"],"照明1灯":["1灯"],"ロケ1か所":["1つの空間","ワンシチュエーション","1か所"]}},
+ {k:"出演",opts:["出演者なし","1人","ダンス・群舞","複数人"],kw:{"出演者なし":["人物なし","モノ"],"1人":["1人","ソロ","歌手"],"ダンス・群舞":["ダンス","群舞","振付"],"複数人":["バンド","複数","大人数"]}}
+];
+var gsel={};
+function gDrawRows(){
+  $("#grows").innerHTML=GAX.map(function(x){
+    return '<div class="frow"><div class="fl">'+x.k+'</div><div class="chips">'+x.opts.map(function(o){return '<button class="chip'+(gsel[x.k]===o?' on':'')+'" data-gs="'+esc(x.k)+'" data-go="'+esc(o)+'">'+esc(o)+'</button>'}).join("")+'<button class="chip" data-gdice="'+esc(x.k)+'" title="この項目だけランダムに決める">🎲</button></div></div>'}).join("");
+}
+function gLevel(v){var s=v.scale||"";if(!s||/未確認/.test(s))return 0;if(/極小/.test(s))return 1;if(/小〜中/.test(s))return 3;if(/大規模/.test(s))return 5;if(/中/.test(s))return 4;if(/小/.test(s))return 2;return 0}
+var LENR={"〜15秒":[0,15],"30秒":[16,35],"1分":[36,75],"2〜3分":[76,200],"MV尺（4〜5分）":[201,330],"5分以上":[331,1e9]};
+function gScore(v){
+  var t=[v.title,v.credit,v.desc,arr(v.tech).join(" "),arr(v.motif).join(" "),v.look,v.region].join(" ").toLowerCase(),sc=0,ok=[],okc=[],ng=[],unk=[];
+  var k=gsel["種類"];if(k){if(arr(v.kind).indexOf(k)>-1){sc+=4;ok.push("種類："+k);okc.push("種類")}else{sc-=3;ng.push("種類が違う（"+arr(v.kind).join("・")+"）")}}
+  var b=gsel["予算感"];if(b){var lv=GAX[1].lv[b],vl=gLevel(v);
+    if(!vl)unk.push("予算（不明）");else if(vl<=lv){sc+=2;ok.push("規模は予算内の見込み（推定）")}else{sc-=1;ng.push("規模は予算より大きめ（推定）")}}
+  var l=gsel["尺"];if(l){if(!v.lenSec)unk.push("尺（不明）");else{var r=LENR[l];if(v.lenSec>=r[0]&&v.lenSec<=r[1]){sc+=2;ok.push("尺："+fmtLen(v.lenSec));okc.push("尺")}else{sc-=1;ng.push("尺が違う（"+fmtLen(v.lenSec)+"）")}}}
+  [3,4,5,6].forEach(function(i){var x=GAX[i],sel=gsel[x.k];if(!sel)return;var hit=x.kw[sel].some(function(w){return t.indexOf(w.toLowerCase())>-1});if(hit){sc+=2;ok.push(x.k+"："+sel+"（説明文の語句から）")}else unk.push(x.k+"（説明文に記載なし）")});
+  return {v:v,s:sc,ok:ok,conf:okc.length,confN:okc,ng:ng,unk:unk};
+}
+function gPool(){var all=(window.DISCOVER||[]).concat(LIB.filter(function(v){return v.list!=="tutorial"})),hidden={};
+  all.forEach(function(v){if(stt[v.id]){var k=vidKey(v);if(k)hidden[k]=1}});
+  var seenK={};return all.filter(function(v){if(stt[v.id])return false;var k=vidKey(v);if(k){if(hidden[k]||seenK[k])return false;seenK[k]=1}return true})}
+function shufl(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+/* 共通の選択処理：直前の表示を避け、表示回数が少ないものを優先（同数はランダム） */
+function pickWorks(items,n,prevIds,idOf){idOf=idOf||function(x){return x.id};var a=shufl(items),fresh=a.filter(function(x){return (prevIds||[]).indexOf(idOf(x))<0});if(fresh.length>=n)a=fresh;a.sort(function(x,y){return (shownLog[idOf(x)]||0)-(shownLog[idOf(y)]||0)});return a.slice(0,n)}
+function logShown(ids){ids.forEach(function(id){shownLog[id]=(shownLog[id]||0)+1});store("rl_shown",shownLog)}
+var gPrev=[];
+function gRoll(){
+  var any=Object.keys(gsel).some(function(k){return gsel[k]}),CORE=/撮り方|色・トーン|制作条件|出演/;
+  var sc=gPool().map(gScore),out=[],used={};
+  function take(role,note,x){if(x&&!used[x.v.id]){out.push({role:role,note:note,x:x});used[x.v.id]=1}}
+  function pick(list){return pickWorks(list.filter(function(x){return !used[x.v.id]}),1,gPrev,function(x){return x.v.id})[0]}
+  var good=[];
+  if(!any){
+    pickWorks(sc,3,gPrev,function(x){return x.v.id}).forEach(function(x){take("RANDOM","条件なしの抽選",x)});
+  }else{
+    /* REALISTIC：不一致が1つもなく、確認できた一致がある作品だけ */
+    var hard=!!(gsel["種類"]||gsel["尺"]);
+    good=sc.filter(function(x){return !x.ng.length&&(hard?x.conf>0:x.ok.length)});
+    var best=good.length?Math.max.apply(null,good.map(function(x){return x.s})):0;
+    var rx=pick(good.filter(function(x){return x.s>=best-1}));
+    take("REALISTIC",rx?(hard?"制作条件に近い作品（登録データで一致："+rx.confN.join("・")+"／不一致なし）":"制作条件に近い作品（説明文の語句による推定。不一致なし）"):"",rx);
+    /* CREATIVE：撮り方・色・制作条件・出演のどれかが一致（種類・尺は問わない） */
+    take("CREATIVE","表現や撮影方法を応用できそうな作品",pick(sc.filter(function(x){return x.ok.some(function(o){return CORE.test(o)})})));
+    /* UNEXPECTED：選んだ種類と違うジャンルで、表現面の共通点がある作品を優先 */
+    var kk=gsel["種類"],other=sc.filter(function(x){return !kk||arr(x.v.kind).indexOf(kk)<0}),
+        common=other.filter(function(x){return x.ok.some(function(o){return CORE.test(o)})}),u=pick(common);
+    if(u)take("UNEXPECTED","異ジャンルで、表現面の共通点がある作品",u);
+    else if(other.length)take("UNEXPECTED","異ジャンルの作品（条件との共通点は確認できていません）",pick(other));
+    else take("UNEXPECTED","異ジャンルの候補がなく、同じジャンルから選びました（条件との共通点は確認できていません）",pick(sc));
+  }
+  gPrev=out.map(function(o){return o.x.v.id});logShown(gPrev);
+  var cnt=out.length,roles=out.map(function(o){return o.role}).join("・");
+  $("#gnote").textContent=!any?"条件を選ばなかったので、全体から完全ランダムです（"+cnt+"本）。":(cnt?cnt+"本を出しました（"+roles+"）。":"今のデータには出せる作品がありません。")+(cnt&&cnt<3?"　出せなかった枠は、該当する作品がなかったためです。":"")+"（見た・興味なしにした作品は除いています）";
+  function reason(o){var x=o.x;return '<div class="gwhy"><span class="role">'+o.role+'</span> '+esc(o.note)+'<br><b>一致：</b>'+(x.ok.length?esc(x.ok.join("／")):"なし")+(x.ok.length&&x.conf<x.ok.length?'<br><span class="sub">「推定」「説明文の語句から」は登録データでの確認ではありません。</span>':"")+(x.ng.length?'<br><b>不一致：</b>'+esc(x.ng.join("／")):"")+(x.unk.length?'<br><b>情報なし：</b>'+esc(x.unk.join("／")):"")+'</div>'}
+  var d=out.filter(function(o){return o.x.v.url||o.x.v.search}),l=out.filter(function(o){return !(o.x.v.url||o.x.v.search)});
+  $("#gdgrid").innerHTML=d.map(function(o){return '<div>'+dtile(o.x.v)+reason(o)+'</div>'}).join("");
+  $("#ggrid").innerHTML=l.map(function(o){return '<div>'+cardHTML(o.x.v)+reason(o)+'</div>'}).join("");
+  var h=store("rl_hist")||[];h.unshift(GAX.filter(function(x){return gsel[x.k]}).map(function(x){return x.k+"："+gsel[x.k]}).join("　／　")||"（条件なし）");store("rl_hist",h.slice(0,12));
+}
+/* ---- チュートリアル・お気に入り ---- */
+var tutSel=null;
+function renderTut(){
+  var t=LIB.filter(function(v){return v.list==="tutorial"}),kinds=[];
+  t.forEach(function(v){arr(v.kind).forEach(function(k){if(kinds.indexOf(k)<0)kinds.push(k)})});
+  $("#tutChips").innerHTML=kinds.map(function(k){return '<button class="chip'+(tutSel===k?' on':'')+'" data-tut="'+esc(k)+'">'+esc(k)+'</button>'}).join("");
+  var out=t.filter(function(v){return !tutSel||arr(v.kind).indexOf(tutSel)>-1});
+  $("#tcount").textContent=t.length?out.length+"本":"";
+  $("#tgrid").innerHTML=out.length?out.map(cardHTML).join(""):'<div class="empty"><b>チュートリアルはまだありません</b>「取り込み」で追加し、候補で「チュートリアル」を選んで採用します。</div>';
+}
+function renderFav(){
+  var out=LIB.filter(function(v){return favs[v.id]}),od=(window.DISCOVER||[]).filter(function(v){return favs[v.id]});
+  $("#fgrid").innerHTML=(od.length||out.length)?(od.length?'<div class="dgrid" style="grid-column:1/-1">'+od.map(dtile).join("")+'</div>':"")+out.map(cardHTML).join(""):'<div class="empty"><b>お気に入りはまだありません</b>映像の★をタップすると、ここに集まります。</div>';
+}
+
+/* ---- プレイリスト ---- */
+function renderPl(){
+  $("#plist").innerHTML=PLS.map(function(p){
+    var n=LIB.filter(function(v){return v.list===p.list}).length;
+    return '<div class="pl"><h3>'+esc(p.name)+'</h3><p class="sub" style="margin-top:4px">'+esc(p.desc)+'</p><p style="margin-top:10px;font-weight:700">ライブラリ内：'+n+'本</p>'+
+      '<div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list='+encodeURIComponent(p.id)+'">YouTubeで開く</a></div></div>'}).join("")||'<div class="empty"><b>プレイリストがありません</b></div>';
+}
+
+/* ---- 取り込み・候補 ---- */
+function parseIds(s){
+  var out=[],seen={};
+  String(s).split(/\s+/).forEach(function(tok){
+    var m=tok.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([A-Za-z0-9_-]{11})/)||(/^[A-Za-z0-9_-]{11}$/.test(tok)?[0,tok]:null);
+    if(m&&!seen[m[1]]){seen[m[1]]=1;out.push(m[1])}
+  });
+  return out;
+}
+function importIds(){
+  var ids=parseIds($("#impText").value);
+  if(!ids.length){$("#impMsg").textContent="動画のURLが見つかりませんでした。";return}
+  var have={};LIB.concat(cands).forEach(function(v){have[v.id]=1});
+  var add=ids.filter(function(i){return !have[i]});
+  add.forEach(function(id){
+    var c={id:id,title:"（タイトル取得中）",channel:"",list:"ref",kind:[],region:"",look:""};cands.push(c);
+    try{fetch("https://www.youtube.com/oembed?format=json&url="+encodeURIComponent("https://www.youtube.com/watch?v="+id)).then(function(r){return r.json()}).then(function(j){c.title=j.title||"（タイトル未取得）";c.channel=j.author_name||"";store("rl_cand",cands);if(!$("#v-cand").classList.contains("hide"))renderCand()}).catch(function(){c.title="（タイトル未取得：候補で入力できます）";store("rl_cand",cands);if(!$("#v-cand").classList.contains("hide"))renderCand()})}catch(e){c.title="（タイトル未取得：候補で入力できます）"}
+  });
+  store("rl_cand",cands);
+  $("#impMsg").textContent=add.length+"本を候補に追加しました"+(ids.length-add.length?"（"+(ids.length-add.length)+"本は登録済み）":"")+"。";
+  $("#impText").value="";drawStats();
+}
+function sel2(name,opts,val){return '<select data-c="'+name+'"><option value="">'+name+'</option>'+opts.map(function(o){return '<option'+(o===val?' selected':'')+'>'+esc(o)+'</option>'}).join("")+'</select>'}
+function renderCand(){
+  $("#candList").innerHTML=cands.length?cands.map(function(c,i){
+    return '<div class="cand" data-i="'+i+'"><div class="thumb" style="background-image:url(\''+thumb(c)+'\')"></div><div>'+
+      '<input type="text" data-c="title" value="'+esc(c.title)+'" style="width:100%;font-weight:700"><div class="sub" style="margin-top:2px">'+esc(c.channel)+'</div>'+
+      '<div class="f">'+sel2("種類",KINDS,arr(c.kind)[0])+sel2("地域",["日本","海外"],c.region)+sel2("表現",["実写","CG","アニメ","ミックス"],c.look)+sel2("区分",["参考映像","チュートリアル"],c.list==="tutorial"?"チュートリアル":"参考映像")+'</div>'+
+      '<div class="f"><input type="text" data-c="motif" placeholder="モチーフ（読点区切り）" value="'+esc(arr(c.motif).join("、"))+'"><input type="text" data-c="how" placeholder="撮り方（読点区切り）" value="'+esc(arr(c.how).join("、"))+'"></div>'+
+      '<div class="f"><button class="btn" data-adopt="'+i+'">採用</button><button class="btn sec" data-del="'+i+'">削除</button></div></div></div>'}).join(""):'<div class="empty"><b>候補はありません</b>「取り込み」でYouTubeのURLを貼ると、ここに出ます。</div>';
+}
+function readCand(i){
+  var row=document.querySelector('.cand[data-i="'+i+'"]'),c=cands[i];if(!row||!c)return c;
+  function g(n){var e=row.querySelector('[data-c="'+n+'"]');return e?e.value.trim():""}
+  c.title=g("title")||c.title;var k=g("種類");c.kind=k?[k]:[];c.region=g("地域");c.look=g("表現");c.list=g("区分")==="チュートリアル"?"tutorial":"ref";
+  c.motif=g("motif").split(/[、,，\s]+/).filter(Boolean);c.how=g("how").split(/[、,，\s]+/).filter(Boolean);return c;
+}
+
+/* ---- 再生 ---- */
+function openVideo(id){
+  var v=LIB.filter(function(x){return x.id===id})[0];if(!v)return;
+  var yt="https://www.youtube.com/watch?v="+encodeURIComponent(v.id);
+  $("#mvid").innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.id)+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="'+esc(v.title)+'"></iframe>';
+  var all=[].concat(arr(v.kind),arr(v.region),arr(v.look),arr(v.motif),arr(v.how),arr(v.place),arr(v.idea));
+  $("#mbody").innerHTML='<h3>'+esc(v.title)+'</h3><div class="sub">'+esc(v.channel||"")+'</div>'+
+   '<div class="mrow"><a class="btn" href="'+yt+'" target="_blank" rel="noopener">YouTubeで開く</a><button class="btn sec" data-fav="'+esc(v.id)+'" id="mfav">'+(favs[v.id]?'★ お気に入り済み':'☆ お気に入りに入れる')+'</button>'+mbBtn(v.id)+'</div>'+
+   '<div class="tags">'+all.map(function(t){return '<span class="tag">'+esc(t)+'</span>'}).join("")+'</div>'+(v.note?'<div class="note">'+esc(v.note)+'</div>':'')+
+   '<div class="sub" style="margin-top:12px">再生できないときは「YouTubeで開く」を使ってください。</div>';
+  $("#modal").classList.add("open");document.body.style.overflow="hidden";
+}
+function closeVideo(){$("#modal").classList.remove("open");$("#mvid").innerHTML="";document.body.style.overflow=""}
+
+/* ---- メモ・ボード（T-013）---- */
+var memos=store("rl_memo")||{},boards=store("rl_boards")||[],memoId="";
+var MF=[["use","使えるところ","この作品のどこが参考になるか"],["how","案件での使い方","自分の案件にどう取り入れるか"],["note","自由メモ",""]];
+function saveMB(){store("rl_memo",memos);store("rl_boards",boards)}
+function workById(id){return LIB.filter(function(x){return x.id===id})[0]||(window.DISCOVER||[]).filter(function(x){return x.id===id})[0]||null}
+function inBoards(id){return boards.filter(function(b){return b.items.indexOf(id)>=0})}
+function mbBtn(id){var on=!!memos[id]||inBoards(id).length>0;return '<button class="btn sec'+(on?' on':'')+'" data-memo="'+esc(id)+'">'+(on?'✎ メモ・ボード済み':'✎ メモ・ボード')+'</button>'}
+function newBoardId(){return "b"+Date.now().toString(36)+Math.random().toString(36).slice(2,5)}
+function addBoard(name){name=(name||"").trim();if(!name)return null;var b={id:newBoardId(),name:name,items:[]};boards.push(b);saveMB();return b}
+function memoOpen(id){
+  var v=workById(id);if(!v)return;memoId=id;var m=memos[id]||{};
+  $("#mmbody").innerHTML='<h3>'+esc(v.title)+'</h3><div class="sub">メモは入力すると自動で保存されます。</div>'+
+   MF.map(function(f){return '<label class="mlab">'+f[1]+'<textarea data-mf="'+f[0]+'" rows="'+(f[0]==="note"?4:3)+'" placeholder="'+esc(f[2])+'">'+esc(m[f[0]]||"")+'</textarea></label>'}).join("")+
+   '<div class="mlab">入れるボード</div><div id="mboards"></div>'+
+   '<div class="mnewrow"><input id="mnew" type="text" maxlength="60" placeholder="新しい案件名（例：yama ふしぎMV）"><button class="btn" data-mnew="1">作って入れる</button></div>';
+  mBoardsDraw();$("#mmodal").classList.add("open");document.body.style.overflow="hidden";
+}
+function mBoardsDraw(){
+  $("#mboards").innerHTML=boards.length?boards.map(function(b){return '<label class="mchk"><input type="checkbox" data-mb="'+esc(b.id)+'"'+(b.items.indexOf(memoId)>=0?' checked':'')+'> '+esc(b.name)+'</label>'}).join(""):'<div class="sub">ボードはまだありません。下で案件名を入れて作れます。</div>';
+}
+function memoClose(){
+  if(!$("#mmodal").classList.contains("open"))return;
+  $("#mmodal").classList.remove("open");if($("#modal").classList.contains("open")===false)document.body.style.overflow="";
+  if(!$("#v-board").classList.contains("hide"))renderBoard();
+  if(!$("#v-disc").classList.contains("hide"))dRender();
+  if(!$("#v-fav").classList.contains("hide"))renderFav();
+  var mf=$("#mfav");if(mf&&$("#modal").classList.contains("open")){var pb=$("#mbody").querySelector("[data-memo]");if(pb){pb.outerHTML=mbBtn(pb.dataset.memo)}}
+  memoId="";
+}
+function bUrl(v){return window.DISCOVER&&(window.DISCOVER.indexOf(v)>=0)?dlink(v).u:"https://www.youtube.com/watch?v="+v.id}
+function bText(b){
+  var out=["■ "+b.name];
+  b.items.forEach(function(id){var v=workById(id);if(!v)return;var m=memos[id]||{};
+    out.push("");out.push("・"+v.title+(v.year?"（"+v.year+"）":""));
+    MF.forEach(function(f){if(m[f[0]])out.push("  "+f[1]+"："+m[f[0]].replace(/\n/g,"\n    "))});
+    out.push("  "+bUrl(v));
+  });
+  return out.join("\n");
+}
+function copyText(t,done){
+  function fb(){var a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}document.body.removeChild(a);done(ok)}
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){done(true)},fb)}else fb()}catch(e){fb()}
+}
+function renderBoard(){
+  var h='<div class="mnewrow bnew"><input id="bnew" type="text" maxlength="60" placeholder="新しい案件名（例：yama ふしぎMV）"><button class="btn" data-bnew="1">ボードを作る</button></div>';
+  if(!boards.length)h+='<div class="empty"><b>ボードはまだありません</b>案件名を入れて作り、各作品の「メモ・ボード」から入れてください。</div>';
+  boards.forEach(function(b){
+    h+='<section class="bd"><div class="bdh"><input class="bname" data-bname="'+esc(b.id)+'" value="'+esc(b.name)+'" maxlength="60" aria-label="案件名"><span class="bcnt">'+b.items.length+'本</span><button class="btn sec" data-bcopy="'+esc(b.id)+'">テキストをコピー</button><button class="btn sec" data-bdel="'+esc(b.id)+'">ボードを削除</button></div>';
+    if(!b.items.length)h+='<div class="sub">まだ作品がありません。DISCOVER や COLLECTION の作品にある「メモ・ボード」から入れられます。</div>';
+    b.items.forEach(function(id){
+      var v=workById(id),m=memos[id]||{};
+      h+='<div class="bit"><div class="bitt"><b>'+esc(v?v.title:id)+'</b>'+(v&&v.year?' <span class="sub">'+esc(v.year)+'</span>':'')+'</div>'+
+       MF.map(function(f){return m[f[0]]?'<div class="bmemo"><span>'+f[1]+'</span>'+esc(m[f[0]])+'</div>':''}).join("")+
+       '<div class="row">'+(v?'<a class="btn sec" target="_blank" rel="noopener" href="'+esc(bUrl(v))+'">見る</a>':'')+'<button class="btn sec" data-memo="'+esc(id)+'">メモを編集</button><button class="btn sec" data-brm="'+esc(b.id)+'|'+esc(id)+'">ボードから外す</button></div></div>';
+    });
+    h+='</section>';
+  });
+  $("#bbody").innerHTML=h;
+}
+document.addEventListener("click",function(e){
+  var t=e.target,x;
+  if((x=t.closest("[data-memo]"))){memoOpen(x.dataset.memo);return}
+  if(t.closest("#mmclose")||t===$("#mmodal")){memoClose();return}
+  if((x=t.closest("[data-mnew]"))){var b=addBoard($("#mnew").value);if(b){b.items.push(memoId);saveMB();$("#mnew").value="";mBoardsDraw()}return}
+  if((x=t.closest("[data-bnew]"))){if(addBoard($("#bnew").value))renderBoard();return}
+  if((x=t.closest("[data-brm]"))){var pr=x.dataset.brm.split("|"),bb=boards.filter(function(q){return q.id===pr[0]})[0];if(bb){bb.items=bb.items.filter(function(i){return i!==pr[1]});saveMB();renderBoard()}return}
+  if((x=t.closest("[data-bdel]"))){if(x.dataset.arm){boards=boards.filter(function(q){return q.id!==x.dataset.bdel});saveMB();renderBoard()}else{x.dataset.arm="1";x.textContent="本当に削除する（作品とメモは残ります）";setTimeout(function(){if(x.isConnected){delete x.dataset.arm;x.textContent="ボードを削除"}},4000)}return}
+  if((x=t.closest("[data-bcopy]"))){var cb=boards.filter(function(q){return q.id===x.dataset.bcopy})[0];if(cb)copyText(bText(cb),function(ok){x.textContent=ok?"コピーしました":"コピーできませんでした";setTimeout(function(){x.textContent="テキストをコピー"},2000)});return}
+});
+document.addEventListener("input",function(e){
+  var t=e.target;
+  if(t.dataset&&t.dataset.mf&&memoId){var m=memos[memoId]||(memos[memoId]={});m[t.dataset.mf]=t.value;if(!MF.some(function(f){return m[f[0]]&&m[f[0]].trim()}))delete memos[memoId];saveMB()}
+});
+document.addEventListener("change",function(e){
+  var t=e.target;
+  if(t.dataset&&t.dataset.mb&&memoId){var b=boards.filter(function(q){return q.id===t.dataset.mb})[0];if(!b)return;var i=b.items.indexOf(memoId);if(t.checked&&i<0)b.items.push(memoId);if(!t.checked&&i>=0)b.items.splice(i,1);saveMB()}
+  if(t.dataset&&t.dataset.bname){var bn=boards.filter(function(q){return q.id===t.dataset.bname})[0];var nm=t.value.trim();if(bn&&nm){bn.name=nm;saveMB()}else if(bn){t.value=bn.name}}
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&$("#mmodal").classList.contains("open")){e.stopImmediatePropagation();memoClose()}},true);
+
+/* ---- 今日の3本 ---- */
+var PT={"受賞":["受賞作","b1"],"好み":["あなたに合いそう","b2"],"勉強":["勉強になる","b3"]};
+function pickHTML(p){
+  var pt=PT[p.pickType]||["おすすめ","b1"];
+  return '<div class="pk'+(watched[p.id]?' seen':'')+'"><div><div class="thumb card" data-id="'+esc(p.id)+'" tabindex="0" role="button" aria-label="'+esc(p.title)+'" style="background-image:url(\''+thumb(p)+'\');--kc:'+kc(arr(p.kind)[0])+'"><span class="play" style="opacity:1;background:rgba(0,0,0,.25)">▶</span></div></div>'+
+   '<div><span class="badge '+pt[1]+'">'+pt[0]+'</span><h3>'+esc(p.title)+'</h3>'+(p.award?'<div class="award">'+esc(p.award)+'</div>':'')+
+   '<div class="why">'+esc(p.why||"")+'</div>'+((p.watch&&p.watch.length)?'<ul>'+p.watch.map(function(w){return '<li>'+esc(w)+'</li>'}).join("")+'</ul>':'')+
+   '<div class="row"><button class="btn" data-open="'+esc(p.id)+'">再生する</button><button class="btn sec" data-seen="'+esc(p.id)+'">'+(watched[p.id]?'見た（取り消す）':'見た')+'</button><button class="btn sec" data-fav="'+esc(p.id)+'">'+(favs[p.id]?'★ お気に入り済み':'☆ お気に入り')+'</button></div></div></div>';
+}
+function renderToday(){
+  var all=visiblePicks(),dates=[];all.forEach(function(p){if(dates.indexOf(p.date)<0)dates.push(p.date)});
+  dates.sort().reverse();
+  if(!dates.length){$("#todayBody").innerHTML='<div class="empty"><b>まだ提案がありません</b>毎朝、新しい3本がここに届きます。</div>';return}
+  var h="";dates.forEach(function(d,i){
+    var list=all.filter(function(p){return p.date===d});
+    h+='<div class="dayhead">'+(i===0?(d===todayStr()?"今日":"最新")+"（"+d.replace(/-/g,"/")+"）":d.replace(/-/g,"/"))+'</div>'+list.map(pickHTML).join("");
+  });
+  $("#todayBody").innerHTML=h;
+}
+/* 保存・見た・興味なしの表示を、画面上の同じ作品すべてに反映する */
+function syncTile(id){
+  [].forEach.call(document.querySelectorAll("[data-dsave]"),function(b){if(b.dataset.dsave===id){b.textContent=favs[id]?"★ 保存済み":"☆ 保存"}});
+  [].forEach.call(document.querySelectorAll("[data-dst]"),function(b){if(b.dataset.did!==id)return;var k=b.dataset.dst,on=stt[id]===k;b.classList.toggle("on",on);b.textContent=k==="seen"?(on?"✓ 見た":"見た"):(on?"興味なし済":"興味なし")});
+}
+/* ---- ホーム：発見6本・ニュース3件（既存データを読むだけ） ---- */
+var hPrev=[],hList=[];
+function drawHomeDisc(){$("#hGrid").innerHTML=hList.length?hList.map(dtile).join(""):'<div class="empty"><b>未見の作品がありません</b></div>'}
+/* ホームが実際に表示されるときだけ抽選・加算する。再表示では同じ6本を出し、SHUFFLEで入れ替える */
+function renderHomeDisc(force){
+  if($("#v-today").classList.contains("hide"))return;
+  if(force||!hList.length){var pool=DISC.filter(function(v){return !stt[v.id]});hList=pickWorks(pool,6,hPrev);hPrev=hList.map(function(v){return v.id});logShown(hPrev)}
+  drawHomeDisc();
+}
+function renderHomeNews(){
+  var it=(window.NEWS&&window.NEWS.items)||[];
+  $("#hNews").innerHTML=it.slice().sort(function(a,b){return String(b.date).localeCompare(String(a.date))}).slice(0,3).map(function(n){return '<a href="'+esc(n.url)+'" target="_blank" rel="noopener"><div class="d">'+esc(n.date)+' · '+esc(n.category||"")+'</div><div class="t">'+esc(n.titleJa||n.title)+'</div></a>'}).join("")||'<div class="empty"><b>ニュースを読み込めませんでした</b></div>';
+}
+
+/* ---- 発見（ランダム・リンク先で見る） ---- */
+var stt=store("rl_st")||{};
+var DISC=(window.DISCOVER||[]).map(function(d){d._decade=decadeOf(d.year);d._src=d.src;return d});
+var DFAC=[{f:"kind",n:"種類",pref:KINDS},{f:"region",n:"地域",pref:["日本","海外"]},{f:"_decade",n:"年代",pref:["2020年代","2010年代","2000年代","1990年代","1980年代","1970年代","1960年代","1950年代","1940年代以前"]},{f:"look",n:"表現",pref:["実写","CG","アニメ","ミックス"]},{f:"tech",n:"手法"},{f:"_src",n:"出どころ"}];
+var dsel={},dshown=[];DFAC.forEach(function(x){dsel[x.f]={}});
+function dnorm(x){return String(x||"").normalize("NFKC").toLowerCase()}
+function dhay(v){return v._hay||(v._hay=dnorm([v.title,v.credit,v.director,v.desc,arr(v.kind).join(" "),arr(v.tech).join(" "),arr(v.motif).join(" "),v.region,v.country,v.look,v.year].filter(Boolean).join(" ")))}
+var PBAD=/^(英国|ソ連|米国|カナダ|日本|ドイツ|フランス|オーストリア|アメリカ|イギリス|ロシア|Vimeo\s*スタッフピック|スタッフピック)$/;
+var PROLE=/(監督|制作|撮影|カメラ|DP|VFX|CG|代理店|出演|編集|プロデュース|ディレクション|演出|音楽|振付|アニメーション|制作会社)$/i;
+function splitTop(t){var out=[],d=0,cur="";for(var i=0;i<t.length;i++){var c=t[i];if(c==="（"||c==="(")d++;else if(c==="）"||c===")")d=Math.max(0,d-1);if(d===0&&(c==="、"||c===","||c==="，"||c==="&"||c==="＆")){out.push(cur);cur=""}else cur+=c}out.push(cur);return out.reduce(function(a,x){return a.concat(x.split(/ and /))},[])}
+function parsePeople(v){
+  if(v._ppl)return v._ppl;var out=[],seen={};
+  function add(n){n=String(n||"").replace(/(ほか|など|監修)$/,"").replace(/[\*＊]+$/,"").trim();if(n.length<2||PBAD.test(n)||/[『』「」]/.test(n))return;var k=dnorm(n);if(seen[k])return;seen[k]=1;out.push(n)}
+  function names(t){splitTop(t).forEach(function(p){var m=p.match(/^(.*?)[（(](.*)[）)]\s*$/);if(m){add(m[1]);names(m[2])}else add(p)})}
+  String(v.credit||"").split(/[／\/]/).forEach(function(seg){seg=seg.trim();var m=seg.match(/^(\S+)[\s　]+(.+)$/);if(m&&PROLE.test(m[1]))seg=m[2];names(seg)});
+  if(v.director)names(String(v.director));
+  return (v._ppl=out)}
+var dpers="";
+var PORGS={};["SOFTSPOT","Academy","MJZ","Leo UK","Untold Studios","Partizan","Framestore","Omelet","Tsawa","アードマン","カナダ国立映画制作庁"].forEach(function(n){PORGS[dnorm(n)]="org"});
+["OK Go","水溜りボンド","Bedroom","クエイ兄弟"].forEach(function(n){PORGS[dnorm(n)]="unit"});
+function nameKind(v,n){var k=PORGS[dnorm(n)];if(k)return k;var segs=String(v.credit||"").split(/[／\/]/);for(var i=0;i<segs.length;i++){if(segs[i].indexOf(n)<0)continue;var m=segs[i].trim().match(/^(\S+)[\s　]+/);if(m&&/^(制作|代理店|VFX|制作会社)$/.test(m[1]))return"org"}return""}
+var PTITLE={org:"この会社・組織が関わった作品を探す",unit:"このユニット・グループが関わった作品を探す","":"この名前が関わった作品を探す"};
+function hasPerson(v,name){var k=dnorm(name);return parsePeople(v).some(function(n){return dnorm(n)===k})}
+function creditHTML(v){
+  var c=esc(v.credit||""),ps=parsePeople(v).filter(function(n){return String(v.credit||"").indexOf(n)>-1}).sort(function(a,b){return b.length-a.length}),slots=[];
+  ps.forEach(function(n){var e=esc(n),at=c.indexOf(e);if(at<0)return;var tok="\u0002"+slots.length+"\u0003";var kd=nameKind(v,n);slots.push('<button class="dper'+(kd?' d'+kd:'')+'" data-per="'+e+'" title="'+PTITLE[kd]+'">'+e+'</button>');c=c.slice(0,at)+tok+c.slice(at+e.length)});
+  return c.replace(/\u0002(\d+)\u0003/g,function(_,i){return slots[+i]})}
+function dQuery(){var el=$("#dq");return el?el.value.trim():""}
+function dfiltered(){var q=dQuery(),toks=q?dnorm(q).split(/\s+/).filter(Boolean):[];return DISC.filter(function(v){if(dpers&&!hasPerson(v,dpers))return false;if(toks.length){var h=dhay(v);if(!toks.every(function(t){return h.indexOf(t)>-1}))return false}else if(dpers){}else if(!$("#dinc").checked&&stt[v.id])return false;if(toks.length||dpers)return true;for(var i=0;i<DFAC.length;i++){var f=DFAC[i].f,ks=Object.keys(dsel[f]);if(!ks.length)continue;var have=arr(v[f]);if(!ks.some(function(k){return have.indexOf(k)>-1}))return false}return true})}
+function dFacets(){
+  var h="";DFAC.forEach(function(x){
+    var vals=facetValues(DISC,x.f,x.pref);if(!vals.length)return;
+    var none=!Object.keys(dsel[x.f]).length;
+    h+='<div class="frow"><div class="fl">'+x.n+'</div><div class="chips"><button class="chip'+(none?' on':'')+'" data-dall="'+x.f+'">すべて</button>'+vals.slice(0,14).map(function(o){return '<button class="chip'+(dsel[x.f][o.k]?' on':'')+'" data-df="'+x.f+'" data-dk="'+esc(o.k)+'">'+esc(o.k)+'<small>'+o.n+'</small></button>'}).join("")+'</div></div>'});
+  $("#dfrows").innerHTML=h;
+}
+function fmtLen(n){if(n>=3600){var m=Math.round(n/60);return Math.floor(m/60)+"時間"+(m%60?m%60+"分":"")}return n>=60?Math.round(n/60*10)/10+"分":n+"秒"}
+function tagged(t){var p=String(t).split('\u0001');return esc(p[0])+(p[1]?'<span class="est">'+esc(p[1])+'</span>':'')}
+function dlink(v){
+  var u=v.url||("https://www.youtube.com/results?search_query="+encodeURIComponent(v.search||v.title));
+  return {u:u,label:v.url?(v.src==="Vimeo"?"Vimeoで見る":"作品ページで見る"):"YouTubeで探す"};
+}
+/* サムネイル：登録データの確認済みURL → YouTube公式サムネイル（動画IDから）。取得できなければ画像なし。
+   Vimeoの画像は閲覧時に取得せず、公式oEmbedで確認したURLを thumbnailUrl に登録する。 */
+function dThumbSrc(v){if(v.thumbnailUrl)return v.thumbnailUrl;if(v.thumbnailUrl===null)return "";var m=(v.url||"").match(/(?:youtube\.com\/watch\?(?:[^#]*&)?v=|youtu\.be\/)([\w-]{11})/);return m?"https://i.ytimg.com/vi/"+m[1]+"/hqdefault.jpg":""}
+function dThumbHTML(v){var src=dThumbSrc(v);return src?'<img class="dthumb" src="'+esc(src)+'" alt="" width="320" height="180" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':""}
+function dtile(v){
+  var k=arr(v.kind)[0]||"",L=dlink(v);
+  var rows=[];
+  if(v.tech&&v.tech.length)rows.push(["手法",v.tech.join("、")]);
+  if(v.motif&&v.motif.length)rows.push(["モチーフ",v.motif.join("、")]);
+  var bk=/未確認|記載なし|記録は未確認/.test(v.budget||"未確認")?"不明":(v.budget_kind||"媒体公表");
+  rows.push(["予算",(v.budget||"未確認")+'\u0001'+bk]);
+  rows.push(["規模感",(v.scale||"未確認")+(v.scale&&v.scale!=="未確認"?'\u0001推定':"")]);
+  if(v.lenSec)rows.push(["尺",fmtLen(v.lenSec)]);
+  var image=dThumbHTML(v);
+  return '<article class="dt" style="--kc:'+kc(k)+'">'+image+'<div class="dtop"><div class="dyear">'+esc(v.year||"")+'</div><div class="dsrc">'+esc(arr(v.kind).join("・"))+'<br>'+esc([v.country||v.region,v.look].filter(Boolean).join("・"))+'</div></div>'+
+   '<div class="dbody"><h3>'+esc(v.title)+'</h3><div class="dcredit">'+creditHTML(v)+'</div>'+
+   (v.desc?'<div class="ddesc">'+esc(v.desc)+'</div>':"")+
+   (v.observation?'<div class="ddesc"><b>映像の印象</b> '+esc(v.observation)+'</div>':"")+
+   '<dl>'+rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+tagged(r[1])+'</dd>'}).join("")+'</dl>'+
+   '<div class="drow"><a class="btn blue" target="_blank" rel="noopener" href="'+esc(L.u)+'">'+L.label+'</a><button class="btn sec" data-dsave="'+esc(v.id)+'">'+(favs[v.id]?'★ 保存済み':'☆ 保存')+'</button><button class="btn sec'+(stt[v.id]==="seen"?' on':'')+'" data-dst="seen" data-did="'+esc(v.id)+'">'+(stt[v.id]==="seen"?'✓ 見た':'見た')+'</button><button class="btn sec'+(stt[v.id]==="skip"?' on':'')+'" data-dst="skip" data-did="'+esc(v.id)+'">'+(stt[v.id]==="skip"?'興味なし済':'興味なし')+'</button>'+mbBtn(v.id)+'</div></div></article>';
+}
+function dRender(){
+  var pool=dfiltered(),q=dQuery();$("#v-disc").classList.toggle("searching",!!(q||dpers));var chip=$("#dperchip");chip.classList.toggle("hide",!dpers);chip.innerHTML=dpers?'<span>関わった作品：<b>'+esc(dpers)+'</b></span><button class="btn sec" data-perclear="1">解除</button>':"";$("#dcount").textContent=DISC.length?((dpers?"「"+dpers+"」が関わった作品 ":"")+(q?(dpers?"（「"+q+"」で絞り込み）":"「"+q+"」で ")+" ":"")+pool.length+" / "+DISC.length+" 本"+(dpers?"":(q?"が見つかりました":"が条件に合います"))):"";
+  $("#dgrid").innerHTML=dshown.length?dshown.map(dtile).join(""):((q||dpers)&&!pool.length?'<div class="empty"><b>「'+esc(dpers&&q?dpers+"」×「"+q:(q||dpers))+'」に合う作品がありません</b>別の言葉で探すか、下の条件を「すべて」に戻してください。</div>':'<div class="empty"><b>「ランダムに6本出す」を押してください</b>条件を選ぶと、その中からランダムに出ます。</div>');
+}
+var shownLog=store("rl_shown")||{};
+function dShuffle(){dshown=pickWorks(dfiltered(),6,dshown.map(function(x){return x.id}));logShown(dshown.map(function(x){return x.id}));dRender()}
+function dOpen(){dFacets();if(!dshown.length){dshown=pickWorks(dfiltered(),6,[]);logShown(dshown.map(function(x){return x.id}))}dRender()}
+var VIEWS=["today","disc","lib","idea","gacha","tut","pl","cand","imp","fav","board"];
+var GROUP_OF={today:"home",disc:"discover",lib:"discover",idea:"discover",gacha:"gacha",tut:"learn",fav:"collection",pl:"collection",cand:"collection",imp:"collection",board:"collection"};
+function show(v){
+  VIEWS.forEach(function(x){$("#v-"+x).classList.toggle("hide",x!==v)});
+  var g=GROUP_OF[v];
+  Array.prototype.forEach.call(document.querySelectorAll("#tabs button,#tabbar button"),function(b){b.classList.toggle("on",b.dataset.g===g)});
+  var many=false;Array.prototype.forEach.call(document.querySelectorAll("#subtabs button"),function(b){var inG=b.dataset.gr===g;b.classList.toggle("hide",!inG);b.classList.toggle("on",inG&&b.dataset.v===v);if(inG)many=true});
+  $("#subtabs").classList.toggle("hide",!many);
+  if(v==="today"){renderToday();renderHomeDisc();renderHomeNews()}if(v==="disc")dOpen();if(v==="gacha")gDrawRows();if(v==="fav")renderFav();if(v==="board")renderBoard();if(v==="tut")renderTut();if(v==="pl")renderPl();if(v==="cand")renderCand();if(v==="idea"){buildIdeas();renderIdea()}
+  window.scrollTo(0,0);try{history.replaceState(null,"","#"+v)}catch(e){}
+}
+document.addEventListener("click",function(e){
+  var t=e.target;
+  var tab=t.closest("#tabs button,#subtabs button,#tabbar button");if(tab){show(tab.dataset.v);return}
+  var op=t.closest("[data-open]");if(op){openVideo(op.dataset.open);return}
+  var sn=t.closest("[data-seen]");if(sn){var sid=sn.dataset.seen;if(watched[sid])delete watched[sid];else watched[sid]=1;store("rl_seen",watched);renderToday();return}
+  var fv=t.closest("[data-fav]");if(fv){e.stopPropagation();var id=fv.dataset.fav;if(favs[id])delete favs[id];else favs[id]=1;store("rl_favs",favs);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-fav="'+id+'"]'),function(el){if(el.id==="mfav")el.textContent=favs[id]?"★ お気に入り済み":"☆ お気に入りに入れる";else{el.classList.toggle("on",!!favs[id]);el.textContent=favs[id]?"★":"☆"}});
+    if(!$("#v-fav").classList.contains("hide"))renderFav();return}
+  var gs=t.closest("[data-gs]");if(gs){var gk=gs.dataset.gs,go=gs.dataset.go;gsel[gk]=gsel[gk]===go?"":go;gDrawRows();return}
+  var gd=t.closest("[data-gdice]");if(gd){var ax=GAX.filter(function(x){return x.k===gd.dataset.gdice})[0];gsel[ax.k]=ax.opts[Math.floor(Math.random()*ax.opts.length)];gDrawRows();return}
+  var dst=t.closest("[data-dst]");if(dst){var di=dst.dataset.did,ds=dst.dataset.dst;if(stt[di]===ds)delete stt[di];else stt[di]=ds;store("rl_st",stt);dRender();syncTile(di);return}
+  var dsv=t.closest("[data-dsave]");if(dsv){var did=dsv.dataset.dsave;if(favs[did])delete favs[did];else favs[did]=1;store("rl_favs",favs);dRender();syncTile(did);return}
+  var per=t.closest("[data-per]");if(per){dpers=per.dataset.per;dshown=dfiltered();if($("#v-disc").classList.contains("hide"))show("disc");dRender();window.scrollTo(0,0);return}
+  if(t.closest("[data-perclear]")){dpers="";dshown=dQuery()?dfiltered():pickWorks(dfiltered(),6,[]);dRender();return}
+  var da=t.closest("[data-dall]");if(da){dsel[da.dataset.dall]={};dFacets();dShuffle();return}
+  var dfc=t.closest("[data-df]");if(dfc){var df=dfc.dataset.df,dk=dfc.dataset.dk;if(dsel[df][dk])delete dsel[df][dk];else dsel[df][dk]=1;dFacets();dShuffle();return}
+  var ch=t.closest(".chip");
+  if(ch){
+    if(ch.dataset.all){sel[ch.dataset.all]={};buildFacets();renderLib();return}
+    if(ch.dataset.more){expanded[ch.dataset.more]=!expanded[ch.dataset.more];buildFacets();return}
+    if(ch.dataset.f){var f=ch.dataset.f,k=ch.dataset.k;if(sel[f][k])delete sel[f][k];else sel[f][k]=1;buildFacets();renderLib();return}
+    if(ch.dataset.idea){ideaSel=(ideaSel===ch.dataset.idea)?null:ch.dataset.idea;buildIdeas();renderIdea();return}
+    if(ch.dataset.tut){tutSel=(tutSel===ch.dataset.tut)?null:ch.dataset.tut;renderTut();return}
+  }
+  var ad=t.closest("[data-adopt]");if(ad){var i=+ad.dataset.adopt,c=readCand(i);if(c){if(!c.kind||!c.kind.length){$("#umsg").textContent="";}userAdds.push(c);cands.splice(i,1);store("rl_user",userAdds);store("rl_cand",cands);buildLib();buildFacets();renderLib();renderCand();drawStats()}return}
+  var dl=t.closest("[data-del]");if(dl){cands.splice(+dl.dataset.del,1);store("rl_cand",cands);renderCand();drawStats();return}
+  var card=t.closest(".card");if(card){openVideo(card.dataset.id);return}
+  if(t===$("#modal")||t.closest("#mclose"))closeVideo();
+});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape")closeVideo();
+  var a=document.activeElement;if((e.key==="Enter"||e.key===" ")&&a&&a.classList.contains("card")){e.preventDefault();openVideo(a.dataset.id)}
+});
+$("#dshuffle").addEventListener("click",dShuffle);
+$("#dq").addEventListener("input",function(){if(dQuery()||dpers){dshown=dfiltered()}else{dshown=pickWorks(dfiltered(),6,[])}dRender()});
+$("#dinc").addEventListener("change",function(){dFacets();dShuffle()});
+$("#groll").addEventListener("click",gRoll);
+$("#greset").addEventListener("click",function(){gsel={};gDrawRows();$("#gdgrid").innerHTML="";$("#ggrid").innerHTML="";$("#gnote").textContent=""});
+$("#dall").addEventListener("click",function(){dshown=dfiltered();dRender()});
+$("#q").addEventListener("input",renderLib);
+$("#sort").addEventListener("change",renderLib);
+$("#brief").addEventListener("input",renderIdea);
+$("#reset").addEventListener("click",function(){FACETS.forEach(function(x){sel[x.f]={}});$("#q").value="";buildFacets();renderLib()});
+$("#impGo").addEventListener("click",importIds);
+$("#exportU").addEventListener("click",function(){
+  if(!userAdds.length){$("#umsg").textContent="採用済みの映像がまだありません。";return}
+  try{navigator.clipboard.writeText(JSON.stringify(userAdds,null,1)).then(function(){$("#umsg").textContent="コピーしました。Claudeに貼ると、ライブラリに正式に取り込めます。"},function(){$("#umsg").textContent="コピーできませんでした。"})}catch(e){$("#umsg").textContent="コピーできませんでした。"}
+});
+buildFacets();renderLib();gDrawRows();drawStats();renderToday();renderHomeNews();$("#hShuf").addEventListener("click",function(){renderHomeDisc(true)});document.addEventListener("click",function(e){var g=e.target.closest("[data-goto]");if(g)show(g.dataset.goto)});
+var h=(location.hash||"").replace("#","");show(VIEWS.indexOf(h)>0?h:"today");
+})();
+</script>
+</body>
+</html>

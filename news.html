@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121212">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="REFLAB.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<title>カメラ・映像ニュース</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="tape"></div>
+<header class="top"><div class="top-in">
+  <div class="logo">カメラ・映像ニュース</div>
+  <div class="stats" id="upd"></div>
+  <nav class="tabs" id="tabs">
+    <button data-v="new" class="on">最新情報</button>
+    <button data-v="prod">新製品</button>
+    <button data-v="month">今月の流れ</button>
+    <a class="ext" href="index.html">参考映像ライブラリ</a>
+  </nav>
+</div></header>
+<main><div class="nwrap" id="root">
+  <div class="bar" style="justify-content:space-between;flex-wrap:wrap">
+    <input type="search" id="q" placeholder="機種名・メーカー・キーワードで検索" style="max-width:520px">
+    <div class="fsz">文字<button data-z="S">小</button><button data-z="M" class="on">中</button><button data-z="L">大</button><button data-z="XL">特大</button></div>
+  </div>
+  <div class="cats" id="cats"></div>
+  <div id="body"></div>
+</div></main>
+<script src="data/news.js"></script>
+<script src="data/news-auto.js"></script>
+<script>
+(function(){
+"use strict";
+var REV=(window.NEWS&&window.NEWS.items)||[];   /* Claudeが確認し、日本語の見出し・要約を付けたもの */
+var AUTO=(window.NEWS_AUTO&&window.NEWS_AUTO.items)||[]; /* 自動収集（見出しとリンクのみ・未翻訳） */
+var seenU={};REV.forEach(function(n){seenU[n.url]=1});
+var N=REV.concat(AUTO.filter(function(n){return !seenU[n.url]}));
+var $=function(s){return document.querySelector(s)};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+function store(k,v){try{if(v===undefined){return localStorage.getItem(k)}localStorage.setItem(k,v)}catch(e){return null}}
+var WD=["日","月","火","水","木","金","土"];
+function dl(d){var x=new Date(d+"T00:00:00");if(isNaN(x))return d||"";return (x.getMonth()+1)+"月"+x.getDate()+"日（"+WD[x.getDay()]+"）"}
+function su(u){return /^https?:\/\//i.test(u||"")?u:"#"}
+var view="new",cat=null;
+function meta(n){return '<div class="nm"><span>'+esc(n.category||"")+'</span><span>'+esc(n.source||"")+'</span></div>'}
+function row(n){return '<a class="nrow" href="'+esc(su(n.url))+'" target="_blank" rel="noopener"><div class="nd">'+esc(dl(n.date))+'</div><div><div class="nt">'+esc(n.titleJa||n.title)+(n.auto?'<span class="autob">自動収集・未翻訳</span>':'')+'</div>'+(n.summaryJa?'<div class="ns">'+esc(n.summaryJa)+'</div>':'')+meta(n)+'</div></a>'}
+var CW={"新製品":3,"業界":2,"ソフト":2,"イベント":1,"噂":0};
+/* 今月のランキング：Claudeが付けた rank（1〜5）があればその順。なければ暫定（注目→新製品→業界、新しい順） */
+function monthRank(){
+  var rv=REV.slice().sort(byDate);if(!rv.length)return null;
+  var d=new Date(),cur=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2);
+  var has=rv.some(function(n){return (n.date||"").slice(0,7)===cur});
+  var ym=has?cur:(rv[0].date||"").slice(0,7);if(!ym)return null;
+  var m=rv.filter(function(n){return (n.date||"").slice(0,7)===ym});
+  /* 1〜5位が全部そろっているときだけ確定表示。欠けていれば暫定 */
+  var ranked=[1,2,3,4,5].map(function(k){return m.filter(function(n){return +n.rank===k})[0]});
+  if(ranked.every(Boolean))return {ym:ym,items:ranked,prov:false};
+  var p=m.slice().sort(function(a,b){return (b.pick?1:0)-(a.pick?1:0)||(CW[b.category]||0)-(CW[a.category]||0)||byDate(a,b)});
+  return {ym:ym,items:p.slice(0,5),prov:true};
+}
+function rankHTML(){
+  var r=monthRank();if(!r||!r.items.length)return "";
+  return '<div class="rank"><h2>'+esc(+r.ym.slice(5))+'月のニュース TOP5</h2><div class="sub" style="margin-top:2px">'+(r.prov?'順位は暫定です。Claudeの「注目」→新製品→業界の順に、新しいものを優先しています。次の更新でClaudeが重要度の順位を付けます。':'Claudeが今月の話題から、重要度の順に選びました。')+'</div><ol>'+r.items.map(function(n,i){return '<li><span class="rk">'+(i+1)+'</span><div><a href="'+esc(su(n.url))+'" target="_blank" rel="noopener">'+esc(n.titleJa||n.title)+'</a>'+(n.summaryJa?'<p>'+esc(n.summaryJa)+'</p>':'')+'<div class="nm"><span>'+esc(dl(n.date))+'</span><span>'+esc(n.category||"")+'</span><span>'+esc(n.source||"")+'</span></div></div></li>'}).join("")+'</ol></div>';
+}
+function byDate(a,b){return (b.date||"").localeCompare(a.date||"")}
+function list(items){
+  var h="",last="";items.forEach(function(n){if(n.date!==last){last=n.date;h+='<div class="dayh">'+esc(dl(n.date))+'</div>'}h+=row(n)});return h;
+}
+function filt(){
+  var q=($("#q").value||"").toLowerCase().trim();
+  return N.filter(function(n){
+    if(cat&&n.category!==cat)return false;
+    if(q&&[n.title,n.titleJa,n.summaryJa,n.source,n.category].join(" ").toLowerCase().indexOf(q)<0)return false;
+    return true}).sort(byDate);
+}
+function render(){
+  var cs=[];N.forEach(function(n){if(n.category&&cs.indexOf(n.category)<0)cs.push(n.category)});
+  $("#cats").innerHTML=view==="new"&&cs.length?'<button class="chip'+(!cat?' on':'')+'" data-c="">すべて</button>'+cs.map(function(c){return '<button class="chip'+(cat===c?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join(""):"";
+  if(!N.length){$("#body").innerHTML='<div class="empty"><b>まだニュースがありません</b>毎朝の自動更新が始まると、今日の注目がここに並びます。</div>';return}
+  var all=filt(),h="";
+  if(view==="new"){
+    var latest=all.length?all[0].date:"",q=($("#q").value||"").trim();
+    var picks=(!q&&!cat)?all.filter(function(n){return n.date===latest&&n.pick}).slice(0,5):[];
+    if(!picks.length&&!q&&!cat)picks=all.filter(function(n){return n.date===latest}).slice(0,3);
+    if(!q&&!cat)h+=rankHTML();
+    if(picks.length)h+='<div class="picks"><h2>今日の注目</h2><div class="sub" style="margin-top:2px">'+esc(dl(latest))+' 更新</div><ol>'+picks.map(function(n){return '<li><div><a href="'+esc(su(n.url))+'" target="_blank" rel="noopener">'+esc(n.titleJa||n.title)+'</a></div>'+(n.summaryJa?'<p>'+esc(n.summaryJa)+'</p>':'')+'</li>'}).join("")+'</ol></div>';
+    h+=list(all.filter(function(n){return picks.indexOf(n)<0}));
+  }else if(view==="prod"){
+    var p=all.filter(function(n){return n.category==="新製品"});
+    h=p.length?list(p):'<div class="empty"><b>新製品の情報はまだありません</b>カメラ・レンズ・機材の発表があると、ここに集まります。</div>';
+  }else{
+    var ym=(all[0]&&all[0].date||"").slice(0,7),m=all.filter(function(n){return (n.date||"").slice(0,7)===ym});
+    h=m.length?'<div class="sub" style="margin-bottom:6px">'+esc(ym.replace("-","年")+"月")+'の出来事を、古い順に並べています。</div>'+list(m.slice().reverse()):'<div class="empty"><b>今月のデータはまだありません</b></div>';
+  }
+  $("#body").innerHTML=h||'<div class="empty"><b>該当するニュースがありません</b>検索語やカテゴリを変えてください。</div>';
+}
+function zoom(z){var r=$("#root");r.className="nwrap z"+z;Array.prototype.forEach.call(document.querySelectorAll("[data-z]"),function(b){b.classList.toggle("on",b.dataset.z===z)});store("nz",z)}
+document.addEventListener("click",function(e){
+  var t=e.target,tab=t.closest("#tabs button");if(tab){view=tab.dataset.v;Array.prototype.forEach.call(document.querySelectorAll("#tabs button"),function(b){b.classList.toggle("on",b===tab)});render();return}
+  var c=t.closest("[data-c]");if(c){cat=c.dataset.c||null;render();return}
+  var z=t.closest("[data-z]");if(z)zoom(z.dataset.z);
+});
+$("#q").addEventListener("input",render);
+var u=window.NEWS&&window.NEWS.updated;$("#upd").innerHTML=u?'最終収集 <b>'+esc(u)+'</b>':"";
+zoom(store("nz")||"M");render();
+})();
+</script>
+</body>
+</html>
