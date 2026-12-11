@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-10 19:35",
- "updatedEpoch": 1796898915,
+ "updated": "2026-12-11 15:51",
+ "updatedEpoch": 1796971916,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,76 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-11",
+   "title": "富士フイルム、大幅に価格を抑えたシネマカメラ「GFX ETERNA 55」ボディ単体モデル登場",
+   "url": "https://jp.pronews.com/news/202612111401807658.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "富士フイルム、T3.5パワーズーム2本とEVFが付属する「GFX ETERNA 55 Plus」発売",
+   "url": "https://jp.pronews.com/news/202612111401807668.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Adobe、MetaのAI「Muse」に対応。Claude連携も強化",
+   "url": "https://jp.pronews.com/news/202612111242808616.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Peak Design、iPhone 18 Proシリーズ用「ナー ケース」発売",
+   "url": "https://jp.pronews.com/news/202612111201808030.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Peak Design、軽量ローリングケース「ローラー ライト」発売",
+   "url": "https://jp.pronews.com/news/202612111201808050.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "LAOWA、「LAOWA ACRIS 35mm F2.8 1x Macro APO」発売。フルフレーム対応AF35mm等倍マクロレンズ",
+   "url": "https://jp.pronews.com/news/202612111107804180.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Thypoch、「Voyager AF 24-50mm f/2.8」ニコンZマウント用発売",
+   "url": "https://jp.pronews.com/news/202612111039808468.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "ST 2110からソフトウェアへ―Media over IPとプライベート5Gを活用したフランス・テレビジョンの放送設備改革 Vol.07 [今和泉仁の映像テクノロジー]",
+   "url": "https://jp.pronews.com/column/202612110902805919.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Saramonic WiTalk9 Xでわかる、初めてのインカムの導入・選択のポイント Vol.07 [YouTubeスタイルでいこう！]",
+   "url": "https://jp.pronews.com/column/202612110901805010.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Blackmagic Design導入事例：Montesanoの広告キャンペーンの場合",
+   "url": "https://jp.pronews.com/news/202612110829808190.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
   {
    "date": "2026-12-10",
    "title": "Pelican AEGIS Sx5 Access Sling on sale for $24.95 USD",
@@ -78,79 +148,37 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-10",
-   "title": "European Film Awards 2027 – Fatherland Leads With 11 Nominations and Joins the LUX Audience Award Shortlist",
-   "url": "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/",
+   "title": "Sony FX3 & FX6 Get Open Gate Via Hack | Nikon Z70 With 8K RAW | Camera Shipments to China Halve – Focus Check ep146",
+   "url": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/",
    "source": "CineD（海外）",
    "auto": true
   },
   {
    "date": "2026-12-10",
-   "title": "ニコン宇宙シンポジウム取材。光学技術が切り開く宇宙の可能性 [Report NOW!]",
-   "url": "https://jp.pronews.com/news/202612101817807871.html",
-   "source": "PRONEWS",
+   "title": "SmallHD PageOS 6.4.2 Released – EL Zone F-Log2 C Support for GFX ETERNA 55, Camera-Specific Clipping, File-Based License Activation",
+   "url": "https://www.cined.com/smallhd-pageos-6-4-2-released-el-zone-f-log2-c-support-for-gfx-eterna-55-camera-specific-clipping-file-based-license-activation/",
+   "source": "CineD（海外）",
    "auto": true
   },
   {
    "date": "2026-12-10",
-   "title": "ブラックマジックデザイン、「Blackmagic Video Assist 3.24」をリリース。ソニーFX6からのBlackmagic RAW収録サポートを追加",
-   "url": "https://jp.pronews.com/news/202612101709808252.html",
-   "source": "PRONEWS",
+   "title": "SmallRig x CineD OrBrella Update: Final Sample Testing Completed, All Functions Working",
+   "url": "https://www.cined.com/smallrig-x-cined-orbrella-update-final-sample-testing-completed-all-functions-working/",
+   "source": "CineD（海外）",
    "auto": true
   },
   {
    "date": "2026-12-10",
-   "title": "キヤノン、ミラーレスカメラ「EOS R8 Mark II」ファームウエア Version 1.0.1公開",
-   "url": "https://jp.pronews.com/news/202612101636808279.html",
-   "source": "PRONEWS",
+   "title": "MEIKE 35mm f/1.2 MIX Announced – Fast APS-C Autofocus Prime for Sony E, Nikon Z and FUJIFILM X",
+   "url": "https://www.cined.com/meike-35mm-f-1-2-mix-announced-fast-aps-c-autofocus-prime-for-sony-e-nikon-z-and-fujifilm-x/",
+   "source": "CineD（海外）",
    "auto": true
   },
   {
    "date": "2026-12-10",
-   "title": "アドビ、「Adobe Firefly」でGoogle最新画像生成モデル「Gemini Nano Banana 3」の提供開始",
-   "url": "https://jp.pronews.com/news/202612101416808232.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "富士フイルム、「ETERNA ProRemote」を無償提供開始",
-   "url": "https://jp.pronews.com/news/202612101300808115.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "MultiDyne、SlideKamera買収でMRMC事業を強化",
-   "url": "https://jp.pronews.com/news/202612101113808104.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "IMAGICA Lab.「銀座7丁目スタジオ 5F新プレビュー室」を体験 [Report NOW!]",
-   "url": "https://jp.pronews.com/news/202612101026805491.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "IMAGICA Lab.、銀座・大阪の設備刷新。新MA室などを新設",
-   "url": "https://jp.pronews.com/news/202612101006807875.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Mac画面録画アプリ「Window Capture」、内部音声収録やカット編集に対応 [APP SPOT]",
-   "url": "https://jp.pronews.com/news/202612100926807918.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "第17回高校生デジタルフォトコンテスト、史上初のグランプリ連覇",
-   "url": "https://jp.pronews.com/news/202612100912807842.html",
-   "source": "PRONEWS",
+   "title": "European Film Awards 2027 – Fatherland Leads With 11 Nominations and Joins the LUX Audience Award Shortlist",
+   "url": "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/",
+   "source": "CineD（海外）",
    "auto": true
   },
   {
@@ -227,34 +255,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-08",
    "title": "OWC ThunderBay Dual Introduced – Two-Bay Thunderbolt 5 RAID with HDMI 2.1, 2.5GbE and a Built-In Dock",
    "url": "https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "title": "TECNO One-Sensor, Full-Focal Architecture Concept – Three Lenses, One 200MP Sensor, Rotating Turntable",
-   "url": "https://www.cined.com/tecno-one-sensor-full-focal-architecture-concept-three-lenses-one-200mp-sensor-rotating-turntable/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Deity Sidus TC Sync 1.9 Released – Overlapping Audio Tracks, 6K and 8K XML Presets, and Improved Timecode Reading",
-   "url": "https://www.cined.com/deity-sidus-tc-sync-1-9-released-overlapping-audio-tracks-6k-and-8k-xml-presets-and-improved-timecode-reading/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "title": "FUJIFILM GFX ETERNA 55 Firmware 1.20 Released – ETERNA ProRemote App, VF-GFXC2 Viewfinder Support and MXF Playback",
-   "url": "https://www.cined.com/fujifilm-gfx-eterna-55-firmware-1-20-released-eterna-proremote-app-vf-gfxc2-viewfinder-support-and-mxf-playback/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Leica Q3 43 Monochrom Announced – 8K Black-and-White Video, L-Log, 60MP Monochrome Sensor",
-   "url": "https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor/",
    "source": "CineD（海外）",
    "auto": true
   }
