@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-11 15:51",
- "updatedEpoch": 1796971916,
+ "updated": "2026-12-12 00:47",
+ "updatedEpoch": 1797004039,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,62 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-12",
+   "title": "Last-Minute Gifts for Filmmakers – 12 Ideas for the Holidays",
+   "url": "https://www.cined.com/last-minute-gifts-for-filmmakers-12-ideas-for-the-holidays/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Filmstro PRO for Mac Released – Adaptive Music with Keyframes in a Native Desktop App",
+   "url": "https://www.cined.com/filmstro-pro-for-mac-desktop-app/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Free High-Speed Filmmaking Course on MZed – Lesson 1: Same-Day Super Slow Motion at 670 fps",
+   "url": "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "YouTube Takes a Stand Against AI-Generated Music – No Subscription Payouts, Singing Voice Detection and AI Labels",
+   "url": "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "OPPO Teases a Possible DJI Osmo Pocket Rival – Dual Lenses, 1-Inch Sensor, 17 Stops of Dynamic Range",
+   "url": "https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "「Rokid Glasses」体験会開催。ハンズフリー撮影を体験",
+   "url": "https://jp.pronews.com/news/202612111900808720.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "通信速度測定アプリ「nPerf」刷新。通信品質を詳しく分析 [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612111716808549.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Viltrox、APS-Cカメラ用「AF 40mm F1.2 Pro」を発売。フラッグシップ級光学性能と超大口径F1.2装備",
+   "url": "https://jp.pronews.com/news/202612111652808502.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
   {
    "date": "2026-12-11",
    "title": "富士フイルム、大幅に価格を抑えたシネマカメラ「GFX ETERNA 55」ボディ単体モデル登場",
@@ -66,27 +122,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-11",
    "title": "Thypoch、「Voyager AF 24-50mm f/2.8」ニコンZマウント用発売",
    "url": "https://jp.pronews.com/news/202612111039808468.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "ST 2110からソフトウェアへ―Media over IPとプライベート5Gを活用したフランス・テレビジョンの放送設備改革 Vol.07 [今和泉仁の映像テクノロジー]",
-   "url": "https://jp.pronews.com/column/202612110902805919.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Saramonic WiTalk9 Xでわかる、初めてのインカムの導入・選択のポイント Vol.07 [YouTubeスタイルでいこう！]",
-   "url": "https://jp.pronews.com/column/202612110901805010.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Blackmagic Design導入事例：Montesanoの広告キャンペーンの場合",
-   "url": "https://jp.pronews.com/news/202612110829808190.html",
    "source": "PRONEWS",
    "auto": true
   },
@@ -220,41 +255,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-09",
    "title": "DJI Osmo Pocket 4P Firmware Update Released – Automatic D-Log Switch at 3x, Film Tone for Photos, Auto Media Transfer for More Phones",
    "url": "https://www.cined.com/dji-osmo-pocket-4p-firmware-update-released-automatic-d-log-switch-at-3x-film-tone-for-photos-auto-media-transfer-for-more-phones/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Hollyland Solidcom SE 2 Launched – 1.9GHz DECT, Up to Eight Users, and Swappable Batteries",
-   "url": "https://www.cined.com/hollyland-solidcom-se-2-launched-1-9ghz-dect-up-to-eight-users-and-swappable-batteries/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Sony Open-Gate Hack Arcane Lantern Comes to a7 IV, FX3, FX30 and FX6 – 3:2 Full Sensor, 5.7K and RAM-Only Patches",
-   "url": "https://www.cined.com/sony-open-gate-hack-arcane-lantern-comes-to-a7-iv-fx3-fx30-and-fx6-32-full-sensor-5-7k-and-ram-only-patches/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Nano Banana 3: Google’s Most Precise Image Model Moves Into Professional Territory",
-   "url": "https://www.cined.com/google-nano-banana-3-released-object-isolation-editable-layers-hex-color-8k-upscaling/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "New York City Launches “Open for Production” – $3 Million Filmmaker Fund, Film Concierge Services and Free Indie Films",
-   "url": "https://www.cined.com/new-york-city-launches-open-for-production-3-million-filmmaker-fund-film-concierge-services-and-free-indie-films/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "title": "OWC ThunderBay Dual Introduced – Two-Bay Thunderbolt 5 RAID with HDMI 2.1, 2.5GbE and a Built-In Dock",
-   "url": "https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock/",
    "source": "CineD（海外）",
    "auto": true
   }
