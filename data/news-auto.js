@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-12 00:47",
- "updatedEpoch": 1797004039,
+ "updated": "2026-12-12 12:41",
+ "updatedEpoch": 1797046891,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,27 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-12",
+   "title": "Laowa Aksen 45mm f/2.8 1-5X & 17.5mm f/1.75-10X Ultra Macro APO Series Review",
+   "url": "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Matthew Studio Equipment Location Mounting Kit",
+   "url": "https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Viltrox AF 40mm F1.2 Pro",
+   "url": "https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
   {
    "date": "2026-12-12",
    "title": "Last-Minute Gifts for Filmmakers – 12 Ideas for the Holidays",
@@ -220,27 +241,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-09",
    "title": "Blackmagic RAW 6.1 gives you native braw import, playback, & full RAW metadata controls directly inside Final Cut Pro for free",
    "url": "https://www.newsshooter.com/2026/12/09/blackmagic-raw-6-1/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "PHAZED LOGIC KLOX One– timecode converter & 4×4 USB audio interface",
-   "url": "https://www.newsshooter.com/2026/12/09/phazed-logic-klox-one-timecode-converter-4x4-usb-audio-interface/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "MEIKE 35mm f1.2 MIX APS-C Autofocus Lens",
-   "url": "https://www.newsshooter.com/2026/12/08/meike-35mm-f1-2-mix-aps-c-autofocus-lens/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Blackmagic Video Assist 3.24 Update adds support for Blackmagic RAW recording from Sony FX6",
-   "url": "https://www.newsshooter.com/2026/12/08/blackmagic-video-assist-3-24-update-adds-support-for-blackmagic-raw-recording-from-sony-fx6/",
    "source": "Newsshooter（海外）",
    "auto": true
   },

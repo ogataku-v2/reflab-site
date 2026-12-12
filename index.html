@@ -19,6 +19,7 @@
   <div class="logo">REFLAB.</div>
   <div class="stats" id="stats"></div>
   <a class="newslink" href="news.html">NEWS</a>
+  <a class="newslink" href="#imp" id="syncBtn" style="margin-left:10px">同期</a>
   <nav class="tabs" id="tabs" data-app>
     <button data-v="today" data-g="home" class="on">HOME</button>
     <button data-v="disc" data-g="discover">DISCOVER</button>
@@ -122,6 +123,12 @@
     <div class="bar" style="margin:12px 0 0"><button class="btn" id="impGo">候補に追加</button><span class="sub" id="impMsg"></span></div>
   </div>
   <p class="sub" style="margin-top:14px;max-width:62ch">プレイリストのURLは、ここでは読み取れません。プレイリストごと入れたいときは、Claudeに「このプレイリストを取り込んで」と頼んでください。</p>
+  <div class="panel" style="margin-top:18px;max-width:62ch">
+    <h2 style="font-size:15px;margin:0 0 8px">端末間の同期（メモ・ボード・お気に入り）</h2>
+    <p class="sub" style="margin:0 0 10px">同じ合言葉を、Mac・Dock版・iPhoneに入れると、同じ内容になります。合言葉は、この端末のブラウザにだけ保存されます。</p>
+    <div class="bar" style="margin:0"><input id="syncKey" type="password" autocomplete="off" placeholder="合言葉" style="flex:1;min-width:140px"><button class="btn" id="syncSave">保存して同期</button><button class="btn sec" id="syncNow">今すぐ同期</button><button class="btn sec" id="syncOff">解除</button></div>
+    <p class="sub" id="syncMsg" style="margin:10px 0 0">未設定</p>
+  </div>
 </section>
 
 <section id="v-board" class="hide">
@@ -147,6 +154,7 @@
   <div class="mbody" id="mbody"></div>
 </div></div>
 
+<script src="sync.js"></script>
 <script src="data/library.js"></script>
 <script src="data/ideas.js"></script>
 <script src="data/playlists.js"></script>
@@ -164,10 +172,11 @@
 (function(){
 "use strict";
 try{if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0)navigator.serviceWorker.register("sw.js").catch(function(){})}catch(e){}
+var SYNCI=null;
 var $=function(s){return document.querySelector(s)};
 var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
 function arr(v){return Array.isArray(v)?v:(v?[v]:[])}
-function store(k,v){try{if(v===undefined){var r=localStorage.getItem(k);return r?JSON.parse(r):null}localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function store(k,v){try{if(v===undefined){var r=localStorage.getItem(k);return r?JSON.parse(r):null}localStorage.setItem(k,JSON.stringify(v));if(SYNCI)SYNCI.dirty(k)}catch(e){return null}}
 var IDEAS=window.IDEAS||[],GACHA=window.GACHA||{},PLS=window.PLAYLISTS||[];
 var userAdds=store("rl_user")||[],cands=store("rl_cand")||[];
 var LIB=[];
@@ -671,6 +680,21 @@ $("#exportU").addEventListener("click",function(){
   try{navigator.clipboard.writeText(JSON.stringify(userAdds,null,1)).then(function(){$("#umsg").textContent="コピーしました。Claudeに貼ると、ライブラリに正式に取り込めます。"},function(){$("#umsg").textContent="コピーできませんでした。"})}catch(e){$("#umsg").textContent="コピーできませんでした。"}
 });
 buildFacets();renderLib();gDrawRows();drawStats();renderToday();renderHomeNews();$("#hShuf").addEventListener("click",function(){renderHomeDisc(true)});document.addEventListener("click",function(e){var g=e.target.closest("[data-goto]");if(g)show(g.dataset.goto)});
+/* ---- 端末間同期 ---- */
+(function(){
+var msg=$("#syncMsg"),btn=$("#syncBtn");
+var T={off:"未設定",busy:"同期しています…",ok:"同期しました",error:"同期できませんでした。通信を確認してください。端末内の保存は無事です。",auth:"合言葉が違います。入れ直してください。"};
+function paint(st){var last=SYNCI&&SYNCI.lastSync();var t=T[st]||"";if(st==="ok"&&last){var d=new Date(last);t+="（"+d.getHours()+":"+("0"+d.getMinutes()).slice(-2)+"）"}msg.textContent=t;btn.textContent=st==="ok"?"同期✓":st==="busy"?"同期…":st==="error"||st==="auth"?"同期×":"同期"}
+SYNCI=RLSync.create({ls:localStorage,fetch:function(u,o){return fetch(u,o)},now:function(){return Date.now()},url:"https://neon-capybara-333049.netlify.app/api/sync",
+  confirm:function(m){return window.confirm(m)},onStatus:paint,
+  onChange:function(){var a=document.activeElement;if(a&&/^(TEXTAREA|INPUT)$/.test(a.tagName))return;location.reload()}});
+$("#syncBtn").addEventListener("click",function(e){e.preventDefault();show("imp")});
+$("#syncSave").addEventListener("click",function(){var v=$("#syncKey").value;if(!v.trim()){msg.textContent="合言葉を入れてください。";return}SYNCI.setKey(v);$("#syncKey").value="";SYNCI.sync()});
+$("#syncNow").addEventListener("click",function(){if(!SYNCI.hasKey()){msg.textContent="先に合言葉を入れてください。";return}SYNCI.sync()});
+$("#syncOff").addEventListener("click",function(){SYNCI.setKey("");paint("off")});
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"&&SYNCI.hasKey())SYNCI.sync()});
+paint(SYNCI.hasKey()?"idle":"off");if(SYNCI.hasKey())SYNCI.sync();
+})();
 var h=(location.hash||"").replace("#","");show(VIEWS.indexOf(h)>0?h:"today");
 })();
 </script>

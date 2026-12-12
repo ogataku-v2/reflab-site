@@ -1,5 +1,14 @@
 // 自動収集ニュース（news-auto.js）の見出しの日本語訳。Claudeが毎日更新します。キーは記事URL。
 window.NEWS_JA = {
+ "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review/": {
+  "t": "Laowa Aksen 45mm f/2.8 1-5X と 17.5mm f/1.75-10X ウルトラマクロ APO シリーズのレビュー"
+ },
+ "https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit/": {
+  "t": "Matthew Studio Equipment ロケーション用マウンティングキット"
+ },
+ "https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro/": {
+  "t": "Viltrox AF 40mm F1.2 Pro"
+ },
  "https://www.newsshooter.com/2026/12/09/pelican-aegis-sx5-access-sling-on-sale-for-24-95-usd/": {
   "t": "Pelican AEGIS Sx5 アクセススリングが24.95ドルで販売中"
  },
