@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-13 17:38",
- "updatedEpoch": 1797151092,
+ "updated": "2026-12-14 00:30",
+ "updatedEpoch": 1797175805,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,13 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-13",
+   "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
+   "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
   {
    "date": "2026-12-13",
    "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
@@ -249,13 +256,6 @@ window.NEWS_AUTO = {
    "title": "Blackmagic RAW 6.1 gives you native braw import, playback, & full RAW metadata controls directly inside Final Cut Pro for free",
    "url": "https://www.newsshooter.com/2026/12/09/blackmagic-raw-6-1/",
    "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "FrameRate Video Platform Adds Transfer – 4K Hosting, Frame-Accurate Review and Free Vimeo Migrator",
-   "url": "https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator/",
-   "source": "CineD（海外）",
    "auto": true
   }
  ]
