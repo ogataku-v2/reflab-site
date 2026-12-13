@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-12 12:41",
- "updatedEpoch": 1797046891,
+ "updated": "2026-12-13 17:38",
+ "updatedEpoch": 1797151092,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,62 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-13",
+   "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
+   "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Leofoto、LH-36 / LH-40 / LH-47用シリコングリップ「LSG-40FP」発売",
+   "url": "https://jp.pronews.com/news/202612131518807239.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Leofoto、レバーQRクランプ（NP-60付）「PCL-60N」発売。レバー構造と収納性を見直し",
+   "url": "https://jp.pronews.com/news/202612131507807259.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Leofoto、クイックリリースキット「QF-02+QP-38」発売。ワンタッチ着脱で撮影の切り替えを軽快に",
+   "url": "https://jp.pronews.com/news/202612131340807269.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Leofoto、車窓用クランプ・2ウェイ雲台セット「WN-04+SW-04」発売。車窓を観察・撮影の支点に",
+   "url": "https://jp.pronews.com/news/202612131330807282.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "title": "ちょく撮りカメラ、iPhoneの写真・動画をSSDに直接保存 [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612131201808579.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Thypoch、初のAF単焦点レンズ「Sculptor AF 23mm f/1.4」発売。富士フイルムXマウント対応の大口径AFレンズ",
+   "url": "https://jp.pronews.com/news/202612131122808526.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "title": "H&Y、常時装着向けの低反射CPLフィルターを発売",
+   "url": "https://jp.pronews.com/news/202612131043808731.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
   {
    "date": "2026-12-12",
    "title": "Laowa Aksen 45mm f/2.8 1-5X & 17.5mm f/1.75-10X Ultra Macro APO Series Review",
@@ -94,55 +150,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-11",
    "title": "Viltrox、APS-Cカメラ用「AF 40mm F1.2 Pro」を発売。フラッグシップ級光学性能と超大口径F1.2装備",
    "url": "https://jp.pronews.com/news/202612111652808502.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "富士フイルム、大幅に価格を抑えたシネマカメラ「GFX ETERNA 55」ボディ単体モデル登場",
-   "url": "https://jp.pronews.com/news/202612111401807658.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "富士フイルム、T3.5パワーズーム2本とEVFが付属する「GFX ETERNA 55 Plus」発売",
-   "url": "https://jp.pronews.com/news/202612111401807668.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Adobe、MetaのAI「Muse」に対応。Claude連携も強化",
-   "url": "https://jp.pronews.com/news/202612111242808616.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Peak Design、iPhone 18 Proシリーズ用「ナー ケース」発売",
-   "url": "https://jp.pronews.com/news/202612111201808030.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Peak Design、軽量ローリングケース「ローラー ライト」発売",
-   "url": "https://jp.pronews.com/news/202612111201808050.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "LAOWA、「LAOWA ACRIS 35mm F2.8 1x Macro APO」発売。フルフレーム対応AF35mm等倍マクロレンズ",
-   "url": "https://jp.pronews.com/news/202612111107804180.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Thypoch、「Voyager AF 24-50mm f/2.8」ニコンZマウント用発売",
-   "url": "https://jp.pronews.com/news/202612111039808468.html",
    "source": "PRONEWS",
    "auto": true
   },
@@ -248,13 +255,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-09",
    "title": "FrameRate Video Platform Adds Transfer – 4K Hosting, Frame-Accurate Review and Free Vimeo Migrator",
    "url": "https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "DJI Osmo Pocket 4P Firmware Update Released – Automatic D-Log Switch at 3x, Film Tone for Photos, Auto Media Transfer for More Phones",
-   "url": "https://www.cined.com/dji-osmo-pocket-4p-firmware-update-released-automatic-d-log-switch-at-3x-film-tone-for-photos-auto-media-transfer-for-more-phones/",
    "source": "CineD（海外）",
    "auto": true
   }
