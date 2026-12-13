@@ -110,5 +110,8 @@ window.NEWS_JA = {
  },
  "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/": {
   "t": "European Film Awards 2027 – Fatherlandが最多11ノミネート、LUX Audience Awardの最終候補にも"
+ },
+ "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/": {
+  "t": "The New York Times が Letterboxd を買収へ ― プラットフォームは無料のまま、創業者は続投、拠点はニュージーランドに残る"
  }
 };
