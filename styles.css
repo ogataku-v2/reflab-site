@@ -8,6 +8,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+*{touch-action:manipulation} /* スマホのダブルタップ拡大を止める（ピンチ拡大は使える） */
 body{background:var(--bg);color:var(--text);font-family:var(--font);font-weight:500;line-height:1.7;min-height:100vh;font-size:15px}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;text-align:left}
