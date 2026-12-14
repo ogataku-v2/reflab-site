@@ -114,5 +114,10 @@ window.NEWS_JA = {
  "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/": {
   "t": "The New York Times が Letterboxd を買収へ ― プラットフォームは無料のまま、創業者は続投、拠点はニュージーランドに残る"
  },
-"https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/":{"t": "OpenAI、GPT-6.3 Astraを発表 – 映像・音声のネイティブ理解、ストーリーボードベースの動画編集、Persistent Mode"}
+"https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/":{"t": "OpenAI、GPT-6.3 Astraを発表 – 映像・音声のネイティブ理解、ストーリーボードベースの動画編集、Persistent Mode"},
+"https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5/": {"t": "Apple 14″ MacBook Pro (M5) が $350 USD オフ"},
+"https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/": {"t": "7Artisans FloralBloom 23mm T2.9 PLマウント"},
+"https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/": {"t": "H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPLフィルター"},
+"https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/": {"t": "Motorized Precision MP Studio 4.6"},
+"https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/": {"t": "3D Film Parts の改良版モジュラーハイハット"}
 };

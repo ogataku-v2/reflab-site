@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-14 15:35",
- "updatedEpoch": 1797230130,
+ "updated": "2026-12-14 18:47",
+ "updatedEpoch": 1797241679,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,20 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-14",
+   "title": "Save $80 USD on the Delkin Devices 256GB PRIME UHS-II SDXC Memory Card",
+   "url": "https://www.newsshooter.com/2026/12/14/save-80-usd-on-the-delkin-devices-256gb-prime-uhs-ii-sdxc-memory-card/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Save $300 USD on the SmallRig x Potato Jet TRIBEX Carbon II Tripod with Fluid Head",
+   "url": "https://www.newsshooter.com/2026/12/14/save-300-usd-on-the-smallrig-x-potato-jet-tribex-carbon-ii-tripod-with-fluid-head-2/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
   {
    "date": "2026-12-14",
    "title": "Save $350 USD on the Apple 14″ MacBook Pro (M5)",
@@ -53,6 +67,13 @@ window.NEWS_AUTO = {
    "title": "3D Film Parts Updated Modular Hi Hat",
    "url": "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/",
    "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "FUJIFILM Warns Against Modified Firmware – Warranty May Be Voided, Repairs Can Be Refused",
+   "url": "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/",
+   "source": "CineD（海外）",
    "auto": true
   },
   {
@@ -211,20 +232,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-10",
-   "title": "Save $400 USD on the Anton/Bauer Dionic 98Wh 26V Gold Mount Plus Battery",
-   "url": "https://www.newsshooter.com/2026/12/09/save-400-usd-on-the-anton-bauer-dionic-98wh-26v-gold-mount-plus-battery-2/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Codex CompactDrive Reader XTS",
-   "url": "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
    "title": "Sony FX3 & FX6 Get Open Gate Via Hack | Nikon Z70 With 8K RAW | Camera Shipments to China Halve – Focus Check ep146",
    "url": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/",
    "source": "CineD（海外）",
@@ -248,13 +255,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-10",
    "title": "MEIKE 35mm f/1.2 MIX Announced – Fast APS-C Autofocus Prime for Sony E, Nikon Z and FUJIFILM X",
    "url": "https://www.cined.com/meike-35mm-f-1-2-mix-announced-fast-aps-c-autofocus-prime-for-sony-e-nikon-z-and-fujifilm-x/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "European Film Awards 2027 – Fatherland Leads With 11 Nominations and Joins the LUX Audience Award Shortlist",
-   "url": "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/",
    "source": "CineD（海外）",
    "auto": true
   }
