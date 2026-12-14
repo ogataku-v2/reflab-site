@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-14 18:47",
- "updatedEpoch": 1797241679,
+ "updated": "2026-12-14 21:48",
+ "updatedEpoch": 1797252514,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -71,9 +71,30 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-14",
+   "title": "Sony Camera Verify Opens to Individual Photographers – C2PA Authenticity Reports, 3D Depth Check, Stills Only",
+   "url": "https://www.cined.com/sony-camera-verify-individual-photographers-c2pa-authenticity-reports-3d-depth-stills-only/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Sony FX5 X-OCN Recording Times – How Much 16-Bit RAW Fits on a 960GB Card in LT, C1 and C2",
+   "url": "https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
    "title": "FUJIFILM Warns Against Modified Firmware – Warranty May Be Voided, Repairs Can Be Refused",
    "url": "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/",
    "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "JOPT、大型LEDスクリーン向け映像を募集。最優秀賞は5万円",
+   "url": "https://jp.pronews.com/news/202612141925809063.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
@@ -150,13 +171,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-13",
    "title": "ちょく撮りカメラ、iPhoneの写真・動画をSSDに直接保存 [APP SPOT]",
    "url": "https://jp.pronews.com/news/202612131201808579.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Thypoch、初のAF単焦点レンズ「Sculptor AF 23mm f/1.4」発売。富士フイルムXマウント対応の大口径AFレンズ",
-   "url": "https://jp.pronews.com/news/202612131122808526.html",
    "source": "PRONEWS",
    "auto": true
   },
@@ -241,20 +255,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-10",
    "title": "SmallHD PageOS 6.4.2 Released – EL Zone F-Log2 C Support for GFX ETERNA 55, Camera-Specific Clipping, File-Based License Activation",
    "url": "https://www.cined.com/smallhd-pageos-6-4-2-released-el-zone-f-log2-c-support-for-gfx-eterna-55-camera-specific-clipping-file-based-license-activation/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "SmallRig x CineD OrBrella Update: Final Sample Testing Completed, All Functions Working",
-   "url": "https://www.cined.com/smallrig-x-cined-orbrella-update-final-sample-testing-completed-all-functions-working/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "MEIKE 35mm f/1.2 MIX Announced – Fast APS-C Autofocus Prime for Sony E, Nikon Z and FUJIFILM X",
-   "url": "https://www.cined.com/meike-35mm-f-1-2-mix-announced-fast-aps-c-autofocus-prime-for-sony-e-nikon-z-and-fujifilm-x/",
    "source": "CineD（海外）",
    "auto": true
   }
