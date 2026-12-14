@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-14 21:48",
- "updatedEpoch": 1797252514,
+ "updated": "2026-12-15 01:33",
+ "updatedEpoch": 1797266020,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,13 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "OCTOPUS CINEMA Colori Released – Build GPU Video Tools From a Text Prompt, Real-Time in Premiere",
+   "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
   {
    "date": "2026-12-14",
    "title": "Save $80 USD on the Delkin Devices 256GB PRIME UHS-II SDXC Memory Card",
@@ -67,6 +74,13 @@ window.NEWS_AUTO = {
    "title": "3D Film Parts Updated Modular Hi Hat",
    "url": "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/",
    "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "The Pocket Vlogging Camera Race – OPPO and vivo Join Insta360 in the Fight Against DJI’s Osmo Pocket",
+   "url": "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket/",
+   "source": "CineD（海外）",
    "auto": true
   },
   {
@@ -242,20 +256,6 @@ window.NEWS_AUTO = {
    "title": "Save $160 USD on the ProGrade Digital 480GB CFexpress 2.0 Type A Gold Memory Card",
    "url": "https://www.newsshooter.com/2026/12/09/save-160-usd-on-the-prograde-digital-480gb-cfexpress-2-0-type-a-gold-memory-card/",
    "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sony FX3 & FX6 Get Open Gate Via Hack | Nikon Z70 With 8K RAW | Camera Shipments to China Halve – Focus Check ep146",
-   "url": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "SmallHD PageOS 6.4.2 Released – EL Zone F-Log2 C Support for GFX ETERNA 55, Camera-Specific Clipping, File-Based License Activation",
-   "url": "https://www.cined.com/smallhd-pageos-6-4-2-released-el-zone-f-log2-c-support-for-gfx-eterna-55-camera-specific-clipping-file-based-license-activation/",
-   "source": "CineD（海外）",
    "auto": true
   }
  ]
