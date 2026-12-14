@@ -113,5 +113,6 @@ window.NEWS_JA = {
  },
  "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/": {
   "t": "The New York Times が Letterboxd を買収へ ― プラットフォームは無料のまま、創業者は続投、拠点はニュージーランドに残る"
- }
+ },
+"https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/":{"t": "OpenAI、GPT-6.3 Astraを発表 – 映像・音声のネイティブ理解、ストーリーボードベースの動画編集、Persistent Mode"}
 };

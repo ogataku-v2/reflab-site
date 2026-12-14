@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-14 00:30",
- "updatedEpoch": 1797175805,
+ "updated": "2026-12-14 15:35",
+ "updatedEpoch": 1797230130,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,69 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-14",
+   "title": "Save $350 USD on the Apple 14″ MacBook Pro (M5)",
+   "url": "https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "7Artisans FloralBloom 23mm T2.9 PL-mount",
+   "url": "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPL Filter",
+   "url": "https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Motorized Precision MP Studio 4.6",
+   "url": "https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "3D Film Parts Updated Modular Hi Hat",
+   "url": "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Osee、15.4型マルチビューモニター「メガ 15S4」発売",
+   "url": "https://jp.pronews.com/news/202612141201808708.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "「第74回ニッコールフォトコンテスト」授賞式レポート。74年の歴史に新たな広がり、2万3,611点の頂点に輝いた水中の決定的瞬間 [Report NOW!]",
+   "url": "https://jp.pronews.com/news/202612141140806905.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "REDが描くシネマと放送の未来。ニコンとの技術融合は次の段階へ Vol.33 [InterBEE2026レポート]",
+   "url": "https://jp.pronews.com/special/202612140824804866.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Blackmagic Design導入事例：メキシコのスポーツリーグ放送「AyM Sports」の場合",
+   "url": "https://jp.pronews.com/news/202612140807808669.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
   {
    "date": "2026-12-13",
    "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
@@ -73,13 +136,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-13",
    "title": "Thypoch、初のAF単焦点レンズ「Sculptor AF 23mm f/1.4」発売。富士フイルムXマウント対応の大口径AFレンズ",
    "url": "https://jp.pronews.com/news/202612131122808526.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "title": "H&Y、常時装着向けの低反射CPLフィルターを発売",
-   "url": "https://jp.pronews.com/news/202612131043808731.html",
    "source": "PRONEWS",
    "auto": true
   },
@@ -140,27 +196,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-11",
-   "title": "「Rokid Glasses」体験会開催。ハンズフリー撮影を体験",
-   "url": "https://jp.pronews.com/news/202612111900808720.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "通信速度測定アプリ「nPerf」刷新。通信品質を詳しく分析 [APP SPOT]",
-   "url": "https://jp.pronews.com/news/202612111716808549.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Viltrox、APS-Cカメラ用「AF 40mm F1.2 Pro」を発売。フラッグシップ級光学性能と超大口径F1.2装備",
-   "url": "https://jp.pronews.com/news/202612111652808502.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
    "date": "2026-12-10",
    "title": "Pelican AEGIS Sx5 Access Sling on sale for $24.95 USD",
    "url": "https://www.newsshooter.com/2026/12/09/pelican-aegis-sx5-access-sling-on-sale-for-24-95-usd/",
@@ -185,34 +220,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-10",
    "title": "Codex CompactDrive Reader XTS",
    "url": "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "CommandPost v3.1.3",
-   "url": "https://www.newsshooter.com/2026/12/09/commandpost-v3-1-3/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "SmallHD PageOS firmware version 6.4.2",
-   "url": "https://www.newsshooter.com/2026/12/09/smallhd-pageos-firmware-version-6-4-2/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Maxon updates Autograph & Red Giant",
-   "url": "https://www.newsshooter.com/2026/12/09/maxon-updates-autograph-red-giant/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "OSEE Mega 15S4 Horizontal/Vertical Multiview Production Monitor",
-   "url": "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor/",
    "source": "Newsshooter（海外）",
    "auto": true
   },
@@ -249,13 +256,6 @@ window.NEWS_AUTO = {
    "title": "European Film Awards 2027 – Fatherland Leads With 11 Nominations and Joins the LUX Audience Award Shortlist",
    "url": "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/",
    "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Blackmagic RAW 6.1 gives you native braw import, playback, & full RAW metadata controls directly inside Final Cut Pro for free",
-   "url": "https://www.newsshooter.com/2026/12/09/blackmagic-raw-6-1/",
-   "source": "Newsshooter（海外）",
    "auto": true
   }
  ]
