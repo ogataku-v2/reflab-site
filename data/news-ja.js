@@ -114,10 +114,73 @@ window.NEWS_JA = {
  "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/": {
   "t": "The New York Times が Letterboxd を買収へ ― プラットフォームは無料のまま、創業者は続投、拠点はニュージーランドに残る"
  },
-"https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/":{"t": "OpenAI、GPT-6.3 Astraを発表 – 映像・音声のネイティブ理解、ストーリーボードベースの動画編集、Persistent Mode"},
-"https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5/": {"t": "Apple 14″ MacBook Pro (M5) が $350 USD オフ"},
-"https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/": {"t": "7Artisans FloralBloom 23mm T2.9 PLマウント"},
-"https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/": {"t": "H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPLフィルター"},
-"https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/": {"t": "Motorized Precision MP Studio 4.6"},
-"https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/": {"t": "3D Film Parts の改良版モジュラーハイハット"}
+ "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/": {
+  "t": "OpenAI、GPT-6.3 Astraを発表 – 映像・音声のネイティブ理解、ストーリーボードベースの動画編集、Persistent Mode"
+ },
+ "https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5/": {
+  "t": "Apple 14″ MacBook Pro (M5) が $350 USD オフ"
+ },
+ "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/": {
+  "t": "7Artisans FloralBloom 23mm T2.9 PLマウント"
+ },
+ "https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/": {
+  "t": "H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPLフィルター"
+ },
+ "https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/": {
+  "t": "Motorized Precision MP Studio 4.6"
+ },
+ "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/": {
+  "t": "3D Film Parts の改良版モジュラーハイハット"
+ },
+ "https://www.newsshooter.com/2026/12/14/save-320-usd-on-the-prograde-digital-960gb-cfexpress-4-0-type-a-iridium-memory-card/": {
+  "t": "ProGrade Digital 960GB CFexpress 4.0 Type A イリジウムメモリーカードが320ドル引き"
+ },
+ "https://www.newsshooter.com/2026/12/14/save-2800-usd-on-the-smallhd-cine-24-4k-high-bright-pro-monitor/": {
+  "t": "SmallHD Cine 24″ 4K 高輝度 Pro モニターが2,800ドル引き"
+ },
+ "https://www.newsshooter.com/2026/12/14/joseph-petzval-35-t-1-7-bokeh-control-cine-lens/": {
+  "t": "Joseph Petzval 35 T/1.7 ボケコントロール対応シネレンズ"
+ },
+ "https://www.newsshooter.com/2026/12/14/blackmagic-design-davinci-resolve-21-2-2/": {
+  "t": "Blackmagic Design DaVinci Resolve 21.2.2"
+ },
+ "https://www.newsshooter.com/2026/12/14/changes-to-rules-for-carrying-batteries-on-airplanes-effective-january-2027/": {
+  "t": "航空機でのバッテリー持ち込みルールが2027年1月に変更"
+ },
+ "https://www.newsshooter.com/2026/12/14/nikon-ndv-6m8dc-dual-vision-camera/": {
+  "t": "Nikon NDV-6M8DC デュアルビジョンカメラ"
+ },
+ "https://www.newsshooter.com/2026/12/14/canon-eos-r50-v-mirrorless-camera-on-sale-for-469-usd/": {
+  "t": "Canon EOS R50 V ミラーレスカメラが469ドルでセール中"
+ },
+ "https://www.newsshooter.com/2026/12/14/save-545-usd-on-the-sachtler-aktiv10-flowtech-100-ms-tripod-system/": {
+  "t": "Sachtler aktiv10 flowtech 100 MS 三脚システムが545ドル引き"
+ },
+ "https://www.newsshooter.com/2026/12/14/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit/": {
+  "t": "FUJIFILM GFX ETERNA 55 Plus フィルムメイキングカメラキット"
+ },
+ "https://www.cined.com/osee-mega-15s4-now-available-15-4-inch-multiview-monitor-six-inputs-vertical-mode/": {
+  "t": "OSEE Mega 15S4 発売 – 6入力と縦表示に対応した15.4インチのマルチビューモニター"
+ },
+ "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/": {
+  "t": "OCTOPUS CINEMA Colori 公開 – テキストプロンプトから GPU 映像ツールを作成、Premiere でリアルタイム動作"
+ },
+ "https://www.newsshooter.com/2026/12/14/save-80-usd-on-the-delkin-devices-256gb-prime-uhs-ii-sdxc-memory-card/": {
+  "t": "Delkin Devices 256GB PRIME UHS-II SDXC メモリーカードが80ドル引き"
+ },
+ "https://www.newsshooter.com/2026/12/14/save-300-usd-on-the-smallrig-x-potato-jet-tribex-carbon-ii-tripod-with-fluid-head-2/": {
+  "t": "SmallRig x Potato Jet TRIBEX Carbon II フルードヘッド付き三脚が300ドル引き"
+ },
+ "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket/": {
+  "t": "ポケットVlogカメラ競争 – OPPOとvivoがInsta360に続き、DJI Osmo Pocketに挑む"
+ },
+ "https://www.cined.com/sony-camera-verify-individual-photographers-c2pa-authenticity-reports-3d-depth-stills-only/": {
+  "t": "Sony Camera Verify が個人の写真家にも開放 – C2PA真正性レポート、3D深度チェック、静止画のみ"
+ },
+ "https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2/": {
+  "t": "Sony FX5 の X-OCN 収録時間 – 960GBカードに16bit RAWがどれだけ入るか（LT・C1・C2）"
+ },
+ "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/": {
+  "t": "FUJIFILM、改変ファームウェアに注意喚起 – 保証対象外や修理拒否の可能性"
+ }
 };

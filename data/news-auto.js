@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-15 17:23",
- "updatedEpoch": 1797322992,
+ "updated": "2026-12-15 21:49",
+ "updatedEpoch": 1797338996,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -85,6 +85,34 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-15",
+   "title": "Flying with Batteries in 2027 – New IATA Rules Cap Power Banks at 100 Wh and Spares at 18",
+   "url": "https://www.cined.com/flying-with-batteries-2027-iata-power-banks-100-wh-18-spare-batteries/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "FUJIFILM GFX ETERNA 55 Plus Kit Announced – Two GF Power Zooms and VF-GFXC2 Viewfinder in One Box",
+   "url": "https://www.cined.com/fujifilm-gfx-eterna-55-plus-kit-announced-two-gf-power-zooms-and-vf-gfxc2-viewfinder-in-one-box/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "DaVinci Resolve 21.2.2 Released – Nikon Camera Control, Blackmagic RAW 6.1 and Sony FX6 BRAW via Video Assist",
+   "url": "https://www.cined.com/davinci-resolve-21-2-2-released-nikon-camera-control-blackmagic-raw-6-1-sony-fx6-braw-video-assist/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "H&Y RevoRing Mark II Dark Knight Released – 1.5-5 Stop Variable ND and CPL with Built-In Step-Up Ring",
+   "url": "https://www.cined.com/hy-revoring-mark-ii-dark-knight-released-1-5-5-stop-variable-nd-and-cpl-with-built-in-step-up-ring/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
    "title": "OSEE Mega 15S4 Now Available – 15.4-Inch Multiview Monitor With Six Inputs and Vertical Mode",
    "url": "https://www.cined.com/osee-mega-15s4-now-available-15-4-inch-multiview-monitor-six-inputs-vertical-mode/",
    "source": "CineD（海外）",
@@ -95,6 +123,13 @@ window.NEWS_AUTO = {
    "title": "OCTOPUS CINEMA Colori Released – Build GPU Video Tools From a Text Prompt, Real-Time in Premiere",
    "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/",
    "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "ブラックマジックデザイン、DaVinci Resolve 21.2.2、BRAW 6.1に対応",
+   "url": "https://jp.pronews.com/news/202612151748809314.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
@@ -210,13 +245,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-14",
-   "title": "Blackmagic Design導入事例：メキシコのスポーツリーグ放送「AyM Sports」の場合",
-   "url": "https://jp.pronews.com/news/202612140807808669.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
    "date": "2026-12-13",
    "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
    "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/",
@@ -227,34 +255,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-13",
    "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
    "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Last-Minute Gifts for Filmmakers – 12 Ideas for the Holidays",
-   "url": "https://www.cined.com/last-minute-gifts-for-filmmakers-12-ideas-for-the-holidays/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Filmstro PRO for Mac Released – Adaptive Music with Keyframes in a Native Desktop App",
-   "url": "https://www.cined.com/filmstro-pro-for-mac-desktop-app/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Free High-Speed Filmmaking Course on MZed – Lesson 1: Same-Day Super Slow Motion at 670 fps",
-   "url": "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "YouTube Takes a Stand Against AI-Generated Music – No Subscription Payouts, Singing Voice Detection and AI Labels",
-   "url": "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels/",
    "source": "CineD（海外）",
    "auto": true
   }
