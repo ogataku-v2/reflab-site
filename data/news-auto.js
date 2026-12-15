@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-15 01:33",
- "updatedEpoch": 1797266020,
+ "updated": "2026-12-15 12:31",
+ "updatedEpoch": 1797305507,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -22,9 +22,58 @@ window.NEWS_AUTO = {
  "items": [
   {
    "date": "2026-12-15",
+   "title": "Changes to Rules for Carrying Batteries on Airplanes Effective January 2027",
+   "url": "https://www.newsshooter.com/2026/12/14/changes-to-rules-for-carrying-batteries-on-airplanes-effective-january-2027/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Nikon NDV-6M8DC Dual Vision Camera",
+   "url": "https://www.newsshooter.com/2026/12/14/nikon-ndv-6m8dc-dual-vision-camera/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Canon EOS R50 V Mirrorless Camera on sale for $469 USD",
+   "url": "https://www.newsshooter.com/2026/12/14/canon-eos-r50-v-mirrorless-camera-on-sale-for-469-usd/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Save $545 USD on the Sachtler aktiv10 flowtech 100 MS Tripod System",
+   "url": "https://www.newsshooter.com/2026/12/14/save-545-usd-on-the-sachtler-aktiv10-flowtech-100-ms-tripod-system/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "FUJIFILM GFX ETERNA 55 Plus Filmmaking Camera Kit",
+   "url": "https://www.newsshooter.com/2026/12/14/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "OSEE Mega 15S4 Now Available – 15.4-Inch Multiview Monitor With Six Inputs and Vertical Mode",
+   "url": "https://www.cined.com/osee-mega-15s4-now-available-15-4-inch-multiview-monitor-six-inputs-vertical-mode/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
    "title": "OCTOPUS CINEMA Colori Released – Build GPU Video Tools From a Text Prompt, Real-Time in Premiere",
    "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/",
    "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "マウスコンピューター「DAIV Z6」にRTX 5070搭載モデル",
+   "url": "https://jp.pronews.com/news/202612150656809031.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
@@ -182,34 +231,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-13",
-   "title": "ちょく撮りカメラ、iPhoneの写真・動画をSSDに直接保存 [APP SPOT]",
-   "url": "https://jp.pronews.com/news/202612131201808579.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Laowa Aksen 45mm f/2.8 1-5X & 17.5mm f/1.75-10X Ultra Macro APO Series Review",
-   "url": "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Matthew Studio Equipment Location Mounting Kit",
-   "url": "https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Viltrox AF 40mm F1.2 Pro",
-   "url": "https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
    "date": "2026-12-12",
    "title": "Last-Minute Gifts for Filmmakers – 12 Ideas for the Holidays",
    "url": "https://www.cined.com/last-minute-gifts-for-filmmakers-12-ideas-for-the-holidays/",
@@ -235,27 +256,6 @@ window.NEWS_AUTO = {
    "title": "YouTube Takes a Stand Against AI-Generated Music – No Subscription Payouts, Singing Voice Detection and AI Labels",
    "url": "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels/",
    "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "OPPO Teases a Possible DJI Osmo Pocket Rival – Dual Lenses, 1-Inch Sensor, 17 Stops of Dynamic Range",
-   "url": "https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Pelican AEGIS Sx5 Access Sling on sale for $24.95 USD",
-   "url": "https://www.newsshooter.com/2026/12/09/pelican-aegis-sx5-access-sling-on-sale-for-24-95-usd/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Save $160 USD on the ProGrade Digital 480GB CFexpress 2.0 Type A Gold Memory Card",
-   "url": "https://www.newsshooter.com/2026/12/09/save-160-usd-on-the-prograde-digital-480gb-cfexpress-2-0-type-a-gold-memory-card/",
-   "source": "Newsshooter（海外）",
    "auto": true
   }
  ]
