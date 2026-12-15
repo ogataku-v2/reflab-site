@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-15 12:31",
- "updatedEpoch": 1797305507,
+ "updated": "2026-12-15 17:23",
+ "updatedEpoch": 1797322992,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,34 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "Save $320 USD on the ProGrade Digital 960GB CFexpress 4.0 Type A Iridium Memory Card",
+   "url": "https://www.newsshooter.com/2026/12/14/save-320-usd-on-the-prograde-digital-960gb-cfexpress-4-0-type-a-iridium-memory-card/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Save $2,800 USD on the SmallHD Cine 24″ 4K High Bright Pro Monitor",
+   "url": "https://www.newsshooter.com/2026/12/14/save-2800-usd-on-the-smallhd-cine-24-4k-high-bright-pro-monitor/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens",
+   "url": "https://www.newsshooter.com/2026/12/14/joseph-petzval-35-t-1-7-bokeh-control-cine-lens/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Blackmagic Design DaVinci Resolve 21.2.2",
+   "url": "https://www.newsshooter.com/2026/12/14/blackmagic-design-davinci-resolve-21-2-2/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
   {
    "date": "2026-12-15",
    "title": "Changes to Rules for Carrying Batteries on Airplanes Effective January 2027",
@@ -71,6 +99,34 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-15",
+   "title": "「TopEye 全国高校生写真サミット2027」参加10校が決定",
+   "url": "https://jp.pronews.com/news/202612151707809240.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "富士フイルム、改変ファームウエアや書き換えツールに注意喚起",
+   "url": "https://jp.pronews.com/news/202612151649809236.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Shitsukan Tools、露出は段数、色温度はケルビンで調整 [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612151628809204.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "完全な黒と、そこから聞こえる声―日本初のLED映画館で考える映像の自然さ Vol.123 [江口靖二のデジタルサイネージ時評]",
+   "url": "https://jp.pronews.com/column/202612151447808982.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
    "title": "マウスコンピューター「DAIV Z6」にRTX 5070搭載モデル",
    "url": "https://jp.pronews.com/news/202612150656809031.html",
    "source": "PRONEWS",
@@ -94,34 +150,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-14",
    "title": "Save $350 USD on the Apple 14″ MacBook Pro (M5)",
    "url": "https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "7Artisans FloralBloom 23mm T2.9 PL-mount",
-   "url": "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPL Filter",
-   "url": "https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Motorized Precision MP Studio 4.6",
-   "url": "https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "3D Film Parts Updated Modular Hi Hat",
-   "url": "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/",
    "source": "Newsshooter（海外）",
    "auto": true
   },
@@ -200,34 +228,6 @@ window.NEWS_AUTO = {
    "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
    "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
    "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Leofoto、LH-36 / LH-40 / LH-47用シリコングリップ「LSG-40FP」発売",
-   "url": "https://jp.pronews.com/news/202612131518807239.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Leofoto、レバーQRクランプ（NP-60付）「PCL-60N」発売。レバー構造と収納性を見直し",
-   "url": "https://jp.pronews.com/news/202612131507807259.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Leofoto、クイックリリースキット「QF-02+QP-38」発売。ワンタッチ着脱で撮影の切り替えを軽快に",
-   "url": "https://jp.pronews.com/news/202612131340807269.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Leofoto、車窓用クランプ・2ウェイ雲台セット「WN-04+SW-04」発売。車窓を観察・撮影の支点に",
-   "url": "https://jp.pronews.com/news/202612131330807282.html",
-   "source": "PRONEWS",
    "auto": true
   },
   {
