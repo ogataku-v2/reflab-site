@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-16 17:41",
- "updatedEpoch": 1797410468,
+ "updated": "2026-12-17 00:07",
+ "updatedEpoch": 1797433661,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,13 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "NANLUX BE Mount Projection Attachment 25°-50°",
+   "url": "https://www.newsshooter.com/2026/12/16/nanlux-be-mount-projection-attachment-25-50/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
   {
    "date": "2026-12-16",
    "title": "FUJIFILM Issues Warning About Modified Firmware & my thoughts on camera hacking",
@@ -50,6 +57,34 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-16",
+   "title": "Cartoni HyperRoll Review – A Compact & Versatile Wheeled Camera Platform",
+   "url": "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "NANLUX BE Mount Projection Attachment 25°–50° Introduced – Zoom Optics, B-Size Gobos and Offset Yoke",
+   "url": "https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "FUJIFILM XF Lens Firmware 1.10 Released – Smoother Linear Focus Ring on the X-T6",
+   "url": "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "LUMIX S9 Firmware Mod Adds Internal ProRes and Full-Frame Open Gate at 100p",
+   "url": "https://www.cined.com/lumix-s9-firmware-mod-adds-internal-prores-and-full-frame-open-gate-at-100p/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
    "title": "Kling 4.5 Preview Released – 45-Second Generations, 480p Draft Mode, and 18 New Dialogue Languages",
    "url": "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/",
    "source": "CineD（海外）",
@@ -60,6 +95,13 @@ window.NEWS_AUTO = {
    "title": "CineD Cameras of the Year 2026 – Sony FX5, Sony a7R VI, Nikon Z70, DJI Osmo Pocket 4P and HONOR Magic9 Pro Max",
    "url": "https://www.cined.com/cined-cameras-of-the-year-2026-sony-fx5-sony-a7r-vi-nikon-z70-dji-osmo-pocket-4p-and-honor-magic9-pro-max/",
    "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "サンワサプライ、HDMI・DisplayPort兼用変換アダプタ発売",
+   "url": "https://jp.pronews.com/news/202612161802809383.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
@@ -176,13 +218,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-15",
-   "title": "Save $545 USD on the Sachtler aktiv10 flowtech 100 MS Tripod System",
-   "url": "https://www.newsshooter.com/2026/12/14/save-545-usd-on-the-sachtler-aktiv10-flowtech-100-ms-tripod-system/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
    "title": "Flying with Batteries in 2027 – New IATA Rules Cap Power Banks at 100 Wh and Spares at 18",
    "url": "https://www.cined.com/flying-with-batteries-2027-iata-power-banks-100-wh-18-spare-batteries/",
    "source": "CineD（海外）",
@@ -220,41 +255,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-15",
    "title": "OCTOPUS CINEMA Colori Released – Build GPU Video Tools From a Text Prompt, Real-Time in Premiere",
    "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "ブラックマジックデザイン、DaVinci Resolve 21.2.2、BRAW 6.1に対応",
-   "url": "https://jp.pronews.com/news/202612151748809314.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "The Pocket Vlogging Camera Race – OPPO and vivo Join Insta360 in the Fight Against DJI’s Osmo Pocket",
-   "url": "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Sony Camera Verify Opens to Individual Photographers – C2PA Authenticity Reports, 3D Depth Check, Stills Only",
-   "url": "https://www.cined.com/sony-camera-verify-individual-photographers-c2pa-authenticity-reports-3d-depth-stills-only/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Sony FX5 X-OCN Recording Times – How Much 16-Bit RAW Fits on a 960GB Card in LT, C1 and C2",
-   "url": "https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "FUJIFILM Warns Against Modified Firmware – Warranty May Be Voided, Repairs Can Be Refused",
-   "url": "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/",
    "source": "CineD（海外）",
    "auto": true
   }
