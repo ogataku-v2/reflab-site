@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-16 14:02",
- "updatedEpoch": 1797397352,
+ "updated": "2026-12-16 17:41",
+ "updatedEpoch": 1797410468,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -50,9 +50,30 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-16",
+   "title": "Kling 4.5 Preview Released – 45-Second Generations, 480p Draft Mode, and 18 New Dialogue Languages",
+   "url": "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
    "title": "CineD Cameras of the Year 2026 – Sony FX5, Sony a7R VI, Nikon Z70, DJI Osmo Pocket 4P and HONOR Magic9 Pro Max",
    "url": "https://www.cined.com/cined-cameras-of-the-year-2026-sony-fx5-sony-a7r-vi-nikon-z70-dji-osmo-pocket-4p-and-honor-magic9-pro-max/",
    "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Nextroage、14-in-1 Thunderbolt 5ドッキングステーション発売",
+   "url": "https://jp.pronews.com/news/202612161715809613.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ブラックマジックデザイン、iOS用Blackmagic Camera 3.6リリース。Blackmagic Ambisonic Microphoneのサポートが追加",
+   "url": "https://jp.pronews.com/news/202612161628809709.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
@@ -210,20 +231,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-15",
-   "title": "「TopEye 全国高校生写真サミット2027」参加10校が決定",
-   "url": "https://jp.pronews.com/news/202612151707809240.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "富士フイルム、改変ファームウエアや書き換えツールに注意喚起",
-   "url": "https://jp.pronews.com/news/202612151649809236.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
    "date": "2026-12-14",
    "title": "The Pocket Vlogging Camera Race – OPPO and vivo Join Insta360 in the Fight Against DJI’s Osmo Pocket",
    "url": "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket/",
@@ -248,13 +255,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-14",
    "title": "FUJIFILM Warns Against Modified Firmware – Warranty May Be Voided, Repairs Can Be Refused",
    "url": "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
-   "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/",
    "source": "CineD（海外）",
    "auto": true
   }
