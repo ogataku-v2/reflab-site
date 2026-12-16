@@ -182,5 +182,17 @@ window.NEWS_JA = {
  },
  "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/": {
   "t": "FUJIFILM、改変ファームウェアに注意喚起 – 保証対象外や修理拒否の可能性"
+ },
+ "https://www.cined.com/flying-with-batteries-2027-iata-power-banks-100-wh-18-spare-batteries/": {
+  "t": "2027年のバッテリー機内持ち込み – IATA新規則でモバイルバッテリーは100Wh、予備は18個が上限に"
+ },
+ "https://www.cined.com/fujifilm-gfx-eterna-55-plus-kit-announced-two-gf-power-zooms-and-vf-gfxc2-viewfinder-in-one-box/": {
+  "t": "FUJIFILM GFX ETERNA 55 Plus Kit 発表 – GFパワーズーム2本と VF-GFXC2 ビューファインダーを1箱に"
+ },
+ "https://www.cined.com/davinci-resolve-21-2-2-released-nikon-camera-control-blackmagic-raw-6-1-sony-fx6-braw-video-assist/": {
+  "t": "DaVinci Resolve 21.2.2 公開 – Nikonのカメラコントロール、Blackmagic RAW 6.1、Video Assist経由の Sony FX6 BRAW に対応"
+ },
+ "https://www.cined.com/hy-revoring-mark-ii-dark-knight-released-1-5-5-stop-variable-nd-and-cpl-with-built-in-step-up-ring/": {
+  "t": "H&Y RevoRing Mark II Dark Knight 発売 – ステップアップリング内蔵の1.5〜5段可変NDとCPL"
  }
 };

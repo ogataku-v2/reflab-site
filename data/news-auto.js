@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-15 21:49",
- "updatedEpoch": 1797338996,
+ "updated": "2026-12-16 14:02",
+ "updatedEpoch": 1797397352,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,90 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "FUJIFILM Issues Warning About Modified Firmware & my thoughts on camera hacking",
+   "url": "https://www.newsshooter.com/2026/12/15/fujifilm-issues-warning-about-modified-firmware-my-thoughts-on-camera-hacking/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Blackmagic Camera 3.6 for iOS",
+   "url": "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Save $505.80 USD on the SHAPE Compact Revolt Shoulder Baseplate Kit with Follow Focus, Matte Box & Handgrips",
+   "url": "https://www.newsshooter.com/2026/12/15/save-505-80-usd-on-the-shape-compact-revolt-shoulder-baseplate-kit-with-follow-focus-matte-box-handgrips/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "OWC Atlas Dual Reader for CFexpress Type A & SD Cards",
+   "url": "https://www.newsshooter.com/2026/12/15/owc-atlas-dual-reader-for-cfexpress-type-a-sd-cards/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "CineD Cameras of the Year 2026 – Sony FX5, Sony a7R VI, Nikon Z70, DJI Osmo Pocket 4P and HONOR Magic9 Pro Max",
+   "url": "https://www.cined.com/cined-cameras-of-the-year-2026-sony-fx5-sony-a7r-vi-nikon-z70-dji-osmo-pocket-4p-and-honor-magic9-pro-max/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Blackmagic Design導入事例：スタントマン「ガブリエル・ルアン氏」の場合",
+   "url": "https://jp.pronews.com/news/202612161345809487.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "thinkTANKphoto、レインカバー専用アイピース「EP-RF」発売。キヤノンEOS R5/R6シリーズ5機種に対応",
+   "url": "https://jp.pronews.com/news/202612161249809228.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "NHK・JAXA共同開発スーパーハイビジョンカメラ、火星衛星探査機（MMX）から最初の8K･4K撮影に成功",
+   "url": "https://jp.pronews.com/news/202612161238809421.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Insta360 Mic vs Mic Pro：映像制作の現場が求める「次世代ワイヤレスマイク」の基準 [OnGoingReView]",
+   "url": "https://jp.pronews.com/review/202612151207809102.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "焦点工房、富士フイルムGFX用マウントアダプター「LM-FG M Pro」発売。繰り出し量8mmに拡大",
+   "url": "https://jp.pronews.com/news/202612161039809340.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "焦点工房、ライカM→富士フイルムX用マウントアダプター「LM-FX M II」発売",
+   "url": "https://jp.pronews.com/news/202612161012809352.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "DaVinci Resolve無償版対応、自動顔追尾・ぼかしプラグイン「CleanPlate AI」[APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612160923809299.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
   {
    "date": "2026-12-15",
    "title": "Save $320 USD on the ProGrade Digital 960GB CFexpress 4.0 Type A Iridium Memory Card",
@@ -73,13 +157,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-15",
    "title": "Save $545 USD on the Sachtler aktiv10 flowtech 100 MS Tripod System",
    "url": "https://www.newsshooter.com/2026/12/14/save-545-usd-on-the-sachtler-aktiv10-flowtech-100-ms-tripod-system/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "FUJIFILM GFX ETERNA 55 Plus Filmmaking Camera Kit",
-   "url": "https://www.newsshooter.com/2026/12/14/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit/",
    "source": "Newsshooter（海外）",
    "auto": true
   },
@@ -147,48 +224,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-15",
-   "title": "Shitsukan Tools、露出は段数、色温度はケルビンで調整 [APP SPOT]",
-   "url": "https://jp.pronews.com/news/202612151628809204.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "完全な黒と、そこから聞こえる声―日本初のLED映画館で考える映像の自然さ Vol.123 [江口靖二のデジタルサイネージ時評]",
-   "url": "https://jp.pronews.com/column/202612151447808982.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "マウスコンピューター「DAIV Z6」にRTX 5070搭載モデル",
-   "url": "https://jp.pronews.com/news/202612150656809031.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Save $80 USD on the Delkin Devices 256GB PRIME UHS-II SDXC Memory Card",
-   "url": "https://www.newsshooter.com/2026/12/14/save-80-usd-on-the-delkin-devices-256gb-prime-uhs-ii-sdxc-memory-card/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Save $300 USD on the SmallRig x Potato Jet TRIBEX Carbon II Tripod with Fluid Head",
-   "url": "https://www.newsshooter.com/2026/12/14/save-300-usd-on-the-smallrig-x-potato-jet-tribex-carbon-ii-tripod-with-fluid-head-2/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Save $350 USD on the Apple 14″ MacBook Pro (M5)",
-   "url": "https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
    "date": "2026-12-14",
    "title": "The Pocket Vlogging Camera Race – OPPO and vivo Join Insta360 in the Fight Against DJI’s Osmo Pocket",
    "url": "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket/",
@@ -217,44 +252,9 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-14",
-   "title": "JOPT、大型LEDスクリーン向け映像を募集。最優秀賞は5万円",
-   "url": "https://jp.pronews.com/news/202612141925809063.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Osee、15.4型マルチビューモニター「メガ 15S4」発売",
-   "url": "https://jp.pronews.com/news/202612141201808708.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "「第74回ニッコールフォトコンテスト」授賞式レポート。74年の歴史に新たな広がり、2万3,611点の頂点に輝いた水中の決定的瞬間 [Report NOW!]",
-   "url": "https://jp.pronews.com/news/202612141140806905.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "REDが描くシネマと放送の未来。ニコンとの技術融合は次の段階へ Vol.33 [InterBEE2026レポート]",
-   "url": "https://jp.pronews.com/special/202612140824804866.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
    "date": "2026-12-13",
    "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
    "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
-   "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
    "source": "CineD（海外）",
    "auto": true
   }
