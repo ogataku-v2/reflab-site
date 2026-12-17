@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-17 05:51",
- "updatedEpoch": 1797454287,
+ "updated": "2026-12-17 11:49",
+ "updatedEpoch": 1797475786,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,34 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-17",
+   "title": "JSC、「第2回 Cinematic Quantum 東京・京都マスタークラス」募集開始",
+   "url": "https://jp.pronews.com/news/202612171147809914.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Grass Valley、「EDIUS 11」最新アップデート公開。AJA製機器との連携やアルファチャンネル処理を強化",
+   "url": "https://jp.pronews.com/news/202612171141809954.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google、Mac版GeminiのPC自動操作機能を無料化",
+   "url": "https://jp.pronews.com/news/202612171111809926.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "MARS、MacのDAW出力をスマホの内蔵スピーカーで確認 [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612170935809360.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
   {
    "date": "2026-12-16",
    "title": "NANLUX BE Mount Projection Attachment 25°-50°",
@@ -136,34 +164,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-16",
    "title": "NHK・JAXA共同開発スーパーハイビジョンカメラ、火星衛星探査機（MMX）から最初の8K･4K撮影に成功",
    "url": "https://jp.pronews.com/news/202612161238809421.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Insta360 Mic vs Mic Pro：映像制作の現場が求める「次世代ワイヤレスマイク」の基準 [OnGoingReView]",
-   "url": "https://jp.pronews.com/review/202612151207809102.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "焦点工房、富士フイルムGFX用マウントアダプター「LM-FG M Pro」発売。繰り出し量8mmに拡大",
-   "url": "https://jp.pronews.com/news/202612161039809340.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "焦点工房、ライカM→富士フイルムX用マウントアダプター「LM-FX M II」発売",
-   "url": "https://jp.pronews.com/news/202612161012809352.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "DaVinci Resolve無償版対応、自動顔追尾・ぼかしプラグイン「CleanPlate AI」[APP SPOT]",
-   "url": "https://jp.pronews.com/news/202612160923809299.html",
    "source": "PRONEWS",
    "auto": true
   },
