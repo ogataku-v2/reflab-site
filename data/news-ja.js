@@ -194,5 +194,53 @@ window.NEWS_JA = {
  },
  "https://www.cined.com/hy-revoring-mark-ii-dark-knight-released-1-5-5-stop-variable-nd-and-cpl-with-built-in-step-up-ring/": {
   "t": "H&Y RevoRing Mark II Dark Knight 発売 – ステップアップリング内蔵の1.5〜5段可変NDとCPL"
+ },
+ "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro/": {
+  "t": "Shitsukan Tools – DaVinci Resolve Studio と Final Cut Pro 向けのカラーグレーディング用プラグイン"
+ },
+ "https://www.newsshooter.com/2026/12/16/video-assist-2-4/": {
+  "t": "Video Assist 2.4"
+ },
+ "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0/": {
+  "t": "ARRI Live Production System LPS-1 SUP 1.6.0"
+ },
+ "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film/": {
+  "t": "『Dune: Part Three』を65mmフィルムで撮る必要があった理由"
+ },
+ "https://www.newsshooter.com/2026/12/16/crdbag-grid-divide-2-0/": {
+  "t": "CRDBAG Grid Divide 2.0"
+ },
+ "https://www.newsshooter.com/2026/12/16/nanlux-be-mount-projection-attachment-25-50/": {
+  "t": "NANLUX BEマウント プロジェクションアタッチメント 25°-50°"
+ },
+ "https://www.newsshooter.com/2026/12/15/fujifilm-issues-warning-about-modified-firmware-my-thoughts-on-camera-hacking/": {
+  "t": "FUJIFILMが改造ファームウェアに警告、カメラのハッキングについての私見"
+ },
+ "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios/": {
+  "t": "Blackmagic Camera 3.6 for iOS"
+ },
+ "https://www.newsshooter.com/2026/12/15/save-505-80-usd-on-the-shape-compact-revolt-shoulder-baseplate-kit-with-follow-focus-matte-box-handgrips/": {
+  "t": "フォローフォーカス、マットボックス、ハンドグリップ付き SHAPE Compact Revolt ショルダーベースプレートキットが$505.80 USDオフ"
+ },
+ "https://www.newsshooter.com/2026/12/15/owc-atlas-dual-reader-for-cfexpress-type-a-sd-cards/": {
+  "t": "CFexpress Type A と SDカード対応の OWC Atlas デュアルリーダー"
+ },
+ "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform/": {
+  "t": "Cartoni HyperRoll レビュー – コンパクトで多用途な車輪付きカメラプラットフォーム"
+ },
+ "https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos/": {
+  "t": "NANLUX BEマウント プロジェクションアタッチメント 25°–50° 登場 – ズーム光学系、Bサイズのゴボ、オフセットヨーク"
+ },
+ "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/": {
+  "t": "FUJIFILM XFレンズのファームウェア1.10公開 – X-T6でリニアフォーカスリングがより滑らかに"
+ },
+ "https://www.cined.com/lumix-s9-firmware-mod-adds-internal-prores-and-full-frame-open-gate-at-100p/": {
+  "t": "LUMIX S9の改造ファームウェアが内部ProResとフルフレーム・オープンゲート100pを追加"
+ },
+ "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/": {
+  "t": "Kling 4.5 プレビュー公開 – 45秒の生成、480pドラフトモード、セリフの新言語18種"
+ },
+ "https://www.cined.com/cined-cameras-of-the-year-2026-sony-fx5-sony-a7r-vi-nikon-z70-dji-osmo-pocket-4p-and-honor-magic9-pro-max/": {
+  "t": "CineD カメラ・オブ・ザ・イヤー2026 – Sony FX5、Sony a7R VI、Nikon Z70、DJI Osmo Pocket 4P、HONOR Magic9 Pro Max"
  }
 };

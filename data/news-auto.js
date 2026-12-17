@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-17 11:49",
- "updatedEpoch": 1797475786,
+ "updated": "2026-12-17 16:17",
+ "updatedEpoch": 1797491866,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -20,6 +20,55 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-17",
+   "title": "Shitsukan Tools– color grading plugins for DaVinci Resolve Studio & Final Cut Pro",
+   "url": "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Video Assist 2.4",
+   "url": "https://www.newsshooter.com/2026/12/16/video-assist-2-4/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "ARRI Live Production System LPS-1 SUP 1.6.0",
+   "url": "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Why Dune: Part Three Needed to be Shot on 65mm Film",
+   "url": "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "CRDBAG Grid Divide 2.0",
+   "url": "https://www.newsshooter.com/2026/12/16/crdbag-grid-divide-2-0/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "After Effects 27.0.1公開。AI関連など5件の不具合を修正",
+   "url": "https://jp.pronews.com/news/202612171218809973.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "OWC、CFexpress Type AおよびSDカード対応「OWC Atlas Dual Reader」を発表。ソニーα / Cinema Lineカメラユーザー向け",
+   "url": "https://jp.pronews.com/news/202612171209810003.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
   {
    "date": "2026-12-17",
    "title": "JSC、「第2回 Cinematic Quantum 東京・京都マスタークラス」募集開始",
@@ -154,20 +203,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-16",
-   "title": "thinkTANKphoto、レインカバー専用アイピース「EP-RF」発売。キヤノンEOS R5/R6シリーズ5機種に対応",
-   "url": "https://jp.pronews.com/news/202612161249809228.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "NHK・JAXA共同開発スーパーハイビジョンカメラ、火星衛星探査機（MMX）から最初の8K･4K撮影に成功",
-   "url": "https://jp.pronews.com/news/202612161238809421.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
    "date": "2026-12-15",
    "title": "Save $320 USD on the ProGrade Digital 960GB CFexpress 4.0 Type A Iridium Memory Card",
    "url": "https://www.newsshooter.com/2026/12/14/save-320-usd-on-the-prograde-digital-960gb-cfexpress-4-0-type-a-iridium-memory-card/",
@@ -178,41 +213,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-15",
    "title": "Save $2,800 USD on the SmallHD Cine 24″ 4K High Bright Pro Monitor",
    "url": "https://www.newsshooter.com/2026/12/14/save-2800-usd-on-the-smallhd-cine-24-4k-high-bright-pro-monitor/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens",
-   "url": "https://www.newsshooter.com/2026/12/14/joseph-petzval-35-t-1-7-bokeh-control-cine-lens/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Blackmagic Design DaVinci Resolve 21.2.2",
-   "url": "https://www.newsshooter.com/2026/12/14/blackmagic-design-davinci-resolve-21-2-2/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Changes to Rules for Carrying Batteries on Airplanes Effective January 2027",
-   "url": "https://www.newsshooter.com/2026/12/14/changes-to-rules-for-carrying-batteries-on-airplanes-effective-january-2027/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Nikon NDV-6M8DC Dual Vision Camera",
-   "url": "https://www.newsshooter.com/2026/12/14/nikon-ndv-6m8dc-dual-vision-camera/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Canon EOS R50 V Mirrorless Camera on sale for $469 USD",
-   "url": "https://www.newsshooter.com/2026/12/14/canon-eos-r50-v-mirrorless-camera-on-sale-for-469-usd/",
    "source": "Newsshooter（海外）",
    "auto": true
   },
