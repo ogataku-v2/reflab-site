@@ -66,57 +66,6 @@ window.NEWS_JA = {
  "https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock/": {
   "t": "OWC ThunderBay Dual 発表：HDMI 2.1・2.5GbE・ドック内蔵の2ベイ Thunderbolt 5 RAID"
  },
- "https://www.cined.com/tecno-one-sensor-full-focal-architecture-concept-three-lenses-one-200mp-sensor-rotating-turntable/": {
-  "t": "TECNO のコンセプト「ワンセンサー・全焦点距離」：1つの2億画素センサーで3レンズ、回転ターンテーブル式"
- },
- "https://www.cined.com/deity-sidus-tc-sync-1-9-released-overlapping-audio-tracks-6k-and-8k-xml-presets-and-improved-timecode-reading/": {
-  "t": "Deity Sidus TC Sync 1.9 公開：重なるオーディオトラック、6K・8K の XML プリセット、タイムコード読み取りの改善"
- },
- "https://www.cined.com/fujifilm-gfx-eterna-55-firmware-1-20-released-eterna-proremote-app-vf-gfxc2-viewfinder-support-and-mxf-playback/": {
-  "t": "FUJIFILM GFX ETERNA 55 ファームウェア 1.20 公開：ETERNA ProRemote アプリ、VF-GFXC2 ビューファインダー、MXF 再生に対応"
- },
- "https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor/": {
-  "t": "Leica Q3 43 Monochrom 発表：8K モノクロ動画、L-Log、6000万画素モノクロセンサー"
- },
- "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/": {
-  "t": "ゴールデングローブ賞2027ノミネート：作品賞候補を撮影したカメラ（IMAX 65mm から ALEXA 35 まで）"
- },
- "https://www.cined.com/last-minute-gifts-for-filmmakers-12-ideas-for-the-holidays/": {
-  "t": "映像制作者向けの直前ギフト – ホリデーシーズンの12のアイデア"
- },
- "https://www.cined.com/filmstro-pro-for-mac-desktop-app/": {
-  "t": "Filmstro PRO for Macがリリース – キーフレーム対応のアダプティブ音楽がネイティブのデスクトップアプリに"
- },
- "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps/": {
-  "t": "MZedで無料のハイスピード撮影講座 – レッスン1：670fpsの当日スーパースローモーション"
- },
- "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels/": {
-  "t": "YouTubeがAI生成音楽への対応を打ち出す – サブスク収益の分配なし、歌声検出、AIラベル"
- },
- "https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range/": {
-  "t": "OPPOがDJI Osmo Pocketの対抗機らしき製品を予告 – デュアルレンズ、1インチセンサー、ダイナミックレンジ17ストップ"
- },
- "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/": {
-  "t": "Sony FX3・FX6がハックでオープンゲート対応｜8K RAWのNikon Z70｜中国向けカメラ出荷が半減 – Focus Check ep146"
- },
- "https://www.cined.com/smallhd-pageos-6-4-2-released-el-zone-f-log2-c-support-for-gfx-eterna-55-camera-specific-clipping-file-based-license-activation/": {
-  "t": "SmallHD PageOS 6.4.2リリース – GFX ETERNA 55向けEL ZoneのF-Log2 C対応、カメラ別クリッピング、ファイル方式のライセンス認証"
- },
- "https://www.cined.com/smallrig-x-cined-orbrella-update-final-sample-testing-completed-all-functions-working/": {
-  "t": "SmallRig x CineD OrBrella続報：最終サンプルのテスト完了、全機能が動作"
- },
- "https://www.cined.com/meike-35mm-f-1-2-mix-announced-fast-aps-c-autofocus-prime-for-sony-e-nikon-z-and-fujifilm-x/": {
-  "t": "MEIKE 35mm f/1.2 MIX発表 – Sony E・Nikon Z・FUJIFILM X向けの大口径APS-C AF単焦点レンズ"
- },
- "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/": {
-  "t": "European Film Awards 2027 – Fatherlandが最多11ノミネート、LUX Audience Awardの最終候補にも"
- },
- "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/": {
-  "t": "The New York Times が Letterboxd を買収へ ― プラットフォームは無料のまま、創業者は続投、拠点はニュージーランドに残る"
- },
- "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/": {
-  "t": "OpenAI、GPT-6.3 Astraを発表 – 映像・音声のネイティブ理解、ストーリーボードベースの動画編集、Persistent Mode"
- },
  "https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5/": {
   "t": "Apple 14″ MacBook Pro (M5) が $350 USD オフ"
  },
@@ -170,18 +119,6 @@ window.NEWS_JA = {
  },
  "https://www.newsshooter.com/2026/12/14/save-300-usd-on-the-smallrig-x-potato-jet-tribex-carbon-ii-tripod-with-fluid-head-2/": {
   "t": "SmallRig x Potato Jet TRIBEX Carbon II フルードヘッド付き三脚が300ドル引き"
- },
- "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket/": {
-  "t": "ポケットVlogカメラ競争 – OPPOとvivoがInsta360に続き、DJI Osmo Pocketに挑む"
- },
- "https://www.cined.com/sony-camera-verify-individual-photographers-c2pa-authenticity-reports-3d-depth-stills-only/": {
-  "t": "Sony Camera Verify が個人の写真家にも開放 – C2PA真正性レポート、3D深度チェック、静止画のみ"
- },
- "https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2/": {
-  "t": "Sony FX5 の X-OCN 収録時間 – 960GBカードに16bit RAWがどれだけ入るか（LT・C1・C2）"
- },
- "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/": {
-  "t": "FUJIFILM、改変ファームウェアに注意喚起 – 保証対象外や修理拒否の可能性"
  },
  "https://www.cined.com/flying-with-batteries-2027-iata-power-banks-100-wh-18-spare-batteries/": {
   "t": "2027年のバッテリー機内持ち込み – IATA新規則でモバイルバッテリーは100Wh、予備は18個が上限に"
