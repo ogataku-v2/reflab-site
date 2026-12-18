@@ -179,5 +179,59 @@ window.NEWS_JA = {
  },
  "https://www.cined.com/cined-cameras-of-the-year-2026-sony-fx5-sony-a7r-vi-nikon-z70-dji-osmo-pocket-4p-and-honor-magic9-pro-max/": {
   "t": "CineD カメラ・オブ・ザ・イヤー2026 – Sony FX5、Sony a7R VI、Nikon Z70、DJI Osmo Pocket 4P、HONOR Magic9 Pro Max"
+ },
+ "https://www.newsshooter.com/2026/12/17/seagate-12tb-expansion-desktop-usb-3-0-external-hard-drive-on-sale-for-319-99-usd/": {
+  "t": "Seagate 12TB Expansion Desktop USB 3.0 外付けHDDが319.99ドルで販売中"
+ },
+ "https://www.newsshooter.com/2026/12/17/save-400-usd-on-the-sachtler-aktiv8t-flowtech75-gs-tripod-system/": {
+  "t": "Sachtler aktiv8T flowtech75 GS 三脚システムが400ドル引き"
+ },
+ "https://www.newsshooter.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e/": {
+  "t": "Hasselblad XCD 65mm f/1.7 E"
+ },
+ "https://www.newsshooter.com/2026/12/17/bh-podcast-steve-giralt-creative-technologist-talks-about-the-use-of-ai-in-commercial-production/": {
+  "t": "B&H ポッドキャスト：クリエイティブ・テクノロジストの Steve Giralt が語る、コマーシャル制作でのAI活用"
+ },
+ "https://www.newsshooter.com/2026/12/17/fomito-bb-03-back-panel/": {
+  "t": "FOMITO BB-03 バックパネル"
+ },
+ "https://www.newsshooter.com/2026/12/17/sony-fx5-in-stock-at-bh/": {
+  "t": "Sony FX5 が B&H で在庫あり"
+ },
+ "https://www.newsshooter.com/2026/12/17/nextorage-nx-dkt08pro-14-in-1-docking-station-with-thunderbolt-5/": {
+  "t": "Nextorage NX-DKT08PRO：Thunderbolt 5 対応の14-in-1ドッキングステーション"
+ },
+ "https://www.newsshooter.com/2026/12/17/videosys-broadcast-cl-go-single-camera-wireless-system/": {
+  "t": "VideoSys Broadcast CL-GO：シングルカメラ向けワイヤレスシステム"
+ },
+ "https://www.newsshooter.com/2026/12/17/save-168-usd-on-the-dji-osmo-360-action-camera-adventure-combo/": {
+  "t": "DJI Osmo 360 アクションカメラ アドベンチャーコンボが168ドル引き"
+ },
+ "https://www.newsshooter.com/2026/12/17/blackmagic-camera-for-android-3-6/": {
+  "t": "Blackmagic Camera for Android 3.6"
+ },
+ "https://www.newsshooter.com/2026/12/17/canon-c400-c80-c50-r5-c-firmware-out-now-multi-matrix-new-slow-motion-af-1-8000-shutter/": {
+  "t": "Canon C400・C80・C50・R5 C のファームウェア公開：Multi Matrix、新スローモーションAF、1/8000シャッター"
+ },
+ "https://www.cined.com/our-5-cameras-of-the-year-2026-sony-fx5-dji-osmo-pocket-4p-more-focus-check-ep147/": {
+  "t": "私たちの2026年カメラ・オブ・ザ・イヤー5選：Sony FX5、DJI Osmo Pocket 4P ほか – Focus Check ep147"
+ },
+ "https://www.newsshooter.com/2026/12/16/save-2000-usd-on-the-smallhd-ultra-10-4k-portable-production-monitor/": {
+  "t": "SmallHD ULTRA 10 4K ポータブル制作用モニターが2,000ドル引き"
+ },
+ "https://www.cined.com/cined-2026-in-numbers/": {
+  "t": "CineD の2026年 – 記事、ラボテスト、皆さんのコメントで振り返る1年"
+ },
+ "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography/": {
+  "t": "CP+ 2027 の詳細 – 過去最大規模、映像トーク、写真200年"
+ },
+ "https://www.cined.com/smallrig-aa-aaa-rechargeable-lithium-batteries-stable-1-5v-usb-c-charging-case/": {
+  "t": "SmallRig 単3・単4充電式リチウム電池が発売 – 安定した1.5V出力、USB-C充電、8スロット充電ケース"
+ },
+ "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/": {
+  "t": "Meta Muse Video 2：音声付きマルチショットAI動画がテキストto動画ランキングで首位"
+ },
+ "https://www.cined.com/owc-atlas-dual-reader-introduced-cfexpress-type-a-and-sd-at-once-via-usb4/": {
+  "t": "OWC Atlas Dual Reader 登場 – CFexpress Type A と SD を USB4 で同時読み込み"
  }
 };
