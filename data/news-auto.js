@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-19 12:20",
- "updatedEpoch": 1797650424,
+ "updated": "2026-12-19 15:20",
+ "updatedEpoch": 1797661232,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -168,6 +168,27 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-19",
+   "title": "KLab、経産省「IP360」採択のAI VTuber制作・配信基盤を発表。2027年初めの一般提供へ",
+   "url": "https://jp.pronews.com/news/202612191447810390.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Sekans、無音や発話の繰り返しを自動カットする無料動画編集ソフト [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612191332810132.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-19",
+   "title": "キヤノン、CINEMA EOS SYSTEM 4機種の最新ファーム公開。EOS C50など3機種に「Multi Matrix」追加",
+   "url": "https://jp.pronews.com/news/202612191225810372.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-19",
    "title": "平和精機工業 / Libec、瞬時展開できるビデオ三脚「Quick Deploy」シリーズのPV公開。報道現場での使用感を紹介",
    "url": "https://jp.pronews.com/news/202612191206810397.html",
    "source": "PRONEWS",
@@ -224,13 +245,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-18",
-   "title": "LumaTouch AfterParty Released – Platform Prep App Turns One Edit into Versions for YouTube, Instagram, TikTok and More",
-   "url": "https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
    "title": "NIX Ronin 4D Base Plate – Clear ToF Sensors and Forward Mic Mounts",
    "url": "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/",
    "source": "CineD（海外）",
@@ -261,6 +275,13 @@ window.NEWS_AUTO = {
    "date": "2026-12-18",
    "title": "Google Flowのエージェントが60秒のマルチショット動画を生成、Lyria 4に楽曲編集機能を追加",
    "url": "https://www.cined.com/jp/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing/",
+   "source": "CineD ジャパン",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "title": "LumaTouch が「AfterParty」アプリをリリース：1つの編集データをYouTube、Instagram、TikTokなど各プラットフォーム向けに最適化したバージョンに変換",
+   "url": "https://www.cined.com/jp/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/",
    "source": "CineD ジャパン",
    "auto": true
   },
@@ -384,27 +405,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-18",
-   "title": "トーク動画の無音カットと自動字幕をまとめて処理、DaVinci Resolve・Premiere Pro向けWindowsソフト「SilenceCut Caption」[APP SPOT]",
-   "url": "https://jp.pronews.com/news/202612181036810124.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Lomography、PLマウント対応シネレンズ「Petzval 35」受注開始",
-   "url": "https://jp.pronews.com/news/202612180833810032.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "アドビ、Adobe Creative Cloud全体で生成AIの選択肢、コントロール性、透明性を拡充",
-   "url": "https://jp.pronews.com/news/202612180812810027.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
    "date": "2026-12-17",
    "title": "2026年のCineD ： ストーリー、ラボテスト、そして皆さんのコメントに満ちた1年",
    "url": "https://www.cined.com/jp/cined-2026-in-numbers/",
@@ -457,13 +457,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-16",
    "title": "富士フイルム XFレンズのファームウェア1.10がリリース：X-T6のフォーカスリングの操作がより滑らかに",
    "url": "https://www.cined.com/jp/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "LUMIX S9のファームウェア改造により、内蔵ProResおよび100pでのフルフレーム・オープンゲート機能が追加",
-   "url": "https://www.cined.com/jp/lumix-s9-firmware-mod-adds-internal-prores-and-full-frame-open-gate-at-100p/",
    "source": "CineD ジャパン",
    "auto": true
   }
