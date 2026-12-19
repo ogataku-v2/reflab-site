@@ -1,113 +1,5 @@
 // 自動収集ニュース（news-auto.js）の見出しの日本語訳。Claudeが毎日更新します。キーは記事URL。
 window.NEWS_JA = {
- "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review/": {
-  "t": "Laowa Aksen 45mm f/2.8 1-5X と 17.5mm f/1.75-10X ウルトラマクロ APO シリーズのレビュー"
- },
- "https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit/": {
-  "t": "Matthew Studio Equipment ロケーション用マウンティングキット"
- },
- "https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro/": {
-  "t": "Viltrox AF 40mm F1.2 Pro"
- },
- "https://www.newsshooter.com/2026/12/09/pelican-aegis-sx5-access-sling-on-sale-for-24-95-usd/": {
-  "t": "Pelican AEGIS Sx5 アクセススリングが24.95ドルで販売中"
- },
- "https://www.newsshooter.com/2026/12/09/save-160-usd-on-the-prograde-digital-480gb-cfexpress-2-0-type-a-gold-memory-card/": {
-  "t": "ProGrade Digital 480GB CFexpress 2.0 Type A ゴールドメモリーカードが160ドル引き"
- },
- "https://www.newsshooter.com/2026/12/09/save-400-usd-on-the-anton-bauer-dionic-98wh-26v-gold-mount-plus-battery-2/": {
-  "t": "Anton/Bauer Dionic 98Wh 26V ゴールドマウント Plus バッテリーが400ドル引き"
- },
- "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts/": {
-  "t": "Codex CompactDrive Reader XTS（リーダー）"
- },
- "https://www.newsshooter.com/2026/12/09/commandpost-v3-1-3/": {
-  "t": "CommandPost v3.1.3 公開"
- },
- "https://www.newsshooter.com/2026/12/09/smallhd-pageos-firmware-version-6-4-2/": {
-  "t": "SmallHD PageOS ファームウェア 6.4.2 公開"
- },
- "https://www.newsshooter.com/2026/12/09/maxon-updates-autograph-red-giant/": {
-  "t": "Maxon、Autograph と Red Giant をアップデート"
- },
- "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor/": {
-  "t": "OSEE Mega 15S4：横・縦に対応するマルチビュー制作用モニター"
- },
- "https://www.newsshooter.com/2026/12/09/blackmagic-raw-6-1/": {
-  "t": "Blackmagic RAW 6.1：Final Cut Pro 内で braw の読み込み・再生・RAWメタデータ操作がネイティブ対応（無償）"
- },
- "https://www.newsshooter.com/2026/12/09/phazed-logic-klox-one-timecode-converter-4x4-usb-audio-interface/": {
-  "t": "PHAZED LOGIC KLOX One：タイムコードコンバーター兼 4×4 USBオーディオインターフェース"
- },
- "https://www.newsshooter.com/2026/12/08/meike-35mm-f1-2-mix-aps-c-autofocus-lens/": {
-  "t": "MEIKE 35mm f1.2 MIX：APS-C用オートフォーカスレンズ"
- },
- "https://www.newsshooter.com/2026/12/08/blackmagic-video-assist-3-24-update-adds-support-for-blackmagic-raw-recording-from-sony-fx6/": {
-  "t": "Blackmagic Video Assist 3.24 アップデート：Sony FX6 からの Blackmagic RAW 収録に対応"
- },
- "https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator/": {
-  "t": "動画共有プラットフォーム FrameRate が「Transfer」を追加：4Kホスティング、フレーム単位のレビュー、無料の Vimeo 移行ツール"
- },
- "https://www.cined.com/dji-osmo-pocket-4p-firmware-update-released-automatic-d-log-switch-at-3x-film-tone-for-photos-auto-media-transfer-for-more-phones/": {
-  "t": "DJI Osmo Pocket 4P ファームウェア更新：3倍ズームで D-Log へ自動切替、写真用フィルムトーン、より多くのスマホへ自動転送"
- },
- "https://www.cined.com/hollyland-solidcom-se-2-launched-1-9ghz-dect-up-to-eight-users-and-swappable-batteries/": {
-  "t": "Hollyland Solidcom SE 2 発売：1.9GHz DECT、最大8人、交換式バッテリー"
- },
- "https://www.cined.com/sony-open-gate-hack-arcane-lantern-comes-to-a7-iv-fx3-fx30-and-fx6-32-full-sensor-5-7k-and-ram-only-patches/": {
-  "t": "Sony のオープンゲート改造「Arcane Lantern」が a7 IV・FX3・FX30・FX6 に対応：3:2のセンサー全面、5.7K、RAMのみのパッチ"
- },
- "https://www.cined.com/google-nano-banana-3-released-object-isolation-editable-layers-hex-color-8k-upscaling/": {
-  "t": "Nano Banana 3：Google の最も精密な画像モデルがプロ向けの領域へ"
- },
- "https://www.cined.com/new-york-city-launches-open-for-production-3-million-filmmaker-fund-film-concierge-services-and-free-indie-films/": {
-  "t": "ニューヨーク市が「Open for Production」を開始：300万ドルの映画制作者基金、映画コンシェルジュサービス、無料のインディーズ映画上映"
- },
- "https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock/": {
-  "t": "OWC ThunderBay Dual 発表：HDMI 2.1・2.5GbE・ドック内蔵の2ベイ Thunderbolt 5 RAID"
- },
- "https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5/": {
-  "t": "Apple 14″ MacBook Pro (M5) が $350 USD オフ"
- },
- "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/": {
-  "t": "7Artisans FloralBloom 23mm T2.9 PLマウント"
- },
- "https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/": {
-  "t": "H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPLフィルター"
- },
- "https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/": {
-  "t": "Motorized Precision MP Studio 4.6"
- },
- "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/": {
-  "t": "3D Film Parts の改良版モジュラーハイハット"
- },
- "https://www.newsshooter.com/2026/12/14/save-320-usd-on-the-prograde-digital-960gb-cfexpress-4-0-type-a-iridium-memory-card/": {
-  "t": "ProGrade Digital 960GB CFexpress 4.0 Type A イリジウムメモリーカードが320ドル引き"
- },
- "https://www.newsshooter.com/2026/12/14/save-2800-usd-on-the-smallhd-cine-24-4k-high-bright-pro-monitor/": {
-  "t": "SmallHD Cine 24″ 4K 高輝度 Pro モニターが2,800ドル引き"
- },
- "https://www.newsshooter.com/2026/12/14/joseph-petzval-35-t-1-7-bokeh-control-cine-lens/": {
-  "t": "Joseph Petzval 35 T/1.7 ボケコントロール対応シネレンズ"
- },
- "https://www.newsshooter.com/2026/12/14/blackmagic-design-davinci-resolve-21-2-2/": {
-  "t": "Blackmagic Design DaVinci Resolve 21.2.2"
- },
- "https://www.newsshooter.com/2026/12/14/changes-to-rules-for-carrying-batteries-on-airplanes-effective-january-2027/": {
-  "t": "航空機でのバッテリー持ち込みルールが2027年1月に変更"
- },
- "https://www.newsshooter.com/2026/12/14/nikon-ndv-6m8dc-dual-vision-camera/": {
-  "t": "Nikon NDV-6M8DC デュアルビジョンカメラ"
- },
- "https://www.newsshooter.com/2026/12/14/canon-eos-r50-v-mirrorless-camera-on-sale-for-469-usd/": {
-  "t": "Canon EOS R50 V ミラーレスカメラが469ドルでセール中"
- },
- "https://www.newsshooter.com/2026/12/14/save-545-usd-on-the-sachtler-aktiv10-flowtech-100-ms-tripod-system/": {
-  "t": "Sachtler aktiv10 flowtech 100 MS 三脚システムが545ドル引き"
- },
- "https://www.newsshooter.com/2026/12/14/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit/": {
-  "t": "FUJIFILM GFX ETERNA 55 Plus フィルムメイキングカメラキット"
- },
  "https://www.cined.com/osee-mega-15s4-now-available-15-4-inch-multiview-monitor-six-inputs-vertical-mode/": {
   "t": "OSEE Mega 15S4 発売 – 6入力と縦表示に対応した15.4インチのマルチビューモニター"
  },
@@ -233,5 +125,59 @@ window.NEWS_JA = {
  },
  "https://www.cined.com/owc-atlas-dual-reader-introduced-cfexpress-type-a-and-sd-at-once-via-usb4/": {
   "t": "OWC Atlas Dual Reader 登場 – CFexpress Type A と SD を USB4 で同時読み込み"
+ },
+ "https://nofilmschool.com/arrive-late-leave-early": {
+  "t": "シーンに遅れて入り、早く抜ける構成の戦略"
+ },
+ "https://nofilmschool.com/ideophones-for-writers": {
+  "t": "脚本家がポケットに入れておきたい擬音語・擬態語100選"
+ },
+ "https://nofilmschool.com/canon-firmware-updates-download": {
+  "t": "人気のCinema EOSカメラ向けキヤノンのファームウェアアップデートが公開"
+ },
+ "https://www.newsshooter.com/2026/12/18/denoise-deblur-and-upscale-footage-to-4k-with-aiarty-christmas-deal/": {
+  "t": "Aiartyで映像のノイズ除去・ブレ補正・4Kアップスケール（クリスマスセール）"
+ },
+ "https://www.cined.com/from-course-to-daily-practice-philip-blooms-filmmaking-masterclass-app-launches/": {
+  "t": "講座から日々の練習へ：Philip Bloomの映像制作マスタークラスアプリが登場"
+ },
+ "https://www.cined.com/voigtlander-septon-40mm-f2-for-leica-m-announced-23-2mm-short-120g/": {
+  "t": "Voigtländer SEPTON 40mm F2（ライカM用）発表 – 全長23.2mm、120g"
+ },
+ "https://www.cined.com/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing/": {
+  "t": "Google Flowエージェントが60秒のマルチショット動画を作成、Lyria 4は曲の編集に対応"
+ },
+ "https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/": {
+  "t": "LumaTouch AfterParty公開 – 1本の編集からYouTube・Instagram・TikTok向けなど複数版を作るアプリ"
+ },
+ "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/": {
+  "t": "NIX Ronin 4D用ベースプレート – ToFセンサーが隠れず、前方マイクマウント付き"
+ },
+ "https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere": {
+  "t": "Premiereで使い回せるルックライブラリの作り方"
+ },
+ "https://nofilmschool.com/rotk-character-archetypes": {
+  "t": "『ロード・オブ・ザ・リング／王の帰還』のキャラクター原型一覧"
+ },
+ "https://nofilmschool.com/vimeo-best-of-the-year-staff-picks-2026": {
+  "t": "Vimeoの2026年ベスト・オブ・ザ・イヤー スタッフピックスをチェック"
+ },
+ "https://nofilmschool.com/hasselblad-xcd-65mm-f-1-7-e-lens-2678763566": {
+  "t": "ハッセルブラッドの新フラッグシップEシリーズレンズ、高速フォーカスと大口径に対応"
+ },
+ "https://nofilmschool.com/blackmagic-camera-for-android-update-3-6": {
+  "t": "Blackmagic Camera for AndroidがTilta Nucleusのより精密なズーム操作などに対応"
+ },
+ "https://nofilmschool.com/contained-single-location-writing-prompts": {
+  "t": "密室スリラー・単一ロケーション向けの執筆お題100"
+ },
+ "https://nofilmschool.com/spenser-sakurai-night-lighting": {
+  "t": "大きなライト2灯で夜の屋外を撮る方法"
+ },
+ "https://nofilmschool.com/body-language-micro-expressions": {
+  "t": "脚本家のためのボディランゲージ・微表情の用語集決定版"
+ },
+ "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices": {
+  "t": "『アラビアのロレンス』が64年たっても色あせない映画づくりの選択"
  }
 };
