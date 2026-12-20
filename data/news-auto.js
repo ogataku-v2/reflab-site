@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-19 15:20",
- "updatedEpoch": 1797661232,
+ "updated": "2026-12-20 16:37",
+ "updatedEpoch": 1797752278,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -40,6 +40,83 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-20",
+   "title": "EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro",
+   "url": "https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "GripFilm 16mm (5/8″) Super Mini Gobo Clamp",
+   "url": "https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "FOOKUS POOKUS LazyCart",
+   "url": "https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "NANLUX Matrix 2500 Quick Release Truss Clamp Adapter",
+   "url": "https://www.newsshooter.com/2026/12/19/nanlux-matrix-2500-quick-release-truss-clamp-adapter/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "DigitalFoto × Photoolex VB79 V-Mount Battery",
+   "url": "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "喜多規子 写真展：FLOW －奥日光－",
+   "url": "https://dc.watch.impress.co.jp/docs/news/exhibition/2166330.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "岡嶋和幸の「あとで買う」 2,060点目：ディフューズ＆バウンス対応のソフトボックス - デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2166328.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "赤城耕一の「アカギカメラ」 第155回：“ヘリテージ”を超えた本質的なカメラの魅力。撮って良し、いじくり回して良しの「OM SYSTEM PEN」",
+   "url": "https://dc.watch.impress.co.jp/docs/column/akagi/2166223.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "「図解クリップ」、グラフアニメーション作成ツールを無料先行公開 [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612201436810332.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "「Phosphene」、Macで音声付きAI動画・楽曲・画像を生成 [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612201250810340.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "「試聴のしおり」、複数のWAVから試聴メドレーと曲目表を作成 [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612201126810404.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
   {
    "date": "2026-12-19",
    "title": "Save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black)",
@@ -210,41 +287,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-18",
-   "title": "Seagate 12TB Expansion Desktop USB 3.0 External Hard Drive on sale for $319.99 USD",
-   "url": "https://www.newsshooter.com/2026/12/17/seagate-12tb-expansion-desktop-usb-3-0-external-hard-drive-on-sale-for-319-99-usd/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Save $400 USD on the Sachtler aktiv8T flowtech75 GS Tripod System",
-   "url": "https://www.newsshooter.com/2026/12/17/save-400-usd-on-the-sachtler-aktiv8t-flowtech75-gs-tripod-system/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Hasselblad XCD 65mm f/1.7 E",
-   "url": "https://www.newsshooter.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "B&H Podcast– Steve Giralt Creative Technologist, talks about the use of AI in commercial production",
-   "url": "https://www.newsshooter.com/2026/12/17/bh-podcast-steve-giralt-creative-technologist-talks-about-the-use-of-ai-in-commercial-production/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "FOMITO BB-03 Back Panel",
-   "url": "https://www.newsshooter.com/2026/12/17/fomito-bb-03-back-panel/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
    "title": "NIX Ronin 4D Base Plate – Clear ToF Sensors and Forward Mic Mounts",
    "url": "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/",
    "source": "CineD（海外）",
@@ -350,27 +392,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-18",
-   "title": "LAOWA、開放F2の大口径ティルト・シフトレンズ 35mmフルサイズ・中判に対応 三脚座も装備",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2165988.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "ノートPCのバッテリー寿命を延ばすAnkerの100W充電器 専用アプリで充電上限を制御 劣化を抑える保護充電モードも",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2165966.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "LAOWAの等倍ティルト・シフトレンズ「55mm／100mm F2.8」にHasselblad Xマウントが追加",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2165944.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
    "title": "BenQ、Macユーザー向けデスクトップアクセサリー専用ブランド「INFTYLAB」発表。モニターアーム、エルゴノミクスマウスなど発売",
    "url": "https://jp.pronews.com/news/202612181249810242.html",
    "source": "PRONEWS",
@@ -380,27 +401,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-18",
    "title": "ハッセルブラッド、大口径標準単焦点レンズのフラッグシップ「XCD 1,7/65E」発表。開放F1.7と最速のオートフォーカスを実現",
    "url": "https://jp.pronews.com/news/202612181215810195.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "LAOWA、ティルト・シフトマクロ2本にハッセルブラッドX用を追加",
-   "url": "https://jp.pronews.com/news/202612181142806423.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "LAOWA、中判対応の24mm F2ティルト・シフトレンズ受注開始",
-   "url": "https://jp.pronews.com/news/202612181123806373.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "映像制作の5大トレンドから読み解く Vol.00 [PRONEWS AWARD 2026]",
-   "url": "https://jp.pronews.com/special/202612181107808504.html",
    "source": "PRONEWS",
    "auto": true
   },

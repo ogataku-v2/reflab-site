@@ -179,5 +179,59 @@ window.NEWS_JA = {
  },
  "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices": {
   "t": "『アラビアのロレンス』が64年たっても色あせない映画づくりの選択"
+ },
+ "https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro/": {
+  "t": "EMUL8 V4 – DaVinci Resolve / Final Cut Pro 向けフィルムエミュレーションプラグイン"
+ },
+ "https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp/": {
+  "t": "GripFilm 16mm (5/8″) スーパーミニ・ゴボクランプ"
+ },
+ "https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart/": {
+  "t": "FOOKUS POOKUS LazyCart"
+ },
+ "https://www.newsshooter.com/2026/12/19/nanlux-matrix-2500-quick-release-truss-clamp-adapter/": {
+  "t": "NANLUX Matrix 2500 クイックリリース式トラスクランプアダプター"
+ },
+ "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery/": {
+  "t": "DigitalFoto × Photoolex VB79 Vマウントバッテリー"
+ },
+ "https://www.newsshooter.com/2026/12/18/save-1000-usd-on-the-apple-16-macbook-pro-m5-max-space-black/": {
+  "t": "Apple 16インチ MacBook Pro（M5 Max、スペースブラック）が1,000ドル引き"
+ },
+ "https://www.newsshooter.com/2026/12/18/beeble-agent/": {
+  "t": "Beeble Agent"
+ },
+ "https://www.newsshooter.com/2026/12/18/knuckle-puck-ergonomic-camera-handle/": {
+  "t": "Knuckle Puck 人間工学カメラハンドル"
+ },
+ "https://www.newsshooter.com/2026/12/18/stc-laser-shielding-sony-aps-c-v-2/": {
+  "t": "STC Laser Shielding Sony APS-C V.2"
+ },
+ "https://www.newsshooter.com/2026/12/18/fxlion-bp-7s500-26v-489wh-high-power-v-mount-battery/": {
+  "t": "FXLion BP-7S500 – 26V / 489Wh の大容量Vマウントバッテリー"
+ },
+ "https://www.newsshooter.com/2026/12/18/tilta-hydra-x-dan-ming-speed-pan-system-cine-rigging-kit/": {
+  "t": "Tilta Hydra × Dan Ming スピードパンシステム・シネリギングキット"
+ },
+ "https://nofilmschool.com/how-an-indie-illustrator-turns-films-like-licorice-pizza-into-key-art": {
+  "t": "ポスターの芸術：インディーのイラストレーターが『リコリス・ピザ』などの映画をキーアートにする方法"
+ },
+ "https://nofilmschool.com/lifetime-christmas-thriller-screenwriting-lessons": {
+  "t": "Lifetime のホリデー・スリラーから学べるプロットの論理"
+ },
+ "https://nofilmschool.com/delkin-devices-memory-cards": {
+  "t": "Delkin Devices のメモリーカードでホリデーシーズンのお得なセール"
+ },
+ "https://nofilmschool.com/beeble-agent-introduced": {
+  "t": "AIエージェント型パイプラインがさらに登場、Beeble がAIネイティブの新環境を発表"
+ },
+ "https://nofilmschool.com/is-the-sony-fx5-ready-to-ship": {
+  "t": "Sony FX5 は本当にホリデーまでに出荷されるのか？"
+ },
+ "https://nofilmschool.com/best-steven-spielberg-john-williams": {
+  "t": "スティーヴン・スピルバーグ×ジョン・ウィリアムズのベスト・コラボ5選"
+ },
+ "https://nofilmschool.com/overhead-zone-lighting-rig": {
+  "t": "スタンドがなくても大丈夫：天井からのゾーン照明で撮影する方法"
  }
 };
