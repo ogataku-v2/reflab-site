@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-20 16:37",
- "updatedEpoch": 1797752278,
+ "updated": "2026-12-21 16:44",
+ "updatedEpoch": 1797839068,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -40,6 +40,139 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "DJI Osmo Pocket 4P 1.7× Teleconverter",
+   "url": "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Samsung 2TB P7 USB4 Portable SSD Review",
+   "url": "https://www.newsshooter.com/2026/12/20/samsung-2tb-p7-usb4-portable-ssd-review/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "NIX Ronin 4D ベースプレート ： ToFセンサーの視界確保と前面マイクマウント",
+   "url": "https://www.cined.com/jp/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/",
+   "source": "CineD ジャパン",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "2027年アカデミー賞ノミネート候補リスト ： 撮影賞候補20作品の撮影機材",
+   "url": "https://www.cined.com/jp/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders/",
+   "source": "CineD ジャパン",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "銀塩結晶レベルまでフィルムの物理現象をシミュレートするAaronFilm iPhoneアプリ",
+   "url": "https://www.cined.com/jp/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/",
+   "source": "CineD ジャパン",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "ねこ愛あふれる写真＆名言集の書籍「ねこいちゃ ねことひとの、愛のかたち。」",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2166548.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "「羊」「魚」にちなんだ水族館の2027年干支展 色鮮やかな魚たち6種を展示・解説",
+   "url": "https://dc.watch.impress.co.jp/docs/news/event/2166529.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "写真で眺める「野生ネコ」「野生イヌ」たち ユキヒョウもスナネコも “もふもふ” “ちっちゃい”など見た目別で紹介",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2166519.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "東京ドイツ村に“7色の桜イルミネーション”登場 高さ8mの巨大シンボルツリーも点灯",
+   "url": "https://dc.watch.impress.co.jp/docs/news/event/2166493.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "沖縄撮影旅の拠点に…「KOKO HOTEL 那覇」が2027年4月1日にオープン",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2166471.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "キャンペーン：交換レンズが対象の年末限定「Viltrox 撮り福袋 2026」 対応マウントと広角／標準／望遠を選択",
+   "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2166459.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "背面モニターのない「スケルトンデジカメ」が先行販売 Makuakeで1万4,454円から",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2166447.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "週刊アンケート：【質問】新製品、予約して買う？",
+   "url": "https://dc.watch.impress.co.jp/docs/enquete/2166417.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "富士スピードウェイで歴代「スープラ」の試乗会",
+   "url": "https://dc.watch.impress.co.jp/docs/news/event/2165848.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "ヴィブラムとコロンビア、ウィンターブーツ新モデルのアウトソールを共同開発 シリーズ史上最多12個のAGATスライスや新ラグ採用で冬の路面に対応",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2166363.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "岡嶋和幸の「あとで買う」 2,061点目：世界を変えたWindowsの40年の歴史を知る本 - デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2166337.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "「iPhone 18 Pro Max」動画実写レビュー。可変絞りで描写はどう変わるか [OnGoingReView]",
+   "url": "https://jp.pronews.com/column/202612211613810570.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "ANDENT、大友啓史・柿本ケンサク・二宮健の3監督とパートナーシップを締結。AIを活用した実写映画制作を推進",
+   "url": "https://jp.pronews.com/news/202612211124810540.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "FrameBridge、CubaseとNuendoで外部字幕を表示 [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612211011808949.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
   {
    "date": "2026-12-20",
    "title": "EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro",
@@ -84,16 +217,9 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-20",
-   "title": "岡嶋和幸の「あとで買う」 2,060点目：ディフューズ＆バウンス対応のソフトボックス - デジカメ Watch",
-   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2166328.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-20",
-   "title": "赤城耕一の「アカギカメラ」 第155回：“ヘリテージ”を超えた本質的なカメラの魅力。撮って良し、いじくり回して良しの「OM SYSTEM PEN」",
-   "url": "https://dc.watch.impress.co.jp/docs/column/akagi/2166223.html",
-   "source": "デジカメ Watch",
+   "title": "StoryHatch、長尺動画から字幕付き縦型クリップを自動生成 [APP SPOT]",
+   "url": "https://jp.pronews.com/news/202612201750810010.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
@@ -149,13 +275,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-19",
    "title": "FXLion BP-7S500 26V / 489Wh high-power V-Mount battery",
    "url": "https://www.newsshooter.com/2026/12/18/fxlion-bp-7s500-26v-489wh-high-power-v-mount-battery/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Tilta Hydra x Dan Ming Speed Pan System Cine Rigging Kit",
-   "url": "https://www.newsshooter.com/2026/12/18/tilta-hydra-x-dan-ming-speed-pan-system-cine-rigging-kit/",
    "source": "Newsshooter（海外）",
    "auto": true
   },
@@ -231,20 +350,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-19",
-   "title": "忘れられない1台～私の愛したデジタルカメラ～富士フイルム FinePix F700/F710",
-   "url": "https://dc.watch.impress.co.jp/docs/reader/memory/2166167.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-19",
-   "title": "岡嶋和幸の「あとで買う」 2,059点目：吸湿発熱素材で耳まで温かいキャップ - デジカメ Watch",
-   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2166262.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-19",
    "title": "KLab、経産省「IP360」採択のAI VTuber制作・配信基盤を発表。2027年初めの一般提供へ",
    "url": "https://jp.pronews.com/news/202612191447810390.html",
    "source": "PRONEWS",
@@ -262,34 +367,6 @@ window.NEWS_AUTO = {
    "title": "キヤノン、CINEMA EOS SYSTEM 4機種の最新ファーム公開。EOS C50など3機種に「Multi Matrix」追加",
    "url": "https://jp.pronews.com/news/202612191225810372.html",
    "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-19",
-   "title": "平和精機工業 / Libec、瞬時展開できるビデオ三脚「Quick Deploy」シリーズのPV公開。報道現場での使用感を紹介",
-   "url": "https://jp.pronews.com/news/202612191206810397.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Final Cut Pro 13.0.1、マルチカム関連など4件を修正",
-   "url": "https://jp.pronews.com/news/202612191144810325.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Denoise, Deblur, and Upscale Footage to 4K with Aiarty (Christmas Deal)",
-   "url": "https://www.newsshooter.com/2026/12/18/denoise-deblur-and-upscale-footage-to-4k-with-aiarty-christmas-deal/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "NIX Ronin 4D Base Plate – Clear ToF Sensors and Forward Mic Mounts",
-   "url": "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/",
-   "source": "CineD（海外）",
    "auto": true
   },
   {
@@ -342,69 +419,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-18",
-   "title": "阪急博多で「第8回クラシックカメラ博」 ニコンSP復刻モデルなど約2,000点が展示販売",
-   "url": "https://dc.watch.impress.co.jp/docs/news/event/2166070.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "千葉県芝山町で新年の夜空を彩るカウントダウン花火",
-   "url": "https://dc.watch.impress.co.jp/docs/news/event/2166080.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "“動画の土台”を自動作成…3,980円の買い切り型編集ソフト ソースネクスト「いきなり動画監督」",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2166077.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "ネット接続なしでAIが字幕・ナレーションを作成 買い切り型の編集ソフト「MAGIX Photostory Deluxe 2027」",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2166055.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "開聞岳を望みながら線路を歩く…JR最南端の駅を目指すツアー 指宿枕崎線でレールウォーク 線路を走るアルミカート乗車も",
-   "url": "https://dc.watch.impress.co.jp/docs/news/event/2166031.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "キャンペーン：片道3,790円からのジェットスター国内線セール 一部路線は年始も対象",
-   "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2166026.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Hasselblad XCD「Eシリーズ」に標準画角の新レンズ 50mm相当の「XCD 1,7/65E」 VCMでAFが高速に",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2166014.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "BenQ、Macユーザー向けデスクトップアクセサリー専用ブランド「INFTYLAB」発表。モニターアーム、エルゴノミクスマウスなど発売",
-   "url": "https://jp.pronews.com/news/202612181249810242.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "ハッセルブラッド、大口径標準単焦点レンズのフラッグシップ「XCD 1,7/65E」発表。開放F1.7と最速のオートフォーカスを実現",
-   "url": "https://jp.pronews.com/news/202612181215810195.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
    "date": "2026-12-17",
    "title": "2026年のCineD ： ストーリー、ラボテスト、そして皆さんのコメントに満ちた1年",
    "url": "https://www.cined.com/jp/cined-2026-in-numbers/",
@@ -436,27 +450,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-17",
    "title": "OWC「Atlas Dual Reader」が登場：USB4経由でCFexpress Type AとSDを同時に読み込むカードリーダー",
    "url": "https://www.cined.com/jp/owc-atlas-dual-reader-introduced-cfexpress-type-a-and-sd-at-once-via-usb4/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Cartoni HyperRoll レビュー ： コンパクトで多用途なキャスター付きカメラプラットフォーム",
-   "url": "https://www.cined.com/jp/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "NANLUX、BEマウント用プロジェクションアタッチメント 25°–50°を発表：ズーム光学系、Bサイズゴボ、オフセットヨークを搭載",
-   "url": "https://www.cined.com/jp/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "富士フイルム XFレンズのファームウェア1.10がリリース：X-T6のフォーカスリングの操作がより滑らかに",
-   "url": "https://www.cined.com/jp/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/",
    "source": "CineD ジャパン",
    "auto": true
   }
