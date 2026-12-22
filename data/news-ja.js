@@ -1,11 +1,5 @@
 // 自動収集ニュース（news-auto.js）の見出しの日本語訳。Claudeが毎日更新します。キーは記事URL。
 window.NEWS_JA = {
- "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter/": {
-  "t": "DJI Osmo Pocket 4P 用 1.7倍テレコンバーター"
- },
- "https://www.newsshooter.com/2026/12/20/samsung-2tb-p7-usb4-portable-ssd-review/": {
-  "t": "Samsung 2TB P7 USB4 ポータブルSSD レビュー"
- },
  "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/": {
   "t": "FUJIFILM XFレンズのファームウェア1.10公開 – X-T6でリニアフォーカスリングがより滑らかに"
  },
@@ -179,5 +173,41 @@ window.NEWS_JA = {
  },
  "https://nofilmschool.com/overhead-zone-lighting-rig": {
   "t": "スタンドがなくても大丈夫：天井からのゾーン照明で撮影する方法"
+ },
+ "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter/": {
+  "t": "DJI Osmo Pocket 4P 用 1.7倍テレコンバーター"
+ },
+ "https://www.newsshooter.com/2026/12/20/samsung-2tb-p7-usb4-portable-ssd-review/": {
+  "t": "Samsung 2TB P7 USB4 ポータブルSSD レビュー"
+ },
+ "https://www.newsshooter.com/2026/12/21/godox-knowled-bf12-bowens-mount-fresnel/": {
+  "t": "Godox KNOWLED BF12 ボーエンズマウント対応フレネルライト"
+ },
+ "https://www.newsshooter.com/2026/12/21/panasonic-lumix-flow-lumix-lab-app-updates/": {
+  "t": "Panasonic LUMIX Flow と LUMIX Lab アプリのアップデート"
+ },
+ "https://www.newsshooter.com/2026/12/21/sony-pulls-out-of-acquiring-tamron/": {
+  "t": "ソニー、タムロン買収から撤退"
+ },
+ "https://www.newsshooter.com/2026/12/21/japan-advertising-production-association-releases-guidelines-on-the-use-of-generative-ai-for-production-companies/": {
+  "t": "日本広告制作協会、制作会社向け生成AI利用ガイドラインを公開"
+ },
+ "https://www.newsshooter.com/2026/12/21/smallrig-12l-shoulder-storage-camera-bag/": {
+  "t": "SmallRig 12L ショルダー収納カメラバッグ"
+ },
+ "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/": {
+  "t": "Osmo Film Set MCP"
+ },
+ "https://www.newsshooter.com/2026/12/21/tilta-year-end-sale-save-up-to-39/": {
+  "t": "Tilta 年末セール：最大39%オフ"
+ },
+ "https://www.newsshooter.com/2026/12/21/nanlite-mr-1-a-compact-rear-camera-selfie-light-with-integrated-wide-angle-mirror/": {
+  "t": "NANLITE mr-1：広角ミラー一体型のコンパクトなリアカメラ用セルフィーライト"
+ },
+ "https://www.newsshooter.com/2026/12/21/bose-quietcomfort-ultra-wireless-noise-canceling-over-ear-headphones-2nd-gen-black-on-sale-for-299-usd/": {
+  "t": "Bose QuietComfort Ultra ワイヤレスノイズキャンセリング ヘッドホン（第2世代・ブラック）が$299でセール"
+ },
+ "https://www.newsshooter.com/2026/12/20/save-1900-usd-on-the-canon-r5-c/": {
+  "t": "Canon R5 C が$1,900オフ"
  }
 };
