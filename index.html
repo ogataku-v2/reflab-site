@@ -685,7 +685,7 @@ buildFacets();renderLib();gDrawRows();drawStats();renderToday();renderHomeNews()
 var msg=$("#syncMsg"),btn=$("#syncBtn");
 var T={off:"未設定",busy:"同期しています…",ok:"同期しました",error:"同期できませんでした。通信を確認してください。端末内の保存は無事です。",auth:"合言葉が違います。入れ直してください。"};
 function paint(st){var last=SYNCI&&SYNCI.lastSync();var t=T[st]||"";if(st==="ok"&&last){var d=new Date(last);t+="（"+d.getHours()+":"+("0"+d.getMinutes()).slice(-2)+"）"}msg.textContent=t;btn.textContent=st==="ok"?"同期✓":st==="busy"?"同期…":st==="error"||st==="auth"?"同期×":"同期"}
-var SYNC_SITE="https://neon-capybara-333049.netlify.app"; /* 同期APIのあるサイト。Mac(localhost)や社内LANから開いたときに使う */
+var SYNC_SITE="https://reflab-site.pages.dev"; /* 同期APIのあるサイト。Mac(localhost)や社内LANから開いたときに使う */
 SYNCI=RLSync.create({ls:localStorage,fetch:function(u,o){return fetch(u,o)},now:function(){return Date.now()},url:(location.protocol==="https:"?"":SYNC_SITE)+"/api/sync",
   confirm:function(m){return window.confirm(m)},onStatus:paint,
   onChange:function(){var a=document.activeElement;if(a&&/^(TEXTAREA|INPUT)$/.test(a.tagName))return;location.reload()}});
