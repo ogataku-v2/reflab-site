@@ -1,5 +1,7 @@
 // 自動収集ニュース（news-auto.js）の見出しの日本語訳。Claudeが毎日更新します。キーは記事URL。
 window.NEWS_JA = {
+ "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/": {"t":"LG UltraFine evo AI 40U990C-W 39.7インチ 5K2K曲面モニター"},
+ "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx/": {"t":"Driftwood DialogLAB、DialogDIRECTOR、DialogSOUNDFX"},
  "https://nofilmschool.com/contained-single-location-writing-prompts": {"t":"密室スリラー・単一ロケーション向けの執筆お題100"},
  "https://nofilmschool.com/spenser-sakurai-night-lighting": {"t":"大きなライト2灯で夜の屋外を撮る方法"},
  "https://nofilmschool.com/body-language-micro-expressions": {"t":"脚本家のためのボディランゲージ・微表情の用語集決定版"},
@@ -59,5 +61,23 @@ window.NEWS_JA = {
  "https://www.newsshooter.com/2026/12/22/atomos-atomos-12-9-0/": {"t":"Atomos AtomOS 12.9.0"},
  "https://www.newsshooter.com/2026/12/22/blackmagic-design-atem-macro-editor/": {"t":"Blackmagic Design ATEMマクロエディター"},
  "https://www.newsshooter.com/2026/12/22/kondor-blue-minirail/": {"t":"KONDOR BLUE MiniRail"},
- "https://www.cined.com/clint-eastwood-director-look-back-cinematography/": {"t":"クリント・イーストウッド（1930–2026）– 暗闇を信じた監督"}
+ "https://www.cined.com/clint-eastwood-director-look-back-cinematography/": {"t":"クリント・イーストウッド（1930–2026）– 暗闇を信じた監督"},
+ "https://www.newsshooter.com/2026/12/26/save-800-usd-on-the-dell-ultrasharp-39-7-5k-hdr-120hz-curved-thunderbolt-hub-monitor/": {"t":"Dell UltraSharp 39.7型5K HDR 120Hz曲面Thunderboltハブモニターが800ドル引き"},
+ "https://www.newsshooter.com/2026/12/26/save-145-usd-on-the-delkin-devices-512gb-power-4-0-cfexpress-type-b-memory-card/": {"t":"Delkin Devices 512GB POWER 4.0 CFexpress Type Bメモリーカードが145ドル引き"},
+ "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone/": {"t":"Azden SGM-PX コンパクトなカーディオイド・ショットガンマイク"},
+ "https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit/": {"t":"SmallRig RM 06B マクロ撮影用LEDライト（2灯キット）"},
+ "https://www.newsshooter.com/2026/12/26/bright-tangerine-cheese-cube/": {"t":"Bright Tangerine Cheese Cube","s":"3/8インチねじとMAP M4穴を備えた小型のリグ用アクセサリーで、別売のNATOクランプでクイックリリースにも使えます。"},
+ "https://www.newsshooter.com/2026/12/26/3d-film-parts-13-inch-ipad-holder-with-a-built-in-can-holder/": {"t":"3D Film Parts 13インチiPadホルダー（缶ホルダー付き）","s":"マイクスタンドや譜面台に挟んで使うクランプで、13インチiPadと375mlの缶を保持できます。"},
+ "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote/": {"t":"GoPro、1月4日のStarman Optical合併投票を前にナスダックから警告"},
+ "https://www.newsshooter.com/2026/12/25/bright-tangerine-chakra-wheel-grip-handle/": {"t":"Bright Tangerine Chakra Wheel グリップハンドル","s":"パンやチルトの操作に使える、軽量なアルミ製のホイール形グリップです。"},
+ "https://www.cined.com/fcc-bans-import-sale-xtra-cameras-wavego-drones/": {"t":"FCC、XTRAカメラとWaveGoドローンの輸入・販売を禁止"},
+ "https://www.cined.com/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5/": {"t":"無料のnablet拡張機能で、ソニーFX5のX-OCN素材をFinal Cut Proで扱えるように"},
+ "https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale": {"t":"『Ebenezer』：古典の物語を新しい視点で描く","s":"編集者が、ディケンズの物語を新たに描く本作で、編集が緊張感と共感をどう作ったかを語っています。"},
+ "https://nofilmschool.com/sigma-lenses-for-sony-cameras": {"t":"ソニーのカメラを強化：セール中のシグマ製ズームレンズ","s":"今週のセール特集で、ソニーEマウント向けの割引中のシグマ製ズームレンズ3本を紹介しています。"},
+ "https://nofilmschool.com/chucky-christmas-horror-episode": {"t":"80年代ホラーの象徴が祝った、血まみれでクィアなクリスマス","s":"ドラマ『チャッキー』シーズン2のクリスマス回と、クィアを中心に据えた物語を取り上げています。"},
+ "https://nofilmschool.com/directors-most-christmas-movies": {"t":"クリスマス映画の名作を最も多く撮った監督は？","s":"ロッテン・トマトの高評価クリスマス映画リストに2作品が入っている監督たちを紹介しています。"},
+ "https://nofilmschool.com/ideas-for-movies-about-santa": {"t":"サンタクロース映画のアイデア100本","s":"ジャンルを横断して、サンタクロースを題材にした映画のログライン案を100本並べています。"},
+ "https://nofilmschool.com/bob-clark-christmas-movies-horror-comedy": {"t":"『ブラック・クリスマス』と『クリスマス・ストーリー』は同じ監督作品","s":"ボブ・クラークがホラーからファミリーコメディへ進んだ道のりと、2作品に共通するスタッフや作風を紹介しています。"},
+ "https://nofilmschool.com/krotos-studio-update-3-2-3": {"t":"Krotos Studio、最新アップデートでサウンドデザインの操作とカスタマイズを強化","s":"Krotos Studio 3.2.3でプリセットのレイヤー置き換えが可能になり、19プリセットのフォーリー・パックが加わりました。"},
+ "https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/": {"t":"Osmo Film Set MCP：AIエージェントがARRI・RED・ソニーのカメラを操作"}
 };

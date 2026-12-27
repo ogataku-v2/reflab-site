@@ -89,10 +89,11 @@ function render(){
   var all=filt(),h="";
   if(view==="new"){
     var latest=all.length?all[0].date:"",q=($("#q").value||"").trim();
-    var picks=(!q&&!cat)?all.filter(function(n){return n.date===latest&&n.pick}).slice(0,5):[];
+    var pk=all.filter(function(n){return n.pick}),pd=pk.length?pk[0].date:latest;
+    var picks=(!q&&!cat)?pk.filter(function(n){return n.date===pd}).slice(0,5):[];
     if(!picks.length&&!q&&!cat)picks=all.filter(function(n){return n.date===latest}).slice(0,3);
     if(!q&&!cat)h+=rankHTML();
-    if(picks.length)h+='<div class="picks"><h2>今日の注目</h2><div class="sub" style="margin-top:2px">'+esc(dl(latest))+' 更新</div><ol>'+picks.map(function(n){return '<li><div><a href="'+esc(su(n.url))+'" target="_blank" rel="noopener">'+esc(n.titleJa||n.title)+'</a></div>'+(n.summaryJa?'<p>'+esc(n.summaryJa)+'</p>':'')+'</li>'}).join("")+'</ol></div>';
+    if(picks.length)h+='<div class="picks"><h2>今日の注目</h2><div class="sub" style="margin-top:2px">'+esc(dl(picks[0].date))+' の注目</div><ol>'+picks.map(function(n){return '<li><div><a href="'+esc(su(n.url))+'" target="_blank" rel="noopener">'+esc(n.titleJa||n.title)+'</a></div>'+(n.summaryJa?'<p>'+esc(n.summaryJa)+'</p>':'')+'</li>'}).join("")+'</ol></div>';
     h+=list(all.filter(function(n){return picks.indexOf(n)<0}));
   }else if(view==="prod"){
     var p=all.filter(function(n){return n.category==="新製品"});
