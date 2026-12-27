@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-27 18:22",
- "updatedEpoch": 1798363335,
+ "updated": "2026-12-27 23:40",
+ "updatedEpoch": 1798382451,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -80,6 +80,20 @@ window.NEWS_AUTO = {
    "title": "3D Film Parts 13-inch iPad holder with a built-in can holder",
    "url": "https://www.newsshooter.com/2026/12/26/3d-film-parts-13-inch-ipad-holder-with-a-built-in-can-holder/",
    "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Vegas Pro 2027.0.2 Released – Faster GPU Exports and Smoother MP4 Playback",
+   "url": "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Nikon Patent Describes One Camera Recording Several LED Wall Scenes at Once",
+   "url": "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/",
+   "source": "CineD（海外）",
    "auto": true
   },
   {
