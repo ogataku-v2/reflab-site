@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-27 13:43",
- "updatedEpoch": 1798346585,
+ "updated": "2026-12-27 18:22",
+ "updatedEpoch": 1798363335,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -42,6 +42,20 @@ window.NEWS_AUTO = {
  "items": [
   {
    "date": "2026-12-27",
+   "title": "Save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor",
+   "url": "https://www.newsshooter.com/2026/12/26/save-800-usd-on-the-dell-ultrasharp-39-7-5k-hdr-120hz-curved-thunderbolt-hub-monitor/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpress Type B Memory Card",
+   "url": "https://www.newsshooter.com/2026/12/26/save-145-usd-on-the-delkin-devices-512gb-power-4-0-cfexpress-type-b-memory-card/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-27",
    "title": "Azden SGM-PX Compact Cardioid Shotgun Microphone",
    "url": "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone/",
    "source": "Newsshooter（海外）",
@@ -73,6 +87,13 @@ window.NEWS_AUTO = {
    "title": "GoPro Gets Nasdaq Warning Ahead of January 4 Starman Optical Merger Vote",
    "url": "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote/",
    "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-27",
+   "title": "私はこれを買いました！：ピットでのポートレート撮影に新しい距離感をくれた1本 RF135mm F1.8 L IS USM（小林稔）",
+   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2167908.html",
+   "source": "デジカメ Watch",
    "auto": true
   },
   {
@@ -322,13 +343,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-25",
-   "title": "広角19mm相当のGFX用シフトレンズ TTArtisanから8万5,000円で",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2167355.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
    "title": "YUWOOD、Sigma FP2専用「ウッドサイドグリップ」発売。前面のウッドグリップと背面のサムレストを一体化",
    "url": "https://jp.pronews.com/news/202612252139811731.html",
    "source": "PRONEWS",
@@ -373,20 +387,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-24",
    "title": "Megadap ETZ21 Pro+ Sony E-Mount Lens to Nikon Z-Mount Autofocus Adapter on sale for $199 USD",
    "url": "https://www.newsshooter.com/2026/12/23/megadap-etz21-pro-sony-e-mount-lens-to-nikon-z-mount-autofocus-adapter-on-sale-for-199-usd/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "title": "AltCineCam NEKODA– a retro-styled Prototype Digital Cinema Camera",
-   "url": "https://www.newsshooter.com/2026/12/23/altcinecam-nikoda-a-retro-styled-prototype-digital-cinema-camera/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "title": "OWC USB4 Portable Dock Review",
-   "url": "https://www.newsshooter.com/2026/12/23/owc-usb4-portable-dock-review/",
    "source": "Newsshooter（海外）",
    "auto": true
   },
