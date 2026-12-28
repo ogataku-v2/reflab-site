@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-27 23:40",
- "updatedEpoch": 1798382451,
+ "updated": "2026-12-28 13:01",
+ "updatedEpoch": 1798430461,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -40,6 +40,90 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-28",
+   "title": "The process of remastering The Sopranos in 4K",
+   "url": "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Bolo BoloTie– a digitally controlled motor for Bolex cameras",
+   "url": "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "無料のnablet拡張機能により、Final Cut ProがソニーFX5のX-OCN映像に対応",
+   "url": "https://www.cined.com/jp/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5/",
+   "source": "CineD ジャパン",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "「Osmo Film Set MCP」で、AIエージェントがARRI、RED、ソニーのカメラを制御可能に",
+   "url": "https://www.cined.com/jp/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/",
+   "source": "CineD ジャパン",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "結果発表！「デジカメ Watch アワード 2026」 - 名機の名を受け継ぐ「あのモデル」が大差で1位に",
+   "url": "https://dc.watch.impress.co.jp/docs/special/dcaward/2168203.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "ダイハツ「タント」「タフト」のコンセプトカーが東京オートサロンに",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2167867.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "国宝・五重塔と数万個の竹あかりが魅せる「東寺月回廊」 人気を博した京都のライトアップイベントが再び",
+   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168442.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "「Coleman」のカメラ用ショルダーバッグにXLサイズ 保温・保冷が可能なペットボトルポケットを装備",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2167758.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "交換レンズレビュー：順光と逆光で描写が変わる2万円以下の超広角パンケーキ Sigma FP2に似合う小型レンズその2——7Artisans 18mm F5.6",
+   "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168408.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "週刊アンケート：【質問】メインのカメラ、いつ買った？",
+   "url": "https://dc.watch.impress.co.jp/docs/enquete/2168249.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "岡嶋和幸の「あとで買う」 2,068点目：進化し続けるニコンZシリーズの魅力を再発見 - デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168393.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "私はこれを買いました！：撮影現場の雰囲気をつくるスピーカー Beosound A5（吉村永）",
+   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168209.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
   {
    "date": "2026-12-27",
    "title": "Save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor",
@@ -84,23 +168,23 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-27",
-   "title": "Vegas Pro 2027.0.2 Released – Faster GPU Exports and Smoother MP4 Playback",
-   "url": "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback/",
-   "source": "CineD（海外）",
+   "title": "Vegas Pro 2027.0.2 がリリース – GPU エクスポートの高速化と MP4 再生のスムーズ化",
+   "url": "https://www.cined.com/jp/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback/",
+   "source": "CineD ジャパン",
    "auto": true
   },
   {
    "date": "2026-12-27",
-   "title": "Nikon Patent Describes One Camera Recording Several LED Wall Scenes at Once",
-   "url": "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/",
-   "source": "CineD（海外）",
+   "title": "ニコンの特許、1台のカメラで複数のLEDウォールシーンを同時に記録する技術を明記",
+   "url": "https://www.cined.com/jp/nikon-patent-multi-track-recording-led-wall-virtual-production/",
+   "source": "CineD ジャパン",
    "auto": true
   },
   {
    "date": "2026-12-27",
-   "title": "GoPro Gets Nasdaq Warning Ahead of January 4 Starman Optical Merger Vote",
-   "url": "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote/",
-   "source": "CineD（海外）",
+   "title": "GoPro、1月4日のスターマン・オプティカルとの合併決議を控え、ナスダックから警告を受ける",
+   "url": "https://www.cined.com/jp/gopro-nasdaq-warning-starman-optical-merger-vote/",
+   "source": "CineD ジャパン",
    "auto": true
   },
   {
@@ -140,7 +224,7 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-27",
-   "title": "ローランド、Google Playとコラボした「BRIDGE CAST」限定モデルを提供開始 BEAMS DESIGNが監修",
+   "title": "ローランド、Google Playとコラボした「BRIDGE CAST」限定モデルを提供開始。BEAMS DESIGNが監修",
    "url": "https://jp.pronews.com/news/202612271040811554.html",
    "source": "PRONEWS",
    "auto": true
@@ -168,16 +252,9 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-26",
-   "title": "FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones",
-   "url": "https://www.cined.com/fcc-bans-import-sale-xtra-cameras-wavego-drones/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Free nablet Extension Brings Sony FX5 X-OCN Footage to Final Cut Pro",
-   "url": "https://www.cined.com/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5/",
-   "source": "CineD（海外）",
+   "title": "FCC、XTRA製カメラおよびWaveGo製ドローンの輸入・販売を禁止",
+   "url": "https://www.cined.com/jp/fcc-bans-import-sale-xtra-cameras-wavego-drones/",
+   "source": "CineD ジャパン",
    "auto": true
   },
   {
@@ -231,36 +308,8 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-26",
-   "title": "私はこれを買いました！：可変絞りより驚いたのは標準カメラの写り iPhone 18 Pro Max（中原一雄）",
-   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2166200.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "交換レンズレビュー：Hasselblad XCD 1,7/65E 中判ならではの美しいボケと、目を見張る解像性能",
-   "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2167418.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "吉村和敏の「フィルムカメラ撮影記」 風景と言葉を交わすカメラ――マミヤRZ67 Professional II - デジカメ Watch",
-   "url": "https://dc.watch.impress.co.jp/docs/column/filmcamera/2166742.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "岡嶋和幸の「あとで買う」 2,066点目：消火機能を備えた自動車緊急脱出ツール - デジカメ Watch",
-   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168270.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
    "title": "パナソニックLUMIX「SHX1」で自主映画を撮る。大川祥吾監督に聞く [OnGoingReView]",
-   "url": "https://jp.pronews.com/column/202612261119811000.html",
+   "url": "https://jp.pronews.com/review/202612261119811000.html",
    "source": "PRONEWS",
    "auto": true
   },
@@ -283,13 +332,6 @@ window.NEWS_AUTO = {
    "title": "ASUS announced 5 new ROG OLED Monitors",
    "url": "https://www.newsshooter.com/2026/12/24/asus-announced-5-new-rog-oled-monitors/",
    "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras",
-   "url": "https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/",
-   "source": "CineD（海外）",
    "auto": true
   },
   {
@@ -329,34 +371,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-25",
-   "title": "キヤノン「EOS学園」がオンデマンドで受講可能に 飛行機、鉄道、野鳥など6講座 購入後60日間は何度でも視聴",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2168186.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "17型ノートPC「LG gram Pro」に新モデル 重さ1,199gの16型も DCI-P3を99%カバー",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2168127.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "車内を整理しつつ保冷・保温もできる収納バッグ",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2168102.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Nextorageのサブブランド「N/U」から3:2比率のモバイルディスプレイなど 半固体電池のモバイルバッテリーも",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2167977.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
    "title": "YUWOOD、Sigma FP2専用「ウッドサイドグリップ」発売。前面のウッドグリップと背面のサムレストを一体化",
    "url": "https://jp.pronews.com/news/202612252139811731.html",
    "source": "PRONEWS",
@@ -388,20 +402,6 @@ window.NEWS_AUTO = {
    "title": "ソニー「FX5」で九州を撮る。7人のクリエイターと福岡天神で見た創作の熱量 [Report NOW!]",
    "url": "https://jp.pronews.com/news/202612251625810649.html",
    "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Save $120 USD on the Gator Professional Broadcast Boom Mic Stand with LED Light",
-   "url": "https://www.newsshooter.com/2026/12/23/save-120-usd-on-the-gator-professional-broadcast-boom-mic-stand-with-led-light/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Megadap ETZ21 Pro+ Sony E-Mount Lens to Nikon Z-Mount Autofocus Adapter on sale for $199 USD",
-   "url": "https://www.newsshooter.com/2026/12/23/megadap-etz21-pro-sony-e-mount-lens-to-nikon-z-mount-autofocus-adapter-on-sale-for-199-usd/",
-   "source": "Newsshooter（海外）",
    "auto": true
   },
   {
@@ -457,48 +457,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-23",
    "title": "サンダンス2027のラインナップ ： 長編映画107本、南極で撮影された『Shiver』がスローン賞を受賞、ボルダーではAIをテーマにした「ニュー・フロンティア」が開催",
    "url": "https://www.cined.com/jp/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "title": "ByteDance、Seed Audio 1.5をリリース：動画参照型サウンド、個別トラック、6分間の生成が可能に",
-   "url": "https://www.cined.com/jp/bytedance-seed-audio-1-5-video-referenced-sound-separate-tracks-six-minute-generations/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "title": "ソニー、タムロンの買収提案を取り下げ：レンズメーカーは独立を維持",
-   "url": "https://www.cined.com/jp/sony-drops-tamron-takeover-bid-lens-maker-stays-independent/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "title": "SplitRig 1.1.13 リリース ： 無料のiPhoneデュアルカメラアプリでBluetoothマイクの音質が向上",
-   "url": "https://www.cined.com/jp/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "title": "「Rigbox」Webアプリがリリース：すべての接続を確認できる配線図",
-   "url": "https://www.cined.com/jp/rigbox-web-app-launched-wiring-plans-that-check-every-connection/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-21",
-   "title": "ニコンが150fpsのフォーカス領域を持つ4層積層型センサーの特許を公開",
-   "url": "https://www.cined.com/jp/nikon-patent-four-layer-stacked-sensor-150fps-focus-regions/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-21",
-   "title": "NANLITE mr-1 登場 ： 広角ミラー付きリアカメラ用自撮りライト",
-   "url": "https://www.cined.com/jp/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror/",
    "source": "CineD ジャパン",
    "auto": true
   }
