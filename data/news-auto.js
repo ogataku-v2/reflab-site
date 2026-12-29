@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-28 13:01",
- "updatedEpoch": 1798430461,
+ "updated": "2026-12-29 14:50",
+ "updatedEpoch": 1798523423,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -41,6 +41,153 @@ window.NEWS_AUTO = {
  ],
  "items": [
   {
+   "date": "2026-12-29",
+   "title": "Samsung 83-inch 5,200-nit QD-OLED Panel",
+   "url": "https://www.newsshooter.com/2026/12/28/samsung-83-inch-5200-nit-qd-oled-panel/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Save $1,203 USD on the Luxli Timpani² 1×1 RGB LED Light Panel (3-Pack)",
+   "url": "https://www.newsshooter.com/2026/12/28/save-1203-usd-on-the-luxli-timpani%c2%b2-1x1-rgb-led-light-panel-3-pack/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Save $20,000 USD on the ARRI ALEXA 35 Premium Production Set (19mm Studio)",
+   "url": "https://www.newsshooter.com/2026/12/28/save-20000-usd-on-the-arri-alexa-35-premium-production-set-19mm-studio/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Save $8,000 USD on the RED DIGITAL CINEMA V-RAPTOR 8K S35 Camera (Canon RF)",
+   "url": "https://www.newsshooter.com/2026/12/28/save-8000-usd-on-the-red-digital-cinema-v-raptor-8k-s35-camera-canon-rf/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "CamTag– an e-paper badge for the camera department",
+   "url": "https://www.newsshooter.com/2026/12/28/camtag-an-e-paper-badge-for-the-camera-department/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "ARRI Clearance Sale – Ultra Primes Almost 70% Off, Master Primes Up to 66%",
+   "url": "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "The Glossary of Architectural & Spatial Terms for Screenwriters",
+   "url": "https://nofilmschool.com/architectural-spatial-terms-for-screenwriting",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "How a Simple Prop Can Make Your Screenplay More Dynamic",
+   "url": "https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "What Is Spielberg Face?",
+   "url": "https://nofilmschool.com/spielberg-face",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "How 'Paper Tiger' Examines the Dark Side of the American Dream",
+   "url": "https://nofilmschool.com/paper-tiger-and-the-american-dream",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in the US",
+   "url": "https://nofilmschool.com/more-fcc-bans-coming-down",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "How to Light a Scene with Nothing but Christmas Lights",
+   "url": "https://nofilmschool.com/light-scene-christmas-lights",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates",
+   "url": "https://nofilmschool.com/vegas-pro-update-2027-0-2",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "私はこれを買いました！：「ナイブズ・アウト」の色調をiPhoneで Chromagraph Camera（鈴木文彦）",
+   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168216.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "DJI製品で撮った作品を募集…賞品総額は26万ドル超 第12回「SkyPixelフォト＆ビデオコンテスト」 人物部門も",
+   "url": "https://dc.watch.impress.co.jp/docs/news/contest/2168699.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "ウォーホルも着た「フォトグラファージャケット」を現代風に renoma PARISの名品がベース フィルムが収納できるマルチポケット付き",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2168698.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "私はこれを買いました！：うっかり者の小さな相棒 Xiaomi Tag（吉村和敏）",
+   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168206.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "岡嶋和幸の「あとで買う」 2,069点目：足元の蒸れや冷えに対応するフットレスト - デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168451.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "ジャパンマテリアル、創立50周年のMatrox Video製品でST 2110/IPMXによるIP伝送からソフトウェアベースの制作環境まで提案 [InterBEE2026展示レポート]",
+   "url": "https://jp.pronews.com/special/202612291036812302.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Save $910 USD on the COLBOR CL600 Bi-Color LED Monolight",
+   "url": "https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Save $2,500 USD on the SmallHD ULTRA 7 Bolt 6 RX 1500 Monitor",
+   "url": "https://www.newsshooter.com/2026/12/27/save-2500-usd-on-the-smallhd-ultra-7-bolt-6-rx-1500-monitor/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
    "date": "2026-12-28",
    "title": "The process of remastering The Sopranos in 4K",
    "url": "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k/",
@@ -52,6 +199,13 @@ window.NEWS_AUTO = {
    "title": "Bolo BoloTie– a digitally controlled motor for Bolex cameras",
    "url": "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras/",
    "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "iPhoneアプリ「Delight」が35mmフィルムの風合いを再現：写真専用",
+   "url": "https://www.cined.com/jp/delight-iphone-app-recreates-35mm-film-looks-for-photos-only/",
+   "source": "CineD ジャパン",
    "auto": true
   },
   {
@@ -70,6 +224,48 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-28",
+   "title": "戦国武将の藍染めに由来する「褐色」のカメラストラップ",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2168649.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "中一光学、中判用大口径MFレンズ「SPEEDMASTER 45mm F1.4」",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2168651.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "銀座十字屋、オーストラリア発の撮影用品ブランド「Sakk Gear」の国内代理店に カメラを載せて安定させる「カメラサドル」など",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2168620.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "富士スピードウェイにF1マシンや旧車、D1車両が集結 「モーターファンフェスタ 2027」開催",
+   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168565.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "新宿 北村写真機店「2027年 初売り・福袋・新春イベント」が1月2日（土）から",
+   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168554.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "三脚OKのカメラエリアも…第2回「貝塚EXPO花火大会」が2027年4月に開催",
+   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168533.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
    "title": "結果発表！「デジカメ Watch アワード 2026」 - 名機の名を受け継ぐ「あのモデル」が大差で1位に",
    "url": "https://dc.watch.impress.co.jp/docs/special/dcaward/2168203.html",
    "source": "デジカメ Watch",
@@ -77,51 +273,44 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-28",
-   "title": "ダイハツ「タント」「タフト」のコンセプトカーが東京オートサロンに",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2167867.html",
-   "source": "デジカメ Watch",
+   "title": "大賞は? 手持ちの一台で、どこまで画をつくり込めるかが決め手 Vol.06 [PRONEWS AWARD 2026]",
+   "url": "https://jp.pronews.com/special/202612282015809857.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
    "date": "2026-12-28",
-   "title": "国宝・五重塔と数万個の竹あかりが魅せる「東寺月回廊」 人気を博した京都のライトアップイベントが再び",
-   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168442.html",
-   "source": "デジカメ Watch",
+   "title": "パナソニック、CVCファンドを通じてYoyogi Animation Groupへ出資。ライブや撮影・配信分野の事業機会を探る",
+   "url": "https://jp.pronews.com/news/202612281910812268.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
    "date": "2026-12-28",
-   "title": "「Coleman」のカメラ用ショルダーバッグにXLサイズ 保温・保冷が可能なペットボトルポケットを装備",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2167758.html",
-   "source": "デジカメ Watch",
+   "title": "Nextorage「N/U」、約240gのモバイルモニターなど5製品発売",
+   "url": "https://jp.pronews.com/all/202612281546812240.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
    "date": "2026-12-28",
-   "title": "交換レンズレビュー：順光と逆光で描写が変わる2万円以下の超広角パンケーキ Sigma FP2に似合う小型レンズその2——7Artisans 18mm F5.6",
-   "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168408.html",
-   "source": "デジカメ Watch",
+   "title": "DJI、第12回SkyPixelフォト＆ビデオコンテスト応募受付開始",
+   "url": "https://jp.pronews.com/news/202612281536812209.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
    "date": "2026-12-28",
-   "title": "週刊アンケート：【質問】メインのカメラ、いつ買った？",
-   "url": "https://dc.watch.impress.co.jp/docs/enquete/2168249.html",
-   "source": "デジカメ Watch",
+   "title": "ディリゲント、撮影用品ブランド「Sakk Gear」国内取扱開始",
+   "url": "https://jp.pronews.com/news/202612281526812191.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
    "date": "2026-12-28",
-   "title": "岡嶋和幸の「あとで買う」 2,068点目：進化し続けるニコンZシリーズの魅力を再発見 - デジカメ Watch",
-   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168393.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "私はこれを買いました！：撮影現場の雰囲気をつくるスピーカー Beosound A5（吉村永）",
-   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168209.html",
-   "source": "デジカメ Watch",
+   "title": "中一光学、中判用「SPEEDMASTER 45mm F1.4」発売",
+   "url": "https://jp.pronews.com/news/202612281511812124.html",
+   "source": "PRONEWS",
    "auto": true
   },
   {
@@ -142,27 +331,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-27",
    "title": "Azden SGM-PX Compact Cardioid Shotgun Microphone",
    "url": "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "title": "SmallRig RM 06B Macro Photography LED Light (2-Light Kit)",
-   "url": "https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Bright Tangerine Cheese Cube",
-   "url": "https://www.newsshooter.com/2026/12/26/bright-tangerine-cheese-cube/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "title": "3D Film Parts 13-inch iPad holder with a built-in can holder",
-   "url": "https://www.newsshooter.com/2026/12/26/3d-film-parts-13-inch-ipad-holder-with-a-built-in-can-holder/",
    "source": "Newsshooter（海外）",
    "auto": true
   },
@@ -189,34 +357,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-27",
-   "title": "私はこれを買いました！：ピットでのポートレート撮影に新しい距離感をくれた1本 RF135mm F1.8 L IS USM（小林稔）",
-   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2167908.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "title": "交換レンズレビュー：高いビルドクオリティと安定した画質・AF性能 Sigma FP2に似合う小型レンズその1——Sigma 45mm F2.8 DG DN｜Contemporary",
-   "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168365.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "title": "私はこれを買いました！：まるで紙に描く感覚のタブレット MovinkPad 11（飯田ともき）",
-   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168128.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "title": "岡嶋和幸の「あとで買う」 2,067点目：小さく折りたためて携行しやすいレインカバー - デジカメ Watch",
-   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168361.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
    "title": "TASCAM、放送向けミキサー「Sonicview Rack」とN-1マトリクスアプリ「Sonicview Matrix App」を発売",
    "url": "https://jp.pronews.com/news/202612271212811587.html",
    "source": "PRONEWS",
@@ -227,27 +367,6 @@ window.NEWS_AUTO = {
    "title": "ローランド、Google Playとコラボした「BRIDGE CAST」限定モデルを提供開始。BEAMS DESIGNが監修",
    "url": "https://jp.pronews.com/news/202612271040811554.html",
    "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "LG UltraFine evo AI 40U990C-W 39.7-inch 5K2K Curved Monitor",
-   "url": "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Bright Tangerine Chakra Wheel Grip Handle",
-   "url": "https://www.newsshooter.com/2026/12/25/bright-tangerine-chakra-wheel-grip-handle/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Driftwood DialogLAB, DialogDIRECTOR, & DialogSOUNDFX",
-   "url": "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx/",
-   "source": "Newsshooter（海外）",
    "auto": true
   },
   {
@@ -294,113 +413,8 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-26",
-   "title": "DYK? The Same Director Made 'Black Christmas' and 'A Christmas Story'",
-   "url": "https://nofilmschool.com/bob-clark-christmas-movies-horror-comedy",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Krotos Studio Adds More Sound Design Controls and Customizations With Latest Update",
-   "url": "https://nofilmschool.com/krotos-studio-update-3-2-3",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
    "title": "パナソニックLUMIX「SHX1」で自主映画を撮る。大川祥吾監督に聞く [OnGoingReView]",
    "url": "https://jp.pronews.com/review/202612261119811000.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "LG、39.7型5K2K曲面モニター「40U990C-W」発売",
-   "url": "https://jp.pronews.com/news/202612261103811630.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "SupremeとKODAKがコラボ。ホワイトボディのSuper 8フィルムカメラを発売",
-   "url": "https://jp.pronews.com/news/202612260323811992.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "ASUS announced 5 new ROG OLED Monitors",
-   "url": "https://www.newsshooter.com/2026/12/24/asus-announced-5-new-rog-oled-monitors/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "10 Christmas Horror Movies To Watch This Year",
-   "url": "https://nofilmschool.com/10-christmas-horror-movies",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "The Best Performances That Missed Out on an Oscar Nomination",
-   "url": "https://nofilmschool.com/best-performances-without-an-oscar-nomination",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Adobe’s Camera Raw Gets a Nice Boost With New Analog Film and Lighting Masks Features",
-   "url": "https://nofilmschool.com/adobe-camera-raw-update-19-1",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "NANLITE Adds a Helpful Phone Clip to This Lil’ LED Mini Pocket Light",
-   "url": "https://nofilmschool.com/nanlite-pico-led-mini",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Hiding Exposition Inside Conflict",
-   "url": "https://nofilmschool.com/hiding-exposition-inside-conflict",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "YUWOOD、Sigma FP2専用「ウッドサイドグリップ」発売。前面のウッドグリップと背面のサムレストを一体化",
-   "url": "https://jp.pronews.com/news/202612252139811731.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Avid、東京藝大とNetflixの中級編集ワークショップを支援",
-   "url": "https://jp.pronews.com/news/202612251737811867.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "NHKエンタープライズ、NHKプロモーションと合併へ",
-   "url": "https://jp.pronews.com/news/202612251716811878.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Peak Design、ガジェットの新ライン「CEライン」発売。カード型トラッカーや2-in-1充電スタンドなど4製品",
-   "url": "https://jp.pronews.com/news/202612251639811430.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "title": "ソニー「FX5」で九州を撮る。7人のクリエイターと福岡天神で見た創作の熱量 [Report NOW!]",
-   "url": "https://jp.pronews.com/news/202612251625810649.html",
    "source": "PRONEWS",
    "auto": true
   },
@@ -450,13 +464,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-23",
    "title": "LUMIX Flow 1.8 および Lab 3.2、SHX1 対応とフレームプレビュー機能を追加",
    "url": "https://www.cined.com/jp/lumix-flow-1-8-and-lab-3-2-add-shx1-support-and-frame-preview/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "title": "サンダンス2027のラインナップ ： 長編映画107本、南極で撮影された『Shiver』がスローン賞を受賞、ボルダーではAIをテーマにした「ニュー・フロンティア」が開催",
-   "url": "https://www.cined.com/jp/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/",
    "source": "CineD ジャパン",
    "auto": true
   }

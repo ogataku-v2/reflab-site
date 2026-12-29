@@ -59,5 +59,22 @@ window.NEWS_JA = {
  "https://nofilmschool.com/krotos-studio-update-3-2-3": {"t":"Krotos Studio、最新アップデートでサウンドデザインの操作とカスタマイズを強化","s":"Krotos Studio 3.2.3でプリセットのレイヤー置き換えが可能になり、19プリセットのフォーリー・パックが加わりました。"},
  "https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/": {"t":"Osmo Film Set MCP：AIエージェントがARRI・RED・ソニーのカメラを操作"},
  "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback/": {"t":"Vegas Pro 2027.0.2公開：GPU書き出しの高速化とMP4再生の改善"},
- "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/": {"t":"ニコンの特許：1台のカメラでLEDウォールの複数シーンを同時収録"}
+ "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/": {"t":"ニコンの特許：1台のカメラでLEDウォールの複数シーンを同時収録"},
+ "https://www.newsshooter.com/2026/12/28/samsung-83-inch-5200-nit-qd-oled-panel/": {"t":"Samsung 83インチ 5,200ニト QD-OLEDパネル"},
+ "https://www.newsshooter.com/2026/12/28/save-1203-usd-on-the-luxli-timpani%c2%b2-1x1-rgb-led-light-panel-3-pack/": {"t":"Luxli Timpani² 1×1 RGB LEDライトパネル（3個セット）が$1,203オフ"},
+ "https://www.newsshooter.com/2026/12/28/save-20000-usd-on-the-arri-alexa-35-premium-production-set-19mm-studio/": {"t":"ARRI ALEXA 35 プレミアム・プロダクションセット（19mm Studio）が$20,000オフ"},
+ "https://www.newsshooter.com/2026/12/28/save-8000-usd-on-the-red-digital-cinema-v-raptor-8k-s35-camera-canon-rf/": {"t":"RED DIGITAL CINEMA V-RAPTOR 8K S35カメラ（Canon RF）が$8,000オフ"},
+ "https://www.newsshooter.com/2026/12/28/camtag-an-e-paper-badge-for-the-camera-department/": {"t":"CamTag：カメラ部門向けの電子ペーパー式バッジ"},
+ "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/": {"t":"ARRIクリアランスセール：Ultra Primesが約70%オフ、Master Primesが最大66%オフ"},
+ "https://nofilmschool.com/architectural-spatial-terms-for-screenwriting": {"t":"脚本家のための建築・空間用語集"},
+ "https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic": {"t":"シンプルな小道具が脚本をよりダイナミックにする方法"},
+ "https://nofilmschool.com/spielberg-face": {"t":"「スピルバーグ・フェイス」とは？"},
+ "https://nofilmschool.com/paper-tiger-and-the-american-dream": {"t":"『Paper Tiger』はアメリカンドリームの暗部をどう描くのか"},
+ "https://nofilmschool.com/more-fcc-bans-coming-down": {"t":"FCC、米国での事実上の禁止リストにドローンとカメラをさらに追加"},
+ "https://nofilmschool.com/light-scene-christmas-lights": {"t":"クリスマスライトだけでシーンをライティングする方法"},
+ "https://nofilmschool.com/vegas-pro-update-2027-0-2": {"t":"Vegas ProがGPU書き出しの改善、VST3プラグインのスキャン高速化などを追加"},
+ "https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight/": {"t":"COLBOR CL600 バイカラーLEDモノライトが$910オフ"},
+ "https://www.newsshooter.com/2026/12/27/save-2500-usd-on-the-smallhd-ultra-7-bolt-6-rx-1500-monitor/": {"t":"SmallHD ULTRA 7 Bolt 6 RX 1500 モニターが$2,500オフ"},
+ "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k/": {"t":"『ザ・ソプラノズ』4Kリマスターの工程"},
+ "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras/": {"t":"Bolo BoloTie：Bolexカメラ用のデジタル制御モーター"}
 };
