@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-29 14:50",
- "updatedEpoch": 1798523423,
+ "updated": "2026-12-29 18:27",
+ "updatedEpoch": 1798536477,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -40,6 +40,27 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-29",
+   "title": "Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm)",
+   "url": "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "7Artisans Floral Bloom T2.9 3-Lens Kit",
+   "url": "https://www.newsshooter.com/2026/12/29/7artisans-floral-bloom-t2-9-3-lens-kit/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Save $700 USD on the Apple Mac Studio with M4 Max",
+   "url": "https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
   {
    "date": "2026-12-29",
    "title": "Samsung 83-inch 5,200-nit QD-OLED Panel",
@@ -129,6 +150,13 @@ window.NEWS_AUTO = {
    "title": "Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates",
    "url": "https://nofilmschool.com/vegas-pro-update-2027-0-2",
    "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "交換レンズレビュー：絞り固定のシンプルな設計 意外にもくっきり写る軽快なレンズ Sigma FP2に似合う小型レンズその3——パナソニック LUMIX S 26mm F8",
+   "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168446.html",
+   "source": "デジカメ Watch",
    "auto": true
   },
   {
@@ -266,13 +294,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-28",
-   "title": "結果発表！「デジカメ Watch アワード 2026」 - 名機の名を受け継ぐ「あのモデル」が大差で1位に",
-   "url": "https://dc.watch.impress.co.jp/docs/special/dcaward/2168203.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
    "title": "大賞は? 手持ちの一台で、どこまで画をつくり込めるかが決め手 Vol.06 [PRONEWS AWARD 2026]",
    "url": "https://jp.pronews.com/special/202612282015809857.html",
    "source": "PRONEWS",
@@ -311,27 +332,6 @@ window.NEWS_AUTO = {
    "title": "中一光学、中判用「SPEEDMASTER 45mm F1.4」発売",
    "url": "https://jp.pronews.com/news/202612281511812124.html",
    "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor",
-   "url": "https://www.newsshooter.com/2026/12/26/save-800-usd-on-the-dell-ultrasharp-39-7-5k-hdr-120hz-curved-thunderbolt-hub-monitor/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpress Type B Memory Card",
-   "url": "https://www.newsshooter.com/2026/12/26/save-145-usd-on-the-delkin-devices-512gb-power-4-0-cfexpress-type-b-memory-card/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Azden SGM-PX Compact Cardioid Shotgun Microphone",
-   "url": "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone/",
-   "source": "Newsshooter（海外）",
    "auto": true
   },
   {

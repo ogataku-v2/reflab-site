@@ -1,5 +1,8 @@
 // 自動収集ニュース（news-auto.js）の見出しの日本語訳。Claudeが毎日更新します。キーは記事URL。
 window.NEWS_JA = {
+ "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm/": {"t":"Bright Tangerine 15mm サイドウェイ ロッドマウント（M4 x 10mm）"},
+ "https://www.newsshooter.com/2026/12/29/7artisans-floral-bloom-t2-9-3-lens-kit/": {"t":"7Artisans Floral Bloom T2.9 3本レンズキット"},
+ "https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max/": {"t":"Apple Mac Studio（M4 Max）が700ドル引き"},
  "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/": {"t":"LG UltraFine evo AI 40U990C-W 39.7インチ 5K2K曲面モニター"},
  "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx/": {"t":"Driftwood DialogLAB、DialogDIRECTOR、DialogSOUNDFX"},
  "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter/": {"t":"DJI Osmo Pocket 4P 用 1.7倍テレコンバーター"},
