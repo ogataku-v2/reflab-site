@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-29 21:28",
- "updatedEpoch": 1798547282,
+ "updated": "2026-12-30 17:10",
+ "updatedEpoch": 1798618203,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -40,6 +40,167 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Save $600 USD on the FotodioX Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Light",
+   "url": "https://www.newsshooter.com/2026/12/29/save-600-usd-on-the-fotodiox-pro-factor-radius2-2x2-curved-bi-color-dimmable-led-studio-light/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Save $280 USD on the Nanuk 933 Hard Case Pro Photo Kit (Yellow, 36.4L)",
+   "url": "https://www.newsshooter.com/2026/12/29/save-280-usd-on-the-nanuk-933-hard-case-pro-photo-kit-yellow-36-4l/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "SmallRig Auto-Deploy Mini Tripod for Stabilizers",
+   "url": "https://www.newsshooter.com/2026/12/29/smallrig-auto-deploy-mini-tripod-for-stabilizers/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "SHAPE Dry Camera Bag (36L)",
+   "url": "https://www.newsshooter.com/2026/12/29/shape-dry-camera-bag-36l/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Thank You To Our Readers",
+   "url": "https://www.newsshooter.com/2026/12/29/thank-you-to-our-readers-7/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "なぜ『ザ・シェフ（The Chef）』は富士フイルム ETERNA 55でモノクロ撮影になったのか",
+   "url": "https://www.cined.com/jp/guy-raz-the-chef-black-and-white-fujifilm-gfx-eterna-55/",
+   "source": "CineD ジャパン",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Don’t Be Afraid of Beating Up Your Film Negative",
+   "url": "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Making the Unreal Look Real: Behind the Prosthetic Makeup of FX's The Lowdown",
+   "url": "https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "350 Famous Movie Quotes Everyone Should Know",
+   "url": "https://nofilmschool.com/movie-quotes-everyone-should-know",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "How to Write Action Lines That Don't Slow Your Script Down",
+   "url": "https://nofilmschool.com/action-beats-screenwriting",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Classic Movies That Went Wildly Overbudget",
+   "url": "https://nofilmschool.com/classic-overbudget-movies",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Film Quote of the Day: The Line That Sank 'Madame Web' Isn't Even In The Movie",
+   "url": "https://nofilmschool.com/film-quote-of-the-day-madame-web",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "9 Essential Horror Films of 1981",
+   "url": "https://nofilmschool.com/essential-horror-films-of-1981",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "These Apple Mac Studio with M4 Max Models are On Sale and Going Fast",
+   "url": "https://nofilmschool.com/apple-mac-studio-with-m4-max-deal",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Bring Swirly Bokeh to All Your Shots With This 7Artisans Floral Bloom 3-Lens Kit",
+   "url": "https://nofilmschool.com/7artisans-floral-bloom-t2-9-3-lens-kit",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "交換レンズレビュー：オールドレンズ風の描写が楽しめる、小さな大口径F1.4レンズ Sigma FP2に似合う小型レンズその4——Brightin Star 35mm F1.4",
+   "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168700.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "クルマとカメラ、車中泊 走行11万kmのエブリイに「フューエルワン」を投入。エンジンの汚れと燃費はどう変わる？ - デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/column/carcamera/2168506.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "私はこれを買いました！：今回の注目は何といっても「可変絞り」 iPhone 18 Pro Max（飯塚直）",
+   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2167145.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "海を背景に咲く冬のチューリップの見頃が間近 ひたち海浜公園で約1万800本の「アイスチューリップ」 年明けから",
+   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168743.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "星景写真の計画に役立つアプリ「STAR TIME」 日時・場所を指定して空を再現 オフラインでも利用可能",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2168742.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "「半分だけ」ブラックミストで空はふんわり、地上はくっきり KANIの75mm幅フィルターに「Partial Black」",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2168738.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "私はこれを買いました！：バッグインバッグにもなる薄手のショルダーバッグ OneGo クラウドバッグ（鈴木誠）",
+   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2167131.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "岡嶋和幸の「あとで買う」 2,070点目：真冬のPC作業で手元を温める手甲ヒーター - デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168691.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
   {
    "date": "2026-12-29",
    "title": "Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm)",
@@ -91,16 +252,16 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-29",
-   "title": "CamTag– an e-paper badge for the camera department",
-   "url": "https://www.newsshooter.com/2026/12/28/camtag-an-e-paper-badge-for-the-camera-department/",
-   "source": "Newsshooter（海外）",
+   "title": "ARRI Clearance Sale – Ultra Primes Almost 70% Off, Master Primes Up to 66%",
+   "url": "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/",
+   "source": "CineD（海外）",
    "auto": true
   },
   {
    "date": "2026-12-29",
-   "title": "ARRI Clearance Sale – Ultra Primes Almost 70% Off, Master Primes Up to 66%",
-   "url": "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/",
-   "source": "CineD（海外）",
+   "title": "『ストレンジャー・シングス 未知の世界』シーズン5のVFX：ウェタFXがヴェクナとデモゴルゴンをどのように再構築したか",
+   "url": "https://www.cined.com/jp/stranger-things-season-5-vfx-how-weta-fx-rebuilt-vecna-and-the-demogorgons/",
+   "source": "CineD ジャパン",
    "auto": true
   },
   {
@@ -121,34 +282,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-29",
    "title": "What Is Spielberg Face?",
    "url": "https://nofilmschool.com/spielberg-face",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "How 'Paper Tiger' Examines the Dark Side of the American Dream",
-   "url": "https://nofilmschool.com/paper-tiger-and-the-american-dream",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in the US",
-   "url": "https://nofilmschool.com/more-fcc-bans-coming-down",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "How to Light a Scene with Nothing but Christmas Lights",
-   "url": "https://nofilmschool.com/light-scene-christmas-lights",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates",
-   "url": "https://nofilmschool.com/vegas-pro-update-2027-0-2",
    "source": "No Film School（海外）",
    "auto": true
   },
@@ -182,51 +315,9 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-29",
-   "title": "私はこれを買いました！：うっかり者の小さな相棒 Xiaomi Tag（吉村和敏）",
-   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168206.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "岡嶋和幸の「あとで買う」 2,069点目：足元の蒸れや冷えに対応するフットレスト - デジカメ Watch",
-   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168451.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
    "title": "ジャパンマテリアル、創立50周年のMatrox Video製品でST 2110/IPMXによるIP伝送からソフトウェアベースの制作環境まで提案 [InterBEE2026展示レポート]",
    "url": "https://jp.pronews.com/special/202612291036812302.html",
    "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Save $910 USD on the COLBOR CL600 Bi-Color LED Monolight",
-   "url": "https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Save $2,500 USD on the SmallHD ULTRA 7 Bolt 6 RX 1500 Monitor",
-   "url": "https://www.newsshooter.com/2026/12/27/save-2500-usd-on-the-smallhd-ultra-7-bolt-6-rx-1500-monitor/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "The process of remastering The Sopranos in 4K",
-   "url": "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Bolo BoloTie– a digitally controlled motor for Bolex cameras",
-   "url": "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras/",
-   "source": "Newsshooter（海外）",
    "auto": true
   },
   {
@@ -248,48 +339,6 @@ window.NEWS_AUTO = {
    "title": "「Osmo Film Set MCP」で、AIエージェントがARRI、RED、ソニーのカメラを制御可能に",
    "url": "https://www.cined.com/jp/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/",
    "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "戦国武将の藍染めに由来する「褐色」のカメラストラップ",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2168649.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "中一光学、中判用大口径MFレンズ「SPEEDMASTER 45mm F1.4」",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2168651.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "銀座十字屋、オーストラリア発の撮影用品ブランド「Sakk Gear」の国内代理店に カメラを載せて安定させる「カメラサドル」など",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2168620.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "富士スピードウェイにF1マシンや旧車、D1車両が集結 「モーターファンフェスタ 2027」開催",
-   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168565.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "新宿 北村写真機店「2027年 初売り・福袋・新春イベント」が1月2日（土）から",
-   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168554.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "title": "三脚OKのカメラエリアも…第2回「貝塚EXPO花火大会」が2027年4月に開催",
-   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168533.html",
-   "source": "デジカメ Watch",
    "auto": true
   },
   {
@@ -378,41 +427,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-26",
-   "title": "'Ebenezer': Creating A New Take On A Classic Tale",
-   "url": "https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Upgrade Your Sony Cameras With These On-Sale Sigma Zoom Lenses",
-   "url": "https://nofilmschool.com/sigma-lenses-for-sony-cameras",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "When an '80s Horror Icon Celebrated a Bloody and Queer Christmas",
-   "url": "https://nofilmschool.com/chucky-christmas-horror-episode",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Who Has Directed the Most Christmas Classics?",
-   "url": "https://nofilmschool.com/directors-most-christmas-movies",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "100 Ideas for Movies About Santa Claus",
-   "url": "https://nofilmschool.com/ideas-for-movies-about-santa",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
    "title": "パナソニックLUMIX「SHX1」で自主映画を撮る。大川祥吾監督に聞く [OnGoingReView]",
    "url": "https://jp.pronews.com/review/202612261119811000.html",
    "source": "PRONEWS",
@@ -434,13 +448,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-23",
-   "title": "Clint Eastwood (1930–2026) – The Director Who Trusted the Dark",
-   "url": "https://www.cined.com/clint-eastwood-director-look-back-cinematography/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
    "title": "Kinefinity VISTA 6K ラボテスト",
    "url": "https://www.cined.com/jp/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude/",
    "source": "CineD ジャパン",
@@ -450,20 +457,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-23",
    "title": "Apple Creator StudioがAdobe Creative Cloudに挑む：切り替えるべき人と、そうでない人",
    "url": "https://www.cined.com/jp/apple-creator-studio-challenges-adobe-creative-cloud-who-should-switch-and-who-should-not/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Samyang AF 28-135mm F2.8 VCM FE ： VCMオートフォーカス搭載のF2.8固定ズームレンズ",
-   "url": "https://www.cined.com/jp/samyang-af-28-135mm-f2-8-vcm-fe-constant-f2-8-zoom-with-vcm-autofocus/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "title": "LUMIX Flow 1.8 および Lab 3.2、SHX1 対応とフレームプレビュー機能を追加",
-   "url": "https://www.cined.com/jp/lumix-flow-1-8-and-lab-3-2-add-shx1-support-and-frame-preview/",
    "source": "CineD ジャパン",
    "auto": true
   }
