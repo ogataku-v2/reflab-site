@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-30 17:10",
- "updatedEpoch": 1798618203,
+ "updated": "2026-12-30 21:22",
+ "updatedEpoch": 1798633370,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
