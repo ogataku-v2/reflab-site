@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-30 21:22",
- "updatedEpoch": 1798633370,
+ "updated": "2026-12-31 01:28",
+ "updatedEpoch": 1798648082,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -41,6 +41,20 @@ window.NEWS_AUTO = {
  ],
  "items": [
   {
+   "date": "2026-12-31",
+   "title": "This Affordable New Shotgun Microphone Could Be a Sneaky Pick for DIY Shooters",
+   "url": "https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Keep Your Cameras Safe and Dry as You Travel With This New Camera Bag Option",
+   "url": "https://nofilmschool.com/shape-dry-camera-bag",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
    "date": "2026-12-30",
    "title": "Save $600 USD on the FotodioX Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Light",
    "url": "https://www.newsshooter.com/2026/12/29/save-600-usd-on-the-fotodiox-pro-factor-radius2-2x2-curved-bi-color-dimmable-led-studio-light/",
@@ -73,6 +87,13 @@ window.NEWS_AUTO = {
    "title": "Thank You To Our Readers",
    "url": "https://www.newsshooter.com/2026/12/29/thank-you-to-our-readers-7/",
    "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Shooting Documentaries Alone – Lukas Wunschik on Sound, Risk, and Crew Size",
+   "url": "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/",
+   "source": "CineD（海外）",
    "auto": true
   },
   {
@@ -268,20 +289,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-29",
    "title": "The Glossary of Architectural & Spatial Terms for Screenwriters",
    "url": "https://nofilmschool.com/architectural-spatial-terms-for-screenwriting",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "How a Simple Prop Can Make Your Screenplay More Dynamic",
-   "url": "https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "What Is Spielberg Face?",
-   "url": "https://nofilmschool.com/spielberg-face",
    "source": "No Film School（海外）",
    "auto": true
   },
