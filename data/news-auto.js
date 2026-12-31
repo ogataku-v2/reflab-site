@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-31 01:28",
- "updatedEpoch": 1798648082,
+ "updated": "2026-12-31 13:37",
+ "updatedEpoch": 1798691862,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -42,6 +42,62 @@ window.NEWS_AUTO = {
  "items": [
   {
    "date": "2026-12-31",
+   "title": "Newsshooter’s Favorite Products of 2026",
+   "url": "https://www.newsshooter.com/2026/12/30/newsshooters-favorite-products-of-2026/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Brutal and Intense: This 2019 Folk Horror Movie Is Waiting To Terrify You",
+   "url": "https://nofilmschool.com/impetigore-2019-folk-horror",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Horror Movies That Turn Road Trips into Nightmares",
+   "url": "https://nofilmschool.com/10-best-road-trip-horror-movies",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Could 'La Bola Negra' Earn Netflix Its First Best Picture Win?",
+   "url": "https://nofilmschool.com/la-bola-negra-might-win-best-picture",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Glenn Close's 7 Most Transformative Film Roles Over the Years",
+   "url": "https://nofilmschool.com/glenn-close-transformative-film-roles",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Writing Subtext When Characters Can't Say What They Mean",
+   "url": "https://nofilmschool.com/writing-subtext",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "A Glossary of Terms For Directing Your Chase Scenes",
+   "url": "https://nofilmschool.com/directing-your-chase-scenes",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Writing Habits That'll Last Past January",
+   "url": "https://nofilmschool.com/writing-habits-past-january",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
    "title": "This Affordable New Shotgun Microphone Could Be a Sneaky Pick for DIY Shooters",
    "url": "https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun",
    "source": "No Film School（海外）",
@@ -52,6 +108,34 @@ window.NEWS_AUTO = {
    "title": "Keep Your Cameras Safe and Dry as You Travel With This New Camera Bag Option",
    "url": "https://nofilmschool.com/shape-dry-camera-bag",
    "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "私はこれを買いました！：うっかり触ったのが運の尽き LUMIX L10（赤城耕一）",
+   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168237.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "お正月に撮れる春色の「アイスチューリップ」 伊豆・城ヶ崎海岸の海を望む花壇で見頃間近に",
+   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168798.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "週刊アンケート：【結果発表】新製品、いつ買う？",
+   "url": "https://dc.watch.impress.co.jp/docs/enquete/2168583.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "岡嶋和幸の「あとで買う」 2,071点目：RICOH GRシリーズ誕生30周年記念写真集 - デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168744.html",
+   "source": "デジカメ Watch",
    "auto": true
   },
   {
@@ -91,9 +175,9 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-30",
-   "title": "Shooting Documentaries Alone – Lukas Wunschik on Sound, Risk, and Crew Size",
-   "url": "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/",
-   "source": "CineD（海外）",
+   "title": "ドキュメンタリーを単独で撮影する：ルーカス・ヴンシュイクが語る音響、リスク、そしてスタッフの人数",
+   "url": "https://www.cined.com/jp/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/",
+   "source": "CineD ジャパン",
    "auto": true
   },
   {
@@ -121,48 +205,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-30",
    "title": "350 Famous Movie Quotes Everyone Should Know",
    "url": "https://nofilmschool.com/movie-quotes-everyone-should-know",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "How to Write Action Lines That Don't Slow Your Script Down",
-   "url": "https://nofilmschool.com/action-beats-screenwriting",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Classic Movies That Went Wildly Overbudget",
-   "url": "https://nofilmschool.com/classic-overbudget-movies",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Film Quote of the Day: The Line That Sank 'Madame Web' Isn't Even In The Movie",
-   "url": "https://nofilmschool.com/film-quote-of-the-day-madame-web",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "9 Essential Horror Films of 1981",
-   "url": "https://nofilmschool.com/essential-horror-films-of-1981",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "These Apple Mac Studio with M4 Max Models are On Sale and Going Fast",
-   "url": "https://nofilmschool.com/apple-mac-studio-with-m4-max-deal",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Bring Swirly Bokeh to All Your Shots With This 7Artisans Floral Bloom 3-Lens Kit",
-   "url": "https://nofilmschool.com/7artisans-floral-bloom-t2-9-3-lens-kit",
    "source": "No Film School（海外）",
    "auto": true
   },
@@ -266,13 +308,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-29",
-   "title": "Save $8,000 USD on the RED DIGITAL CINEMA V-RAPTOR 8K S35 Camera (Canon RF)",
-   "url": "https://www.newsshooter.com/2026/12/28/save-8000-usd-on-the-red-digital-cinema-v-raptor-8k-s35-camera-canon-rf/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
    "title": "ARRI Clearance Sale – Ultra Primes Almost 70% Off, Master Primes Up to 66%",
    "url": "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/",
    "source": "CineD（海外）",
@@ -283,41 +318,6 @@ window.NEWS_AUTO = {
    "title": "『ストレンジャー・シングス 未知の世界』シーズン5のVFX：ウェタFXがヴェクナとデモゴルゴンをどのように再構築したか",
    "url": "https://www.cined.com/jp/stranger-things-season-5-vfx-how-weta-fx-rebuilt-vecna-and-the-demogorgons/",
    "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "The Glossary of Architectural & Spatial Terms for Screenwriters",
-   "url": "https://nofilmschool.com/architectural-spatial-terms-for-screenwriting",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "交換レンズレビュー：絞り固定のシンプルな設計 意外にもくっきり写る軽快なレンズ Sigma FP2に似合う小型レンズその3——パナソニック LUMIX S 26mm F8",
-   "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168446.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "私はこれを買いました！：「ナイブズ・アウト」の色調をiPhoneで Chromagraph Camera（鈴木文彦）",
-   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168216.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "DJI製品で撮った作品を募集…賞品総額は26万ドル超 第12回「SkyPixelフォト＆ビデオコンテスト」 人物部門も",
-   "url": "https://dc.watch.impress.co.jp/docs/news/contest/2168699.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "ウォーホルも着た「フォトグラファージャケット」を現代風に renoma PARISの名品がベース フィルムが収納できるマルチポケット付き",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2168698.html",
-   "source": "デジカメ Watch",
    "auto": true
   },
   {
@@ -457,13 +457,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-23",
    "title": "Kinefinity VISTA 6K ラボテスト",
    "url": "https://www.cined.com/jp/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Apple Creator StudioがAdobe Creative Cloudに挑む：切り替えるべき人と、そうでない人",
-   "url": "https://www.cined.com/jp/apple-creator-studio-challenges-adobe-creative-cloud-who-should-switch-and-who-should-not/",
    "source": "CineD ジャパン",
    "auto": true
   }
