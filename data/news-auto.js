@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-31 13:37",
- "updatedEpoch": 1798691862,
+ "updated": "2026-12-31 19:21",
+ "updatedEpoch": 1798712506,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -40,6 +40,27 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "PanterLA: an open machine for developing film at home",
+   "url": "https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Sennheiser Profile 2-Person Clip-On Wireless Microphone System/Recorder for Camera & Smartphone (2.4 GHz) on sale for $159 USD",
+   "url": "https://www.newsshooter.com/2026/12/30/sennheiser-profile-2-person-clip-on-wireless-microphone-system-recorder-for-camera-smartphone-2-4-ghz-on-sale-for-159-usd/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Save $190 USD on the Lexar 1TB Professional Go USB 3.2 Gen 2 Portable SSD",
+   "url": "https://www.newsshooter.com/2026/12/30/save-190-usd-on-the-lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
   {
    "date": "2026-12-31",
    "title": "Newsshooter’s Favorite Products of 2026",
@@ -108,6 +129,13 @@ window.NEWS_AUTO = {
    "title": "Keep Your Cameras Safe and Dry as You Travel With This New Camera Bag Option",
    "url": "https://nofilmschool.com/shape-dry-camera-bag",
    "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "交換レンズレビュー：絞り開放で常用したくなるAF単焦点レンズ Sigma FP2に似合う小型レンズその5——SG-image AF 35mm F2.2",
+   "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168745.html",
+   "source": "デジカメ Watch",
    "auto": true
   },
   {
@@ -258,13 +286,6 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-30",
-   "title": "岡嶋和幸の「あとで買う」 2,070点目：真冬のPC作業で手元を温める手甲ヒーター - デジカメ Watch",
-   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168691.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
    "date": "2026-12-29",
    "title": "Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm)",
    "url": "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm/",
@@ -282,27 +303,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-29",
    "title": "Save $700 USD on the Apple Mac Studio with M4 Max",
    "url": "https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Samsung 83-inch 5,200-nit QD-OLED Panel",
-   "url": "https://www.newsshooter.com/2026/12/28/samsung-83-inch-5200-nit-qd-oled-panel/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Save $1,203 USD on the Luxli Timpani² 1×1 RGB LED Light Panel (3-Pack)",
-   "url": "https://www.newsshooter.com/2026/12/28/save-1203-usd-on-the-luxli-timpani%c2%b2-1x1-rgb-led-light-panel-3-pack/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Save $20,000 USD on the ARRI ALEXA 35 Premium Production Set (19mm Studio)",
-   "url": "https://www.newsshooter.com/2026/12/28/save-20000-usd-on-the-arri-alexa-35-premium-production-set-19mm-studio/",
    "source": "Newsshooter（海外）",
    "auto": true
   },
