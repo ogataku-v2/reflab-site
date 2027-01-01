@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2027-01-01 23:56",
- "updatedEpoch": 1798815396,
+ "updated": "2027-01-02 03:22",
+ "updatedEpoch": 1798827740,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -40,6 +40,27 @@ window.NEWS_AUTO = {
   }
  ],
  "items": [
+  {
+   "date": "2027-01-02",
+   "title": "Iconic Films That Almost Had Sequels",
+   "url": "https://nofilmschool.com/films-that-almost-had-sequels",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-02",
+   "title": "50 Iconic Final Lines in Movie History",
+   "url": "https://nofilmschool.com/iconic-final-lines-in-movies",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-02",
+   "title": "101 New Year's Day Movie Ideas Across All Genres",
+   "url": "https://nofilmschool.com/new-years-day-movie-ideas",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
   {
    "date": "2027-01-01",
    "title": "3D Film Parts Tilta Nucleus M2 hand unit ergo grip",
@@ -219,27 +240,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-31",
    "title": "Horror Movies That Turn Road Trips into Nightmares",
    "url": "https://nofilmschool.com/10-best-road-trip-horror-movies",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Could 'La Bola Negra' Earn Netflix Its First Best Picture Win?",
-   "url": "https://nofilmschool.com/la-bola-negra-might-win-best-picture",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Glenn Close's 7 Most Transformative Film Roles Over the Years",
-   "url": "https://nofilmschool.com/glenn-close-transformative-film-roles",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Writing Subtext When Characters Can't Say What They Mean",
-   "url": "https://nofilmschool.com/writing-subtext",
    "source": "No Film School（海外）",
    "auto": true
   },
