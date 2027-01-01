@@ -1,5 +1,8 @@
 // 自動収集ニュース（news-auto.js）の見出しの日本語訳。Claudeが毎日更新します。キーは記事URL。
 window.NEWS_JA = {
+ "https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home/": {"t":"PanterLA：自宅でフィルム現像ができるオープンな現像機"},
+ "https://www.newsshooter.com/2026/12/30/sennheiser-profile-2-person-clip-on-wireless-microphone-system-recorder-for-camera-smartphone-2-4-ghz-on-sale-for-159-usd/": {"t":"Sennheiser Profile 2人用クリップオンワイヤレスマイク／レコーダー（2.4GHz、カメラ・スマホ対応）が159ドルで特価"},
+ "https://www.newsshooter.com/2026/12/30/save-190-usd-on-the-lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd/": {"t":"Lexar 1TB Professional Go USB 3.2 Gen 2 ポータブルSSDが190ドル引き"},
  "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm/": {"t":"Bright Tangerine 15mm サイドウェイ ロッドマウント（M4 x 10mm）"},
  "https://www.newsshooter.com/2026/12/29/7artisans-floral-bloom-t2-9-3-lens-kit/": {"t":"7Artisans Floral Bloom T2.9 3本レンズキット"},
  "https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max/": {"t":"Apple Mac Studio（M4 Max）が700ドル引き"},
@@ -73,11 +76,8 @@ window.NEWS_JA = {
  "https://nofilmschool.com/classic-overbudget-movies": {"t":"予算を大幅に超過した名作映画"},
  "https://nofilmschool.com/film-quote-of-the-day-madame-web": {"t":"今日の映画セリフ：『Madame Web』を沈めた一言は実は本編にない"},
  "https://nofilmschool.com/essential-horror-films-of-1981": {"t":"1981年の必見ホラー映画9選"},
- "https://nofilmschool.com/apple-mac-studio-with-m4-max-deal": {"t":"Apple Mac Studio（M4 Max）モデルがセール中、売り切れ間近"},
- "https://nofilmschool.com/7artisans-floral-bloom-t2-9-3-lens-kit": {"t":"7Artisans Floral Bloom 3本レンズキットで、渦巻くボケを全カットに"},
  "https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun": {"t":"DIY撮影者向けの意外な選択肢になりそうな、手頃な新しいショットガンマイク","s":"Azden SGM-PXのレビューです。"},
  "https://nofilmschool.com/shape-dry-camera-bag": {"t":"移動中にカメラを濡らさない、新しいカメラバッグ","s":"SHAPE Dry Camera Bagの紹介です。"},
- "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/": {"t":"ドキュメンタリーを単独で撮影する：ルーカス・ヴンシュイクが語る音響、リスク、スタッフの人数","s":"少人数でのドキュメンタリー撮影と音の扱いについての記事です。"},
  "https://www.newsshooter.com/2026/12/30/newsshooters-favorite-products-of-2026/": {"t":"Newsshooterが選ぶ2026年のお気に入り製品"},
  "https://nofilmschool.com/impetigore-2019-folk-horror": {"t":"容赦なく過酷：2019年のフォーク・ホラー映画があなたを震え上がらせる"},
  "https://nofilmschool.com/10-best-road-trip-horror-movies": {"t":"ロードトリップを悪夢に変えるホラー映画"},

@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2026-12-31 19:21",
- "updatedEpoch": 1798712506,
+ "updated": "2027-01-01 23:56",
+ "updatedEpoch": 1798815396,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -41,6 +41,132 @@ window.NEWS_AUTO = {
  ],
  "items": [
   {
+   "date": "2027-01-01",
+   "title": "3D Film Parts Tilta Nucleus M2 hand unit ergo grip",
+   "url": "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "TYPHOON DIY digital cinema camera",
+   "url": "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera/",
+   "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Is the FUJIFILM X-T5 Being Discontinued? Body Only Gone at B&H, Lens Kits Discounted",
+   "url": "https://www.cined.com/fujifilm-x-t5-discontinued-body-only-kits-discounted/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Edit Room vs. Editroom – Can Two Free Video Editors Challenge Premiere?",
+   "url": "https://www.cined.com/edit-room-vs-editroom-free-video-editors-premiere-final-cut-pro/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Camera Lab Tests 2026: The Best, the Worst and a 16-Stop Surprise – Focus Check ep149",
+   "url": "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149/",
+   "source": "CineD（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "All 6 ‘Hunger Games’ Movies, Ranked",
+   "url": "https://nofilmschool.com/hunger-games-movies-ranked",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "What's Next For Christopher Nolan?",
+   "url": "https://nofilmschool.com/whats-next-for-nolan",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "6 Things I Learned as an Ultra Low-Budget Filmmaker in 2026",
+   "url": "https://nofilmschool.com/jo-light-first-indie-feature",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "A Case for This Pelican Protector Carry-On Being the Best Travel Case for Videographers",
+   "url": "https://nofilmschool.com/pelican-1510-protector-carry-on-case",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "50 Iconic Opening Lines in Movie History",
+   "url": "https://nofilmschool.com/iconic-opening-lines-in-movies",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Discover a Typo in Your Finished Master? This Digital Insert Edit Tool Can Be a Quick Fix",
+   "url": "https://nofilmschool.com/pixeltools-hot-splice",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "The Exact Timestamps to Sync Iconic Movie & TV Moments With Midnight",
+   "url": "https://nofilmschool.com/movie-midnight-countdown",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "新製品レビュー：軽快な操作感で最新機能を堪能：EOS R8 Mark II 10万〜20万円台で買える現行フルサイズミラーレスカメラ（その1）",
+   "url": "https://dc.watch.impress.co.jp/docs/review/newproduct/2168807.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "キャンペーン：「TTArtisan」「7Artisans」「Schneider」交換レンズの福袋 「楽天初売り2027」に焦点工房が参加 ポイント2倍や100円OFFクーポンも",
+   "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2168832.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "平林美紀 写真展：ひつじ百景 〜私が出会ったひつじたち〜",
+   "url": "https://dc.watch.impress.co.jp/docs/news/exhibition/2168810.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "岡嶋和幸の「あとで買う」 2,072点目：新年一発目は自分への誕生日プレゼント選び - デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168806.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "カメラバカにつける薬 in デジカメ Watch：ライカ警察が消えた？ 2027年にトイカメラが来てる話",
+   "url": "https://dc.watch.impress.co.jp/docs/comic/clinic/2168265.html",
+   "source": "デジカメ Watch",
+   "auto": true
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Happy New Year 2027",
+   "url": "https://jp.pronews.com/column/202701010003812063.html",
+   "source": "PRONEWS",
+   "auto": true
+  },
+  {
    "date": "2026-12-31",
    "title": "PanterLA: an open machine for developing film at home",
    "url": "https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home/",
@@ -66,6 +192,20 @@ window.NEWS_AUTO = {
    "title": "Newsshooter’s Favorite Products of 2026",
    "url": "https://www.newsshooter.com/2026/12/30/newsshooters-favorite-products-of-2026/",
    "source": "Newsshooter（海外）",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Insta360、独自のクイックリリース式レンズマウントを搭載したミラーレスカメラを計画",
+   "url": "https://www.cined.com/jp/insta360-mirrorless-camera-quick-release-lens-mount/",
+   "source": "CineD ジャパン",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "title": "LumaFoldがiPhone Duoを折りたたみ式の2色ライトに変える",
+   "url": "https://www.cined.com/jp/lumafold-iphone-duo-foldable-two-color-light-app/",
+   "source": "CineD ジャパン",
    "auto": true
   },
   {
@@ -100,34 +240,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-31",
    "title": "Writing Subtext When Characters Can't Say What They Mean",
    "url": "https://nofilmschool.com/writing-subtext",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-31",
-   "title": "A Glossary of Terms For Directing Your Chase Scenes",
-   "url": "https://nofilmschool.com/directing-your-chase-scenes",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Writing Habits That'll Last Past January",
-   "url": "https://nofilmschool.com/writing-habits-past-january",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-31",
-   "title": "This Affordable New Shotgun Microphone Could Be a Sneaky Pick for DIY Shooters",
-   "url": "https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Keep Your Cameras Safe and Dry as You Travel With This New Camera Bag Option",
-   "url": "https://nofilmschool.com/shape-dry-camera-bag",
    "source": "No Film School（海外）",
    "auto": true
   },
@@ -217,27 +329,6 @@ window.NEWS_AUTO = {
   },
   {
    "date": "2026-12-30",
-   "title": "Don’t Be Afraid of Beating Up Your Film Negative",
-   "url": "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Making the Unreal Look Real: Behind the Prosthetic Makeup of FX's The Lowdown",
-   "url": "https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "350 Famous Movie Quotes Everyone Should Know",
-   "url": "https://nofilmschool.com/movie-quotes-everyone-should-know",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
    "title": "交換レンズレビュー：オールドレンズ風の描写が楽しめる、小さな大口径F1.4レンズ Sigma FP2に似合う小型レンズその4——Brightin Star 35mm F1.4",
    "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168700.html",
    "source": "デジカメ Watch",
@@ -251,58 +342,9 @@ window.NEWS_AUTO = {
    "auto": true
   },
   {
-   "date": "2026-12-30",
-   "title": "私はこれを買いました！：今回の注目は何といっても「可変絞り」 iPhone 18 Pro Max（飯塚直）",
-   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2167145.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "海を背景に咲く冬のチューリップの見頃が間近 ひたち海浜公園で約1万800本の「アイスチューリップ」 年明けから",
-   "url": "https://dc.watch.impress.co.jp/docs/news/event/2168743.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "星景写真の計画に役立つアプリ「STAR TIME」 日時・場所を指定して空を再現 オフラインでも利用可能",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2168742.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "「半分だけ」ブラックミストで空はふんわり、地上はくっきり KANIの75mm幅フィルターに「Partial Black」",
-   "url": "https://dc.watch.impress.co.jp/docs/news/2168738.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "私はこれを買いました！：バッグインバッグにもなる薄手のショルダーバッグ OneGo クラウドバッグ（鈴木誠）",
-   "url": "https://dc.watch.impress.co.jp/docs/review/buy/2167131.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
    "date": "2026-12-29",
    "title": "Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm)",
    "url": "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "7Artisans Floral Bloom T2.9 3-Lens Kit",
-   "url": "https://www.newsshooter.com/2026/12/29/7artisans-floral-bloom-t2-9-3-lens-kit/",
-   "source": "Newsshooter（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Save $700 USD on the Apple Mac Studio with M4 Max",
-   "url": "https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max/",
    "source": "Newsshooter（海外）",
    "auto": true
   },
@@ -429,34 +471,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-26",
    "title": "FCC、XTRA製カメラおよびWaveGo製ドローンの輸入・販売を禁止",
    "url": "https://www.cined.com/jp/fcc-bans-import-sale-xtra-cameras-wavego-drones/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "title": "パナソニックLUMIX「SHX1」で自主映画を撮る。大川祥吾監督に聞く [OnGoingReView]",
-   "url": "https://jp.pronews.com/review/202612261119811000.html",
-   "source": "PRONEWS",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "title": "How Do You Film a Flying House? Inside Michelle Khare’s ‘Up’ House – Focus Check ep148",
-   "url": "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148/",
-   "source": "CineD（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "title": "AtomosがAtomOS 12.9をリリース ： デバイス内キャリブレーションとLUMIX SHX1のProRes RAW",
-   "url": "https://www.cined.com/jp/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/",
-   "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Kinefinity VISTA 6K ラボテスト",
-   "url": "https://www.cined.com/jp/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude/",
    "source": "CineD ジャパン",
    "auto": true
   }
