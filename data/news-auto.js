@@ -1,7 +1,7 @@
 // 自動生成：tools/collect_news.py。日本語訳・要約はなし（Claudeが data/news.js に追加します）。手で編集しないでください。
 window.NEWS_AUTO = {
- "updated": "2027-01-02 03:22",
- "updatedEpoch": 1798827740,
+ "updated": "2027-01-02 07:36",
+ "updatedEpoch": 1798842966,
  "feeds": [
   {
    "name": "Newsshooter（海外）",
@@ -42,6 +42,34 @@ window.NEWS_AUTO = {
  "items": [
   {
    "date": "2027-01-02",
+   "title": "Save Big on These PNY Internal SSDs for Your Media Storage Needs",
+   "url": "https://nofilmschool.com/pny-internal-ssds",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-02",
+   "title": "The Best Advice We Got from Filmmakers Last Year",
+   "url": "https://nofilmschool.com/best-filmmaking-advice-2026",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Could This Tiny Macro LED Light Help You Better Illuminate Your Up-Close-and-Personal Shots?",
+   "url": "https://nofilmschool.com/smallrig-rm-06b-mini-macro-photography-led-light",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Every Movie That Beat 'Gone With the Wind' at the Oscars",
+   "url": "https://nofilmschool.com/every-movie-beat-gone-with-the-wind-for-oscars",
+   "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-02",
    "title": "Iconic Films That Almost Had Sequels",
    "url": "https://nofilmschool.com/films-that-almost-had-sequels",
    "source": "No Film School（海外）",
@@ -59,6 +87,13 @@ window.NEWS_AUTO = {
    "title": "101 New Year's Day Movie Ideas Across All Genres",
    "url": "https://nofilmschool.com/new-years-day-movie-ideas",
    "source": "No Film School（海外）",
+   "auto": true
+  },
+  {
+   "date": "2027-01-02",
+   "title": "岡嶋和幸の「あとで買う」 2,073点目：お気に入りルームソックスにショート丈があった - デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168818.html",
+   "source": "デジカメ Watch",
    "auto": true
   },
   {
@@ -128,20 +163,6 @@ window.NEWS_AUTO = {
    "date": "2027-01-01",
    "title": "50 Iconic Opening Lines in Movie History",
    "url": "https://nofilmschool.com/iconic-opening-lines-in-movies",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2027-01-01",
-   "title": "Discover a Typo in Your Finished Master? This Digital Insert Edit Tool Can Be a Quick Fix",
-   "url": "https://nofilmschool.com/pixeltools-hot-splice",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2027-01-01",
-   "title": "The Exact Timestamps to Sync Iconic Movie & TV Moments With Midnight",
-   "url": "https://nofilmschool.com/movie-midnight-countdown",
    "source": "No Film School（海外）",
    "auto": true
   },
@@ -227,20 +248,6 @@ window.NEWS_AUTO = {
    "title": "LumaFoldがiPhone Duoを折りたたみ式の2色ライトに変える",
    "url": "https://www.cined.com/jp/lumafold-iphone-duo-foldable-two-color-light-app/",
    "source": "CineD ジャパン",
-   "auto": true
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Brutal and Intense: This 2019 Folk Horror Movie Is Waiting To Terrify You",
-   "url": "https://nofilmschool.com/impetigore-2019-folk-horror",
-   "source": "No Film School（海外）",
-   "auto": true
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Horror Movies That Turn Road Trips into Nightmares",
-   "url": "https://nofilmschool.com/10-best-road-trip-horror-movies",
-   "source": "No Film School（海外）",
    "auto": true
   },
   {
@@ -331,13 +338,6 @@ window.NEWS_AUTO = {
    "date": "2026-12-30",
    "title": "交換レンズレビュー：オールドレンズ風の描写が楽しめる、小さな大口径F1.4レンズ Sigma FP2に似合う小型レンズその4——Brightin Star 35mm F1.4",
    "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168700.html",
-   "source": "デジカメ Watch",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "クルマとカメラ、車中泊 走行11万kmのエブリイに「フューエルワン」を投入。エンジンの汚れと燃費はどう変わる？ - デジカメ Watch",
-   "url": "https://dc.watch.impress.co.jp/docs/column/carcamera/2168506.html",
    "source": "デジカメ Watch",
    "auto": true
   },
